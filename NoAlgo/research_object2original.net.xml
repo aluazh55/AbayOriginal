@@ -1,0 +1,1693 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-04-05T14:31:04.370318+05:00 by Eclipse SUMO netedit 1.26.0
+<neteditConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/neteditConfiguration.xsd">
+
+    <input>
+        <sumo-net-file value="D:\Downloads2\research_object2.net.xml"/>
+    </input>
+
+    <output>
+        <output-file value="D:\Downloads2\research_object2.net.xml"/>
+    </output>
+
+    <processing>
+        <geometry.min-radius.fix.railways value="false"/>
+        <geometry.avoid-overlap value="false"/>
+        <geometry.max-grade.fix value="false"/>
+        <offset.disable-normalization value="true"/>
+        <lefthand value="0"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+        <junctions.corner-detail value="5"/>
+        <junctions.limit-turn-speed value="5.50"/>
+        <rectangular-lane-cut value="0"/>
+    </junctions>
+
+    <pedestrian>
+        <walkingareas value="0"/>
+    </pedestrian>
+
+</neteditConfiguration>
+-->
+
+<net version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50" avoidOverlap="0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="-527.06,-434.47,469.07,430.09" origBoundary="-10000000000.00,-10000000000.00,10000000000.00,10000000000.00" projParameter="!"/>
+
+    <edge id=":J0_0" function="internal">
+        <lane id=":J0_0_0" index="0" allow="bus" speed="13.89" length="3.27" shape="-103.82,221.44 -100.69,221.82"/>
+        <lane id=":J0_0_1" index="1" speed="13.89" length="3.27" shape="-104.13,224.63 -100.92,225.01"/>
+        <lane id=":J0_0_2" index="2" speed="13.89" length="3.27" shape="-104.43,227.81 -101.14,228.20"/>
+        <lane id=":J0_0_3" index="3" speed="13.89" length="3.27" shape="-104.74,231.00 -101.37,231.39"/>
+    </edge>
+    <edge id=":J1_0" function="internal">
+        <lane id=":J1_0_0" index="0" allow="bus" speed="13.89" length="2.45" shape="168.89,247.10 171.10,247.45"/>
+        <lane id=":J1_0_1" index="1" speed="13.89" length="2.45" shape="168.50,250.27 170.85,250.64"/>
+        <lane id=":J1_0_2" index="2" speed="13.89" length="2.45" shape="168.10,253.45 170.59,253.83"/>
+        <lane id=":J1_0_3" index="3" speed="13.89" length="2.45" shape="167.71,256.62 170.34,257.02"/>
+    </edge>
+    <edge id=":J2_0" function="internal">
+        <lane id=":J2_0_0" index="0" allow="bus" speed="13.89" length="2.40" shape="281.84,285.10 279.45,284.89"/>
+        <lane id=":J2_0_1" index="1" speed="13.89" length="2.40" shape="282.12,281.92 279.73,281.70"/>
+        <lane id=":J2_0_2" index="2" speed="13.89" length="2.40" shape="282.40,278.73 280.01,278.52"/>
+        <lane id=":J2_0_3" index="3" speed="13.89" length="2.40" shape="282.68,275.54 280.29,275.33"/>
+    </edge>
+    <edge id=":J3_0" function="internal">
+        <lane id=":J3_0_0" index="0" allow="bus" speed="13.89" length="2.75" shape="-5.98,257.30 -8.71,257.04"/>
+        <lane id=":J3_0_1" index="1" speed="13.89" length="2.75" shape="-5.68,254.11 -8.41,253.85"/>
+        <lane id=":J3_0_2" index="2" speed="13.89" length="2.75" shape="-5.38,250.93 -8.11,250.67"/>
+        <lane id=":J3_0_3" index="3" speed="13.89" length="2.75" shape="-5.08,247.74 -7.81,247.48"/>
+    </edge>
+    <edge id=":J4_0" function="internal">
+        <lane id=":J4_0_0" index="0" allow="bus" speed="13.89" length="1.48" shape="-382.93,221.31 -384.41,221.05"/>
+        <lane id=":J4_0_1" index="1" speed="13.89" length="1.48" shape="-382.43,218.15 -383.89,217.89"/>
+        <lane id=":J4_0_2" index="2" speed="13.89" length="1.48" shape="-381.93,214.99 -383.37,214.73"/>
+    </edge>
+    <edge id=":J43_0" function="internal">
+        <lane id=":J43_0_0" index="0" speed="13.89" length="8.97" shape="215.49,134.04 215.94,125.07"/>
+        <lane id=":J43_0_1" index="1" speed="13.89" length="8.97" shape="218.68,134.31 219.13,125.35"/>
+        <lane id=":J43_0_2" index="2" speed="13.89" length="8.97" shape="221.87,134.58 222.32,125.63"/>
+    </edge>
+    <edge id=":J44_0" function="internal">
+        <lane id=":J44_0_0" index="0" allow="bus" speed="13.89" length="3.00" shape="-9.37,229.31 -6.26,229.78"/>
+        <lane id=":J44_0_1" index="1" speed="13.89" length="3.00" shape="-9.59,232.50 -6.58,232.97"/>
+        <lane id=":J44_0_2" index="2" speed="13.89" length="3.00" shape="-9.81,235.70 -6.90,236.15"/>
+        <lane id=":J44_0_3" index="3" speed="13.89" length="3.00" shape="-10.03,238.89 -9.19,238.98 -8.62,239.10 -8.05,239.22 -7.22,239.34"/>
+    </edge>
+    <edge id=":J5_0" function="internal">
+        <lane id=":J5_0_0" index="0" allow="bus" speed="13.89" length="0.67" shape="-105.36,247.93 -106.01,247.86"/>
+        <lane id=":J5_0_1" index="1" speed="13.89" length="0.67" shape="-105.03,244.75 -105.70,244.67"/>
+        <lane id=":J5_0_2" index="2" speed="13.89" length="0.67" shape="-104.71,241.57 -105.38,241.49"/>
+        <lane id=":J5_0_3" index="3" speed="13.89" length="0.67" shape="-104.38,238.39 -105.07,238.30"/>
+    </edge>
+    <edge id=":J6_0" function="internal">
+        <lane id=":J6_0_0" index="0" allow="bus" speed="13.89" length="0.90" shape="167.74,273.91 166.93,273.82"/>
+        <lane id=":J6_0_1" index="1" speed="13.89" length="0.90" shape="168.11,270.73 167.24,270.63"/>
+        <lane id=":J6_0_2" index="2" speed="13.89" length="0.90" shape="168.47,267.55 167.56,267.45"/>
+        <lane id=":J6_0_3" index="3" speed="13.89" length="0.90" shape="168.84,264.37 167.87,264.26"/>
+    </edge>
+    <edge id=":J7_0" function="internal">
+        <lane id=":J7_0_0" index="0" allow="bus" speed="13.89" length="0.88" shape="271.14,257.09 271.39,257.13 271.56,257.17 271.73,257.22 271.98,257.26"/>
+        <lane id=":J7_0_1" index="1" speed="13.89" length="0.88" shape="270.86,260.28 271.12,260.31 271.29,260.36 271.46,260.41 271.71,260.45"/>
+        <lane id=":J7_0_2" index="2" speed="13.89" length="0.88" shape="270.58,263.46 270.84,263.50 271.01,263.55 271.19,263.60 271.45,263.63"/>
+        <lane id=":J7_0_3" index="3" speed="13.89" length="0.88" shape="270.30,266.65 270.56,266.69 270.74,266.74 270.92,266.79 271.18,266.82"/>
+    </edge>
+    <edge id=":J_Abay_Baitursynov_0" function="internal">
+        <lane id=":J_Abay_Baitursynov_0_0" index="0" speed="11.51" length="29.49" shape="-314.00,228.08 -324.96,228.14 -332.93,229.59 -337.90,232.45 -339.87,236.71"/>
+    </edge>
+    <edge id=":J_Abay_Baitursynov_1" function="internal">
+        <lane id=":J_Abay_Baitursynov_1_0" index="0" speed="13.89" length="50.88" shape="-314.00,228.08 -364.50,222.81"/>
+        <lane id=":J_Abay_Baitursynov_1_1" index="1" speed="13.89" length="50.88" shape="-313.78,224.89 -364.38,219.61"/>
+        <lane id=":J_Abay_Baitursynov_1_2" index="2" speed="13.89" length="50.88" shape="-313.55,221.70 -364.26,216.41"/>
+    </edge>
+    <edge id=":J_Abay_Baitursynov_4" function="internal">
+        <lane id=":J_Abay_Baitursynov_4_0" index="0" speed="12.71" length="37.95" shape="-313.33,218.51 -321.57,216.34 -327.18,210.82 -330.16,201.96 -330.50,189.75"/>
+        <lane id=":J_Abay_Baitursynov_4_1" index="1" speed="11.85" length="32.80" shape="-313.11,215.31 -319.97,213.42 -324.62,208.57 -327.06,200.75 -327.31,189.98"/>
+    </edge>
+    <edge id=":J_Abay_Baitursynov_6" function="internal">
+        <lane id=":J_Abay_Baitursynov_6_0" index="0" speed="7.92" length="14.13" shape="-316.77,190.72 -316.89,195.79 -316.17,199.46 -314.62,201.74 -312.22,202.64"/>
+    </edge>
+    <edge id=":J_Abay_Baitursynov_7" function="internal">
+        <lane id=":J_Abay_Baitursynov_7_0" index="0" speed="13.89" length="50.48" shape="-319.96,190.49 -323.53,202.62 -330.09,215.47 -336.56,227.39 -339.87,236.71"/>
+        <lane id=":J_Abay_Baitursynov_7_1" index="1" speed="13.89" length="50.48" shape="-323.15,190.27 -326.72,202.38 -333.28,215.21 -339.74,227.10 -343.05,236.41"/>
+    </edge>
+    <edge id=":J_Abay_Baitursynov_9" function="internal">
+        <lane id=":J_Abay_Baitursynov_9_0" index="0" speed="12.57" length="8.42" shape="-363.42,192.92 -360.94,192.99 -359.23,192.77 -357.61,192.14 -355.43,190.96"/>
+    </edge>
+    <edge id=":J_Abay_Baitursynov_10" function="internal">
+        <lane id=":J_Abay_Baitursynov_10_0" index="0" speed="13.89" length="51.62" shape="-363.53,196.12 -312.22,202.64"/>
+        <lane id=":J_Abay_Baitursynov_10_1" index="1" speed="13.89" length="51.62" shape="-363.65,199.32 -312.45,205.83"/>
+        <lane id=":J_Abay_Baitursynov_10_2" index="2" speed="13.89" length="51.62" shape="-363.76,202.51 -312.67,209.02"/>
+    </edge>
+    <edge id=":J_Abay_Baitursynov_13" function="internal">
+        <lane id=":J_Abay_Baitursynov_13_0" index="0" speed="13.72" length="45.11" shape="-363.88,205.71 -352.33,208.18 -344.47,214.17 -340.32,223.68 -339.87,236.71"/>
+        <lane id=":J_Abay_Baitursynov_13_1" index="1" speed="12.90" length="39.75" shape="-363.99,208.91 -353.90,211.10 -347.05,216.41 -343.43,224.84 -343.05,236.41"/>
+    </edge>
+    <edge id=":J_Abay_Baitursynov_15" function="internal">
+        <lane id=":J_Abay_Baitursynov_15_0" index="0" speed="9.73" length="22.46" shape="-349.89,235.76 -350.36,230.31 -352.95,226.33 -357.66,223.83 -364.50,222.81"/>
+        <lane id=":J_Abay_Baitursynov_15_1" index="1" speed="10.26" length="25.09" shape="-349.89,235.76 -350.24,228.91 -352.77,223.94 -357.49,220.84 -364.38,219.61"/>
+    </edge>
+    <edge id=":J_Abay_Baitursynov_17" function="internal">
+        <lane id=":J_Abay_Baitursynov_17_0" index="0" speed="13.89" length="49.78" shape="-349.89,235.76 -346.56,225.78 -340.10,212.77 -333.69,199.75 -330.50,189.75"/>
+        <lane id=":J_Abay_Baitursynov_17_1" index="1" speed="13.89" length="49.78" shape="-346.71,236.06 -343.87,226.03 -338.51,212.92 -333.19,199.80 -330.50,189.75"/>
+        <lane id=":J_Abay_Baitursynov_17_2" index="2" speed="13.89" length="49.78" shape="-346.71,236.06 -343.37,226.07 -336.91,213.03 -330.50,199.99 -327.31,189.98"/>
+    </edge>
+    <edge id=":J_Abay_Masanchi_0" function="internal">
+        <lane id=":J_Abay_Masanchi_0_0" index="0" speed="9.93" length="22.71" shape="-43.43,253.77 -48.31,254.38 -51.98,257.23 -54.45,262.34 -55.70,269.70"/>
+    </edge>
+    <edge id=":J_Abay_Masanchi_1" function="internal">
+        <lane id=":J_Abay_Masanchi_1_0" index="0" speed="13.89" length="30.92" shape="-43.43,253.77 -74.03,250.48"/>
+        <lane id=":J_Abay_Masanchi_1_1" index="1" speed="13.89" length="30.92" shape="-43.21,250.57 -73.90,247.28"/>
+        <lane id=":J_Abay_Masanchi_1_2" index="2" speed="13.89" length="30.92" shape="-42.99,247.38 -73.78,244.08"/>
+        <lane id=":J_Abay_Masanchi_1_3" index="3" speed="13.89" length="30.92" shape="-42.77,244.19 -73.65,240.88"/>
+    </edge>
+    <edge id=":J_Abay_Masanchi_5" function="internal">
+        <lane id=":J_Abay_Masanchi_5_0" index="0" speed="13.08" length="19.10" shape="-42.77,244.19 -53.86,241.67 -60.26,237.34"/>
+    </edge>
+    <edge id=":J_Abay_Masanchi_20" function="internal">
+        <lane id=":J_Abay_Masanchi_20_0" index="0" speed="13.08" length="20.61" shape="-60.26,237.34 -61.46,236.53 -65.57,228.78 -66.20,218.41"/>
+    </edge>
+    <edge id=":J_Abay_Masanchi_6" function="internal">
+        <lane id=":J_Abay_Masanchi_6_0" index="0" speed="7.88" length="13.93" shape="-51.58,219.80 -51.17,222.72 -49.37,224.91 -46.17,226.36 -41.59,227.09"/>
+    </edge>
+    <edge id=":J_Abay_Masanchi_7" function="internal">
+        <lane id=":J_Abay_Masanchi_7_0" index="0" speed="13.89" length="50.13" shape="-51.58,219.80 -55.70,269.70"/>
+        <lane id=":J_Abay_Masanchi_7_1" index="1" speed="13.89" length="50.13" shape="-51.58,219.80 -58.90,269.46"/>
+    </edge>
+    <edge id=":J_Abay_Masanchi_9" function="internal">
+        <lane id=":J_Abay_Masanchi_9_0" index="0" speed="12.43" length="22.30" shape="-51.58,219.80 -53.67,229.32 -58.05,236.00 -62.00,238.29"/>
+    </edge>
+    <edge id=":J_Abay_Masanchi_21" function="internal">
+        <lane id=":J_Abay_Masanchi_21_0" index="0" speed="12.43" length="12.14" shape="-62.00,238.29 -64.71,239.86 -73.65,240.88"/>
+    </edge>
+    <edge id=":J_Abay_Masanchi_10" function="internal">
+        <lane id=":J_Abay_Masanchi_10_0" index="0" speed="6.82" length="9.83" shape="-72.99,223.80 -70.23,223.63 -68.18,222.67 -66.84,220.93 -66.20,218.41"/>
+    </edge>
+    <edge id=":J_Abay_Masanchi_11" function="internal">
+        <lane id=":J_Abay_Masanchi_11_0" index="0" speed="13.89" length="31.43" shape="-72.99,223.80 -41.59,227.09"/>
+        <lane id=":J_Abay_Masanchi_11_1" index="1" speed="13.89" length="31.43" shape="-73.12,227.00 -41.81,230.28"/>
+        <lane id=":J_Abay_Masanchi_11_2" index="2" speed="13.89" length="31.43" shape="-73.24,230.20 -42.03,233.48"/>
+        <lane id=":J_Abay_Masanchi_11_3" index="3" speed="13.89" length="31.43" shape="-73.36,233.39 -42.25,236.67"/>
+    </edge>
+    <edge id=":J_Abay_Masanchi_15" function="internal">
+        <lane id=":J_Abay_Masanchi_15_0" index="0" speed="13.57" length="11.74" shape="-73.36,233.39 -66.02,236.11 -63.78,239.31"/>
+    </edge>
+    <edge id=":J_Abay_Masanchi_22" function="internal">
+        <lane id=":J_Abay_Masanchi_22_0" index="0" speed="13.57" length="31.22" shape="-63.78,239.31 -61.17,243.02 -58.79,254.14 -58.90,269.46"/>
+    </edge>
+    <edge id=":J_Abay_Masanchi_16" function="internal">
+        <lane id=":J_Abay_Masanchi_16_0" index="0" speed="9.81" length="22.54" shape="-65.88,268.92 -65.86,260.99 -67.20,255.27 -69.93,251.77 -74.03,250.48"/>
+    </edge>
+    <edge id=":J_Abay_Masanchi_17" function="internal">
+        <lane id=":J_Abay_Masanchi_17_0" index="0" speed="13.89" length="50.70" shape="-65.88,268.92 -66.20,218.41"/>
+        <lane id=":J_Abay_Masanchi_17_1" index="1" speed="13.89" length="50.70" shape="-62.69,269.16 -62.98,257.73 -64.33,241.91 -65.74,227.04 -66.20,218.41"/>
+    </edge>
+    <edge id=":J_Abay_Masanchi_19" function="internal">
+        <lane id=":J_Abay_Masanchi_19_0" index="0" speed="13.59" length="19.78" shape="-62.69,269.16 -60.41,254.49 -58.57,249.92"/>
+    </edge>
+    <edge id=":J_Abay_Masanchi_23" function="internal">
+        <lane id=":J_Abay_Masanchi_23_0" index="0" speed="13.59" length="22.77" shape="-58.57,249.92 -56.25,244.18 -50.19,238.24 -42.25,236.67"/>
+    </edge>
+    <edge id=":J_Abay_Seifullin_0" function="internal">
+        <lane id=":J_Abay_Seifullin_0_0" index="0" speed="10.76" length="27.28" shape="243.12,281.72 233.79,281.67 227.03,283.40 222.85,286.90 221.25,292.17"/>
+    </edge>
+    <edge id=":J_Abay_Seifullin_1" function="internal">
+        <lane id=":J_Abay_Seifullin_1_0" index="0" speed="13.89" length="43.96" shape="243.12,281.72 199.69,277.17"/>
+        <lane id=":J_Abay_Seifullin_1_1" index="1" speed="13.89" length="43.96" shape="243.12,281.72 230.77,279.95 221.52,277.67 212.27,275.48 199.90,273.98"/>
+        <lane id=":J_Abay_Seifullin_1_2" index="2" speed="13.89" length="43.96" shape="243.40,278.53 231.04,276.76 221.76,274.48 212.48,272.28 200.10,270.79"/>
+        <lane id=":J_Abay_Seifullin_1_3" index="3" speed="13.89" length="43.96" shape="243.68,275.34 231.31,273.57 222.01,271.29 212.70,269.09 200.30,267.59"/>
+    </edge>
+    <edge id=":J_Abay_Seifullin_5" function="internal">
+        <lane id=":J_Abay_Seifullin_5_0" index="0" speed="13.89" length="48.17" shape="243.96,272.15 230.37,269.22 220.89,263.15 215.53,253.97 214.27,241.65"/>
+    </edge>
+    <edge id=":J_Abay_Seifullin_6" function="internal">
+        <lane id=":J_Abay_Seifullin_6_0" index="0" speed="10.95" length="27.03" shape="224.40,242.24 225.45,247.03 229.32,250.72 236.00,253.32 245.49,254.83"/>
+        <lane id=":J_Abay_Seifullin_6_1" index="1" speed="11.37" length="29.24" shape="224.40,242.24 225.35,248.42 229.14,253.11 235.76,256.31 245.21,258.02"/>
+    </edge>
+    <edge id=":J_Abay_Seifullin_8" function="internal">
+        <lane id=":J_Abay_Seifullin_8_0" index="0" speed="13.89" length="50.05" shape="224.40,242.24 221.25,292.17"/>
+        <lane id=":J_Abay_Seifullin_8_1" index="1" speed="13.89" length="50.05" shape="221.20,242.06 218.05,292.01"/>
+        <lane id=":J_Abay_Seifullin_8_2" index="2" speed="13.89" length="50.05" shape="218.01,241.87 214.85,291.85"/>
+    </edge>
+    <edge id=":J_Abay_Seifullin_11" function="internal">
+        <lane id=":J_Abay_Seifullin_11_0" index="0" speed="12.31" length="12.41" shape="218.01,241.87 216.24,253.50 215.98,254.10"/>
+    </edge>
+    <edge id=":J_Abay_Seifullin_24" function="internal">
+        <lane id=":J_Abay_Seifullin_24_0" index="0" speed="12.31" length="22.53" shape="215.98,254.10 212.69,261.67 207.38,266.36 200.30,267.59"/>
+    </edge>
+    <edge id=":J_Abay_Seifullin_12" function="internal">
+        <lane id=":J_Abay_Seifullin_12_0" index="0" speed="7.39" length="12.13" shape="201.43,249.85 204.06,249.49 206.01,247.94 207.29,245.21 207.89,241.29"/>
+    </edge>
+    <edge id=":J_Abay_Seifullin_13" function="internal">
+        <lane id=":J_Abay_Seifullin_13_0" index="0" speed="13.89" length="44.39" shape="201.43,249.85 245.49,254.83"/>
+        <lane id=":J_Abay_Seifullin_13_1" index="1" speed="13.89" length="44.39" shape="201.23,253.04 245.21,258.02"/>
+        <lane id=":J_Abay_Seifullin_13_2" index="2" speed="13.89" length="44.39" shape="201.23,253.04 213.67,254.73 223.08,257.05 232.50,259.41 244.93,261.20"/>
+        <lane id=":J_Abay_Seifullin_13_3" index="3" speed="13.89" length="44.39" shape="201.02,256.23 213.45,257.93 222.84,260.24 232.23,262.60 244.65,264.39"/>
+    </edge>
+    <edge id=":J_Abay_Seifullin_17" function="internal">
+        <lane id=":J_Abay_Seifullin_17_0" index="0" speed="13.09" length="38.91" shape="200.82,259.43 207.55,261.92 212.14,268.15 214.57,278.13 214.85,291.85"/>
+    </edge>
+    <edge id=":J_Abay_Seifullin_18" function="internal">
+        <lane id=":J_Abay_Seifullin_18_0" index="0" speed="8.57" length="16.25" shape="204.56,291.32 204.52,285.27 203.69,280.89 202.09,278.19 199.69,277.17"/>
+        <lane id=":J_Abay_Seifullin_18_1" index="1" speed="9.27" length="19.20" shape="204.56,291.32 204.59,283.87 203.83,278.49 202.26,275.19 199.90,273.98"/>
+    </edge>
+    <edge id=":J_Abay_Seifullin_20" function="internal">
+        <lane id=":J_Abay_Seifullin_20_0" index="0" speed="13.89" length="50.15" shape="204.56,291.32 207.89,241.29"/>
+        <lane id=":J_Abay_Seifullin_20_1" index="1" speed="13.89" length="50.15" shape="207.76,291.49 207.89,241.29"/>
+        <lane id=":J_Abay_Seifullin_20_2" index="2" speed="13.89" length="50.15" shape="207.76,291.49 211.08,241.47"/>
+        <lane id=":J_Abay_Seifullin_20_3" index="3" speed="13.89" length="50.15" shape="210.95,291.65 214.27,241.65"/>
+    </edge>
+    <edge id=":J_Satpayev_Baitursynov_0" function="internal">
+        <lane id=":J_Satpayev_Baitursynov_0_0" index="0" speed="10.30" length="23.99" shape="-260.08,-204.61 -267.74,-204.49 -273.38,-202.70 -276.99,-199.22 -278.58,-194.06"/>
+    </edge>
+    <edge id=":J_Satpayev_Baitursynov_1" function="internal">
+        <lane id=":J_Satpayev_Baitursynov_1_0" index="0" speed="13.89" length="47.59" shape="-259.81,-207.80 -307.03,-213.63"/>
+        <lane id=":J_Satpayev_Baitursynov_1_1" index="1" speed="13.89" length="47.59" shape="-259.54,-210.99 -306.77,-216.83"/>
+    </edge>
+    <edge id=":J_Satpayev_Baitursynov_3" function="internal">
+        <lane id=":J_Satpayev_Baitursynov_3_0" index="0" speed="9.51" length="20.33" shape="-267.12,-234.45 -267.04,-227.66 -265.65,-222.70 -262.94,-219.56 -258.91,-218.24"/>
+    </edge>
+    <edge id=":J_Satpayev_Baitursynov_4" function="internal">
+        <lane id=":J_Satpayev_Baitursynov_4_0" index="0" speed="13.89" length="41.64" shape="-270.30,-234.79 -272.10,-221.41 -274.65,-210.68 -277.10,-201.82 -278.58,-194.06"/>
+        <lane id=":J_Satpayev_Baitursynov_4_1" index="1" speed="13.89" length="41.64" shape="-273.48,-235.13 -275.28,-221.75 -277.84,-211.00 -280.28,-202.13 -281.76,-194.36"/>
+    </edge>
+    <edge id=":J_Satpayev_Baitursynov_6" function="internal">
+        <lane id=":J_Satpayev_Baitursynov_6_0" index="0" speed="13.14" length="11.14" shape="-276.67,-235.47 -279.15,-226.47 -280.39,-225.17"/>
+    </edge>
+    <edge id=":J_Satpayev_Baitursynov_15" function="internal">
+        <lane id=":J_Satpayev_Baitursynov_15_0" index="0" speed="13.14" length="28.98" shape="-280.39,-225.17 -284.99,-220.36 -294.20,-217.15 -306.77,-216.83"/>
+    </edge>
+    <edge id=":J_Satpayev_Baitursynov_7" function="internal">
+        <lane id=":J_Satpayev_Baitursynov_7_0" index="0" speed="10.53" length="24.36" shape="-306.17,-224.51 -298.86,-224.93 -293.44,-227.10 -289.91,-231.03 -288.26,-236.71"/>
+    </edge>
+    <edge id=":J_Satpayev_Baitursynov_8" function="internal">
+        <lane id=":J_Satpayev_Baitursynov_8_0" index="0" speed="13.89" length="47.66" shape="-306.17,-224.51 -258.91,-218.24"/>
+        <lane id=":J_Satpayev_Baitursynov_8_1" index="1" speed="13.89" length="47.66" shape="-306.42,-221.32 -259.19,-215.06"/>
+    </edge>
+    <edge id=":J_Satpayev_Baitursynov_10" function="internal">
+        <lane id=":J_Satpayev_Baitursynov_10_0" index="0" speed="10.72" length="26.80" shape="-292.43,-195.38 -292.69,-202.88 -295.21,-208.43 -299.99,-212.01 -307.03,-213.63"/>
+    </edge>
+    <edge id=":J_Satpayev_Baitursynov_11" function="internal">
+        <lane id=":J_Satpayev_Baitursynov_11_0" index="0" speed="13.89" length="41.50" shape="-292.43,-195.38 -288.26,-236.71"/>
+        <lane id=":J_Satpayev_Baitursynov_11_1" index="1" speed="13.89" length="41.50" shape="-289.25,-195.07 -285.08,-236.37"/>
+        <lane id=":J_Satpayev_Baitursynov_11_2" index="2" speed="13.89" length="41.50" shape="-286.06,-194.77 -281.90,-236.03"/>
+    </edge>
+    <edge id=":J_Satpayev_Baitursynov_14" function="internal">
+        <lane id=":J_Satpayev_Baitursynov_14_0" index="0" speed="12.93" length="12.88" shape="-286.06,-194.77 -283.52,-204.43 -281.70,-206.68"/>
+    </edge>
+    <edge id=":J_Satpayev_Baitursynov_16" function="internal">
+        <lane id=":J_Satpayev_Baitursynov_16_0" index="0" speed="12.93" length="25.35" shape="-281.70,-206.68 -278.19,-211.04 -270.08,-214.58 -259.19,-215.06"/>
+    </edge>
+    <edge id=":J_Satpayev_Masanchi_0" function="internal">
+        <lane id=":J_Satpayev_Masanchi_0_0" index="0" speed="7.06" length="10.80" shape="-4.08,-183.68 -7.48,-183.64 -9.98,-182.81 -11.58,-181.20 -12.29,-178.80"/>
+    </edge>
+    <edge id=":J_Satpayev_Masanchi_1" function="internal">
+        <lane id=":J_Satpayev_Masanchi_1_0" index="0" speed="13.89" length="44.57" shape="-3.76,-186.87 -48.25,-188.62"/>
+        <lane id=":J_Satpayev_Masanchi_1_1" index="1" speed="13.89" length="44.57" shape="-3.44,-190.05 -48.03,-191.82"/>
+    </edge>
+    <edge id=":J_Satpayev_Masanchi_3" function="internal">
+        <lane id=":J_Satpayev_Masanchi_3_0" index="0" speed="13.89" length="44.84" shape="-47.36,-201.98 -2.68,-197.59"/>
+        <lane id=":J_Satpayev_Masanchi_3_1" index="1" speed="13.89" length="44.84" shape="-47.58,-198.79 -3.00,-194.41"/>
+    </edge>
+    <edge id=":J_Satpayev_Masanchi_5" function="internal">
+        <lane id=":J_Satpayev_Masanchi_5_0" index="0" speed="13.39" length="16.66" shape="-47.79,-195.60 -31.74,-193.81 -31.25,-193.67"/>
+    </edge>
+    <edge id=":J_Satpayev_Masanchi_8" function="internal">
+        <lane id=":J_Satpayev_Masanchi_8_0" index="0" speed="13.39" length="26.27" shape="-31.25,-193.67 -20.47,-190.42 -13.99,-185.42 -12.29,-178.80"/>
+    </edge>
+    <edge id=":J_Satpayev_Masanchi_6" function="internal">
+        <lane id=":J_Satpayev_Masanchi_6_0" index="0" speed="9.94" length="23.00" shape="-28.57,-180.33 -29.55,-183.45 -33.16,-185.88 -39.39,-187.60 -48.25,-188.62"/>
+    </edge>
+    <edge id=":J_Satpayev_Masanchi_7" function="internal">
+        <lane id=":J_Satpayev_Masanchi_7_0" index="0" speed="11.94" length="32.99" shape="-28.57,-180.33 -26.38,-187.39 -21.39,-192.10 -13.59,-194.43 -3.00,-194.41"/>
+    </edge>
+    <edge id=":J_Satpayev_Seifullin_0" function="internal">
+        <lane id=":J_Satpayev_Seifullin_0_0" index="0" speed="8.55" length="12.71" shape="249.24,-150.84 248.16,-153.89 246.30,-156.17 243.65,-157.67 240.24,-158.41"/>
+    </edge>
+    <edge id=":J_Satpayev_Seifullin_1" function="internal">
+        <lane id=":J_Satpayev_Seifullin_1_0" index="0" speed="13.89" length="34.58" shape="258.91,-147.76 262.34,-157.46 266.20,-165.43 269.90,-172.47 272.83,-179.38"/>
+        <lane id=":J_Satpayev_Seifullin_1_1" index="1" speed="13.89" length="34.58" shape="261.97,-146.80 265.40,-156.49 269.25,-164.44 272.94,-171.47 275.87,-178.38"/>
+    </edge>
+    <edge id=":J_Satpayev_Seifullin_3" function="internal">
+        <lane id=":J_Satpayev_Seifullin_3_0" index="0" speed="13.89" length="16.84" shape="265.03,-145.84 268.81,-152.68 275.78,-157.52 276.29,-157.67"/>
+    </edge>
+    <edge id=":J_Satpayev_Seifullin_19" function="internal">
+        <lane id=":J_Satpayev_Seifullin_19_0" index="0" speed="13.89" length="23.33" shape="276.29,-157.67 285.92,-160.35 299.23,-161.17"/>
+    </edge>
+    <edge id=":J_Satpayev_Seifullin_4" function="internal">
+        <lane id=":J_Satpayev_Seifullin_4_0" index="0" speed="12.07" length="27.40" shape="299.12,-152.33 290.16,-152.19 283.27,-150.50 278.43,-147.26 275.66,-142.49"/>
+    </edge>
+    <edge id=":J_Satpayev_Seifullin_5" function="internal">
+        <lane id=":J_Satpayev_Seifullin_5_0" index="0" speed="13.89" length="59.07" shape="299.12,-152.33 240.24,-158.41"/>
+        <lane id=":J_Satpayev_Seifullin_5_1" index="1" speed="13.89" length="59.07" shape="299.16,-155.54 240.52,-161.59"/>
+    </edge>
+    <edge id=":J_Satpayev_Seifullin_7" function="internal">
+        <lane id=":J_Satpayev_Seifullin_7_0" index="0" speed="12.52" length="43.43" shape="299.16,-155.54 285.89,-157.23 276.36,-161.12 271.64,-168.18 272.83,-179.38"/>
+        <lane id=":J_Satpayev_Seifullin_7_1" index="1" speed="11.58" length="36.97" shape="299.20,-158.74 287.73,-160.17 279.35,-163.39 275.06,-169.19 275.87,-178.38"/>
+    </edge>
+    <edge id=":J_Satpayev_Seifullin_9" function="internal">
+        <lane id=":J_Satpayev_Seifullin_9_0" index="0" speed="6.60" length="12.22" shape="294.15,-172.32 293.16,-168.88 293.68,-166.41 295.72,-164.91 299.27,-164.37"/>
+    </edge>
+    <edge id=":J_Satpayev_Seifullin_10" function="internal">
+        <lane id=":J_Satpayev_Seifullin_10_0" index="0" speed="13.89" length="34.55" shape="291.10,-173.33 286.15,-163.21 281.87,-155.58 278.35,-149.12 275.66,-142.49"/>
+        <lane id=":J_Satpayev_Seifullin_10_1" index="1" speed="13.89" length="34.55" shape="288.05,-174.34 283.09,-164.20 278.82,-156.56 275.29,-150.08 272.60,-143.45"/>
+    </edge>
+    <edge id=":J_Satpayev_Seifullin_12" function="internal">
+        <lane id=":J_Satpayev_Seifullin_12_0" index="0" speed="13.89" length="51.07" shape="284.99,-175.35 278.82,-166.72 269.31,-161.02 256.44,-158.25 240.24,-158.41"/>
+        <lane id=":J_Satpayev_Seifullin_12_1" index="1" speed="13.89" length="46.84" shape="281.94,-176.36 276.38,-168.76 267.62,-163.77 255.67,-161.38 240.52,-161.59"/>
+    </edge>
+    <edge id=":J_Satpayev_Seifullin_14" function="internal">
+        <lane id=":J_Satpayev_Seifullin_14_0" index="0" speed="13.33" length="33.80" shape="241.50,-172.34 254.04,-171.89 263.44,-172.91 269.70,-175.41 272.83,-179.38"/>
+    </edge>
+    <edge id=":J_Satpayev_Seifullin_15" function="internal">
+        <lane id=":J_Satpayev_Seifullin_15_0" index="0" speed="13.89" length="58.44" shape="241.50,-172.34 299.27,-164.37"/>
+        <lane id=":J_Satpayev_Seifullin_15_1" index="1" speed="13.89" length="58.44" shape="241.21,-169.15 299.23,-161.17"/>
+    </edge>
+    <edge id=":J_Satpayev_Seifullin_17" function="internal">
+        <lane id=":J_Satpayev_Seifullin_17_0" index="0" speed="13.79" length="51.69" shape="241.21,-169.15 257.62,-166.84 269.75,-162.29 276.23,-154.51 275.66,-142.49"/>
+        <lane id=":J_Satpayev_Seifullin_17_1" index="1" speed="12.98" length="45.62" shape="240.92,-165.97 255.66,-163.95 266.73,-160.07 272.82,-153.51 272.60,-143.45"/>
+    </edge>
+    <edge id=":N_Abay_1_0" function="internal">
+        <lane id=":N_Abay_1_0_0" index="0" allow="bus" speed="13.89" length="21.15" shape="-449.96,189.39 -443.76,189.41 -439.52,188.68 -435.27,187.90 -429.06,187.74"/>
+        <lane id=":N_Abay_1_0_1" index="1" speed="13.89" length="21.15" shape="-450.21,192.58 -443.98,192.60 -439.72,191.88 -435.46,191.09 -429.22,190.93"/>
+        <lane id=":N_Abay_1_0_2" index="2" speed="13.89" length="21.15" shape="-450.45,195.78 -444.20,195.79 -439.92,195.07 -435.64,194.29 -429.37,194.13"/>
+        <lane id=":N_Abay_1_0_3" index="3" speed="13.89" length="21.15" shape="-450.70,198.97 -444.42,198.99 -440.12,198.27 -435.82,197.48 -429.52,197.33"/>
+        <lane id=":N_Abay_1_0_4" index="4" speed="13.89" length="21.15" shape="-450.70,198.97 -429.68,200.52"/>
+    </edge>
+    <edge id=":N_Abay_2_0" function="internal">
+        <lane id=":N_Abay_2_0_0" index="0" speed="13.89" length="33.62" shape="-417.60,188.29 -383.82,191.72"/>
+        <lane id=":N_Abay_2_0_1" index="1" speed="13.89" length="33.62" shape="-417.76,191.48 -384.14,194.90"/>
+        <lane id=":N_Abay_2_0_2" index="2" speed="13.89" length="33.62" shape="-417.91,194.68 -384.45,198.09"/>
+        <lane id=":N_Abay_2_0_3" index="3" speed="13.89" length="33.62" shape="-418.06,197.88 -384.77,201.27"/>
+        <lane id=":N_Abay_2_0_4" index="4" speed="13.89" length="33.62" shape="-418.22,201.07 -385.08,204.46"/>
+        <lane id=":N_Abay_2_0_5" index="5" speed="13.89" length="33.62" shape="-418.22,201.07 -408.38,202.21 -401.78,204.04 -395.20,206.03 -385.40,207.64"/>
+    </edge>
+    <edge id=":N_Abay_3_0" function="internal">
+        <lane id=":N_Abay_3_0_0" index="0" allow="bus" speed="13.89" length="16.75" shape="-277.50,231.37 -293.94,229.27"/>
+        <lane id=":N_Abay_3_0_1" index="1" speed="13.89" length="16.75" shape="-277.22,228.19 -293.69,226.08"/>
+        <lane id=":N_Abay_3_0_2" index="2" speed="13.89" length="16.75" shape="-276.94,225.00 -293.44,222.89"/>
+        <lane id=":N_Abay_3_0_3" index="3" speed="13.89" length="16.75" shape="-276.66,221.81 -293.19,219.70"/>
+        <lane id=":N_Abay_3_0_4" index="4" speed="13.89" length="16.75" shape="-276.66,221.81 -281.60,220.76 -284.80,219.13 -288.00,217.51 -292.94,216.51"/>
+    </edge>
+    <edge id=":N_Abay_4_0" function="internal">
+        <lane id=":N_Abay_4_0_0" index="0" allow="bus" speed="13.89" length="16.71" shape="-285.90,204.76 -269.22,205.40"/>
+        <lane id=":N_Abay_4_0_1" index="1" speed="13.89" length="16.71" shape="-286.21,207.95 -269.55,208.59"/>
+        <lane id=":N_Abay_4_0_2" index="2" speed="13.89" length="16.71" shape="-286.52,211.14 -269.87,211.77"/>
+        <lane id=":N_Abay_4_0_3" index="3" speed="13.89" length="16.71" shape="-286.52,211.14 -281.62,211.95 -278.36,213.03 -275.09,214.11 -270.20,214.96"/>
+    </edge>
+    <edge id=":N_Baitursynov_1_0" function="internal">
+        <lane id=":N_Baitursynov_1_0_0" index="0" speed="13.89" length="17.89" shape="-332.64,169.15 -331.25,165.84 -330.65,162.08 -330.38,157.47 -329.99,151.61"/>
+    </edge>
+    <edge id=":N_Baitursynov_1_1" function="internal">
+        <lane id=":N_Baitursynov_1_1_0" index="0" speed="13.89" length="18.56" shape="-329.04,170.32 -326.80,151.90"/>
+        <lane id=":N_Baitursynov_1_1_1" index="1" speed="13.89" length="18.56" shape="-325.85,170.61 -323.61,152.19"/>
+    </edge>
+    <edge id=":N_Baitursynov_10_0" function="internal">
+        <lane id=":N_Baitursynov_10_0_0" index="0" speed="13.89" length="18.07" shape="-266.53,-336.89 -263.33,-341.90 -259.98,-345.20 -256.76,-347.66 -253.93,-350.13"/>
+        <lane id=":N_Baitursynov_10_0_1" index="1" speed="13.89" length="18.07" shape="-263.66,-335.47 -260.97,-340.57 -258.60,-344.38 -256.33,-347.40 -253.93,-350.13"/>
+    </edge>
+    <edge id=":N_Baitursynov_2_0" function="internal">
+        <lane id=":N_Baitursynov_2_0_0" index="0" speed="13.89" length="20.98" shape="-327.32,119.33 -326.31,113.06 -324.79,108.83 -323.23,104.71 -322.08,98.79"/>
+        <lane id=":N_Baitursynov_2_0_1" index="1" speed="13.89" length="20.98" shape="-324.13,119.57 -322.08,98.79"/>
+        <lane id=":N_Baitursynov_2_0_2" index="2" speed="13.89" length="20.98" shape="-320.94,119.81 -318.90,99.12"/>
+    </edge>
+    <edge id=":N_Baitursynov_3_0" function="internal">
+        <lane id=":N_Baitursynov_3_0_0" index="0" speed="13.89" length="30.95" shape="-314.90,30.33 -312.17,-0.37"/>
+        <lane id=":N_Baitursynov_3_0_1" index="1" speed="13.89" length="30.95" shape="-311.72,30.66 -308.98,-0.11"/>
+        <lane id=":N_Baitursynov_3_0_2" index="2" speed="13.89" length="30.95" shape="-311.72,30.66 -310.53,23.80 -308.83,17.28 -307.09,9.83 -305.79,0.15"/>
+    </edge>
+    <edge id=":N_Baitursynov_4_0" function="internal">
+        <lane id=":N_Baitursynov_4_0_0" index="0" speed="13.89" length="17.55" shape="-300.63,18.67 -301.03,23.88 -300.81,27.48 -300.63,31.09 -301.15,36.28"/>
+        <lane id=":N_Baitursynov_4_0_1" index="1" speed="13.89" length="17.55" shape="-303.79,18.21 -304.20,23.40 -303.97,26.99 -303.79,30.58 -304.31,35.75"/>
+        <lane id=":N_Baitursynov_4_0_2" index="2" speed="13.89" length="17.55" shape="-303.79,18.21 -307.47,35.22"/>
+    </edge>
+    <edge id=":N_Baitursynov_5_0" function="internal">
+        <lane id=":N_Baitursynov_5_0_0" index="0" speed="13.89" length="12.46" shape="-262.47,-282.00 -263.50,-269.58"/>
+        <lane id=":N_Baitursynov_5_0_1" index="1" speed="13.89" length="12.46" shape="-265.65,-282.32 -266.67,-269.98"/>
+        <lane id=":N_Baitursynov_5_0_2" index="2" speed="13.89" length="12.46" shape="-268.83,-282.64 -269.85,-270.38"/>
+        <lane id=":N_Baitursynov_5_0_3" index="3" speed="13.89" length="12.46" shape="-268.83,-282.64 -269.65,-279.02 -270.87,-276.70 -272.13,-274.38 -273.02,-270.78"/>
+    </edge>
+    <edge id=":N_Baitursynov_6_0" function="internal">
+        <lane id=":N_Baitursynov_6_0_0" index="0" speed="13.89" length="11.54" shape="-261.27,-306.25 -261.50,-302.89 -261.30,-300.56 -261.05,-298.24 -261.17,-294.86"/>
+        <lane id=":N_Baitursynov_6_0_1" index="1" speed="13.89" length="11.54" shape="-264.45,-306.69 -264.68,-303.29 -264.47,-300.94 -264.23,-298.59 -264.35,-295.18"/>
+        <lane id=":N_Baitursynov_6_0_2" index="2" speed="13.89" length="11.54" shape="-264.45,-306.69 -265.18,-303.33 -266.07,-301.10 -266.92,-298.88 -267.53,-295.50"/>
+    </edge>
+    <edge id=":N_Baitursynov_8_0" function="internal">
+        <lane id=":N_Baitursynov_8_0_0" index="0" speed="13.89" length="19.91" shape="-281.96,-295.43 -280.75,-301.32 -279.10,-305.18 -277.14,-308.94 -275.00,-314.54"/>
+        <lane id=":N_Baitursynov_8_0_1" index="1" speed="13.89" length="19.91" shape="-278.78,-295.03 -278.08,-300.90 -277.52,-304.92 -276.64,-308.87 -275.00,-314.54"/>
+        <lane id=":N_Baitursynov_8_0_2" index="2" speed="13.89" length="19.91" shape="-275.61,-294.64 -274.93,-300.35 -274.38,-304.25 -273.53,-308.09 -271.94,-313.61"/>
+    </edge>
+    <edge id=":N_Baitursynov_9_0" function="internal">
+        <lane id=":N_Baitursynov_9_0_0" index="0" speed="13.89" length="8.83" shape="-247.28,-347.08 -248.56,-344.98 -249.38,-343.49 -250.05,-341.95 -250.92,-339.65"/>
+        <lane id=":N_Baitursynov_9_0_1" index="1" speed="13.89" length="8.83" shape="-247.28,-347.08 -249.11,-345.05 -250.90,-344.07 -252.55,-343.01 -253.92,-340.76"/>
+    </edge>
+    <edge id=":N_Masanchi_1_0" function="internal">
+        <lane id=":N_Masanchi_1_0_0" index="0" speed="13.89" length="6.98" shape="-39.12,77.39 -39.76,84.34"/>
+    </edge>
+    <edge id=":N_Masanchi_1_1" function="internal">
+        <lane id=":N_Masanchi_1_1_0" index="0" speed="6.50" length="16.45" shape="-39.12,77.39 -42.97,82.14 -46.51,83.52 -49.73,81.52 -51.03,79.11"/>
+    </edge>
+    <edge id=":N_Masanchi_1_4" function="internal">
+        <lane id=":N_Masanchi_1_4_0" index="0" speed="6.50" length="3.39" shape="-51.03,79.11 -52.64,76.13"/>
+    </edge>
+    <edge id=":N_Masanchi_1_2" function="internal">
+        <lane id=":N_Masanchi_1_2_0" index="0" speed="13.89" length="7.06" shape="-53.32,83.16 -52.64,76.13"/>
+    </edge>
+    <edge id=":N_Masanchi_1_3" function="internal">
+        <lane id=":N_Masanchi_1_3_0" index="0" speed="6.52" length="16.50" shape="-53.32,83.16 -49.48,78.37 -45.95,76.97 -42.70,78.96 -41.38,81.37"/>
+    </edge>
+    <edge id=":N_Masanchi_1_5" function="internal">
+        <lane id=":N_Masanchi_1_5_0" index="0" speed="6.52" length="3.38" shape="-41.38,81.37 -39.76,84.34"/>
+    </edge>
+    <edge id=":N_Satpayev_1_0" function="internal">
+        <lane id=":N_Satpayev_1_0_0" index="0" speed="13.89" length="21.95" shape="-151.85,-196.91 -173.44,-198.50"/>
+        <lane id=":N_Satpayev_1_0_1" index="1" speed="13.89" length="21.95" shape="-151.53,-200.09 -173.34,-201.70"/>
+        <lane id=":N_Satpayev_1_0_2" index="2" speed="13.89" length="21.95" shape="-151.53,-200.09 -157.55,-201.22 -161.94,-202.74 -166.55,-204.14 -173.24,-204.90"/>
+    </edge>
+    <edge id=":N_Satpayev_2_0" function="internal">
+        <lane id=":N_Satpayev_2_0_0" index="0" speed="13.89" length="17.78" shape="-151.44,-210.69 -133.83,-208.94"/>
+        <lane id=":N_Satpayev_2_0_1" index="1" speed="13.89" length="17.78" shape="-151.60,-207.49 -134.10,-205.75"/>
+        <lane id=":N_Satpayev_2_0_2" index="2" speed="13.89" length="17.78" shape="-151.60,-207.49 -146.39,-206.63 -142.98,-205.14 -139.57,-203.59 -134.37,-202.56"/>
+    </edge>
+    <edge id=":N_Satpayev_3_0" function="internal">
+        <lane id=":N_Satpayev_3_0_0" index="0" speed="13.89" length="9.20" shape="30.18,-181.37 21.25,-181.62"/>
+        <lane id=":N_Satpayev_3_0_1" index="1" speed="13.89" length="9.20" shape="30.48,-184.55 21.44,-184.81"/>
+        <lane id=":N_Satpayev_3_0_2" index="2" speed="13.89" length="9.20" shape="30.48,-184.55 27.77,-185.24 26.06,-186.34 24.35,-187.41 21.63,-188.00"/>
+    </edge>
+    <edge id=":N_Satpayev_4_0" function="internal">
+        <lane id=":N_Satpayev_4_0_0" index="0" speed="13.89" length="8.83" shape="71.30,-190.31 73.79,-190.08 75.52,-190.20 77.26,-190.40 79.79,-190.37"/>
+        <lane id=":N_Satpayev_4_0_1" index="1" speed="13.89" length="8.83" shape="70.78,-187.15 73.36,-186.91 75.15,-187.02 76.94,-187.21 79.55,-187.18"/>
+        <lane id=":N_Satpayev_4_0_2" index="2" speed="13.89" length="8.83" shape="70.78,-187.15 73.37,-186.40 75.03,-185.42 76.70,-184.52 79.31,-183.99"/>
+    </edge>
+    <edge id=":N_Seifullin_1_0" function="internal">
+        <lane id=":N_Seifullin_1_0_0" index="0" speed="13.89" length="42.62" shape="201.28,385.58 201.82,342.92"/>
+        <lane id=":N_Seifullin_1_0_1" index="1" speed="13.89" length="42.62" shape="204.48,385.58 205.02,343.02"/>
+        <lane id=":N_Seifullin_1_0_2" index="2" speed="13.89" length="42.62" shape="204.48,385.58 208.22,343.12"/>
+    </edge>
+    <edge id=":N_Seifullin_2_0" function="internal">
+        <lane id=":N_Seifullin_2_0_0" index="0" speed="13.89" length="2.61" shape="231.09,148.73 230.88,151.31"/>
+        <lane id=":N_Seifullin_2_0_1" index="1" speed="13.89" length="2.61" shape="227.90,148.47 227.69,151.07"/>
+        <lane id=":N_Seifullin_2_0_2" index="2" speed="13.89" length="2.61" shape="224.71,148.21 224.50,150.83"/>
+    </edge>
+    <edge id=":N_Seifullin_3_0" function="internal">
+        <lane id=":N_Seifullin_3_0_0" index="0" speed="13.89" length="11.97" shape="220.22,76.22 220.38,72.69 220.24,70.27 220.08,67.85 220.18,64.31"/>
+        <lane id=":N_Seifullin_3_0_1" index="1" speed="13.89" length="11.97" shape="223.41,76.50 223.56,72.96 223.43,70.52 223.27,68.09 223.37,64.54"/>
+        <lane id=":N_Seifullin_3_0_2" index="2" speed="13.89" length="11.97" shape="226.60,76.78 226.75,73.22 226.62,70.78 226.46,68.33 226.56,64.77"/>
+    </edge>
+    <edge id=":N_Seifullin_4_0" function="internal">
+        <lane id=":N_Seifullin_4_0_0" index="0" speed="13.89" length="8.90" shape="239.59,-87.08 240.06,-89.67 240.10,-91.48 240.11,-93.30 240.48,-95.91"/>
+    </edge>
+    <edge id=":N_Seifullin_4_1" function="internal">
+        <lane id=":N_Seifullin_4_1_0" index="0" speed="13.89" length="9.26" shape="239.59,-87.08 240.49,-89.60 241.50,-91.19 242.54,-92.77 243.51,-95.27"/>
+        <lane id=":N_Seifullin_4_1_1" index="1" speed="13.89" length="9.26" shape="242.69,-86.30 243.61,-88.86 244.62,-90.47 245.66,-92.07 246.65,-94.61"/>
+        <lane id=":N_Seifullin_4_1_2" index="2" speed="13.89" length="9.26" shape="245.79,-85.52 246.72,-88.11 247.74,-89.74 248.79,-91.37 249.79,-93.95"/>
+    </edge>
+    <edge id=":N_Seifullin_5_0" function="internal">
+        <lane id=":N_Seifullin_5_0_0" index="0" speed="13.89" length="39.02" shape="296.22,-235.33 299.16,-242.95 302.08,-251.86 305.21,-261.70 308.80,-272.10"/>
+        <lane id=":N_Seifullin_5_0_1" index="1" speed="13.89" length="39.02" shape="299.14,-234.03 302.10,-241.68 305.05,-250.66 308.20,-260.56 311.80,-270.99"/>
+        <lane id=":N_Seifullin_5_0_2" index="2" speed="13.89" length="39.02" shape="299.14,-234.03 314.80,-269.88"/>
+    </edge>
+    <edge id=":clusterJ13_J17_0" function="internal">
+        <lane id=":clusterJ13_J17_0_0" index="0" speed="13.89" length="15.66" shape="263.15,-102.74 259.08,-87.80"/>
+        <lane id=":clusterJ13_J17_0_1" index="1" speed="13.89" length="15.66" shape="260.09,-103.70 256.00,-88.68"/>
+        <lane id=":clusterJ13_J17_0_2" index="2" speed="13.89" length="15.66" shape="260.09,-103.70 258.28,-99.37 256.43,-96.65 254.63,-93.92 252.92,-89.56"/>
+    </edge>
+
+    <edge id="E0" from="J_Satpayev_Seifullin" to="clusterJ13_J17" priority="-1" spreadType="center" shape="274.13,-142.97 261.62,-103.22">
+        <lane id="E0_0" index="0" speed="13.89" length="41.67" shape="275.66,-142.49 263.15,-102.74"/>
+        <lane id="E0_1" index="1" speed="13.89" length="41.67" shape="272.60,-143.45 260.09,-103.70"/>
+    </edge>
+    <edge id="E_Abay_BE_Jas" from="B_Abay_E" to="J2" priority="-1" spreadType="center" shape="414.02,292.38 406.32,291.93 341.07,285.64 298.46,281.73 284.65,280.53">
+        <lane id="E_Abay_BE_Jas_0" index="0" allow="bus" speed="13.89" length="132.32" shape="413.74,297.17 405.95,296.72 340.62,290.42 298.03,286.51 281.84,285.10"/>
+        <lane id="E_Abay_BE_Jas_1" index="1" speed="13.89" length="132.32" shape="413.93,293.98 406.20,293.53 340.92,287.23 298.32,283.32 282.12,281.92"/>
+        <lane id="E_Abay_BE_Jas_2" index="2" speed="13.89" length="132.32" shape="414.11,290.78 406.44,290.33 341.22,284.05 298.60,280.14 282.40,278.73"/>
+        <lane id="E_Abay_BE_Jas_3" index="3" speed="13.89" length="132.32" shape="414.30,287.59 406.69,287.14 341.52,280.86 298.89,276.95 282.68,275.54"/>
+    </edge>
+    <edge id="E_Abay_BE_Jas.129" from="J2" to="J_Abay_Seifullin" priority="-1" spreadType="center" shape="279.87,280.11 261.59,278.52 255.10,277.95">
+        <lane id="E_Abay_BE_Jas.129_0" index="0" speed="13.89" length="36.46" shape="279.45,284.89 261.17,283.30 243.12,281.72"/>
+        <lane id="E_Abay_BE_Jas.129_1" index="1" speed="13.89" length="36.46" shape="279.73,281.70 261.45,280.11 243.40,278.53"/>
+        <lane id="E_Abay_BE_Jas.129_2" index="2" speed="13.89" length="36.46" shape="280.01,278.52 261.73,276.93 243.68,275.34"/>
+        <lane id="E_Abay_BE_Jas.129_3" index="3" speed="13.89" length="36.46" shape="280.29,275.33 262.01,273.74 243.96,272.15"/>
+    </edge>
+    <edge id="E_Abay_BW_N1" from="B_Abay_W" to="N_Abay_1" priority="-1" spreadType="center" shape="-525.90,187.88 -513.04,188.80 -483.97,191.43 -463.88,193.12 -450.33,194.18">
+        <lane id="E_Abay_BW_N1_0" index="0" allow="bus" speed="13.89" length="75.83" shape="-525.56,183.09 -512.65,184.02 -483.55,186.65 -463.49,188.34 -449.96,189.39"/>
+        <lane id="E_Abay_BW_N1_1" index="1" speed="13.89" length="75.83" shape="-525.79,186.28 -512.91,187.21 -483.83,189.84 -463.75,191.53 -450.21,192.58"/>
+        <lane id="E_Abay_BW_N1_2" index="2" speed="13.89" length="75.83" shape="-526.01,189.48 -513.17,190.39 -484.11,193.02 -464.01,194.71 -450.45,195.78"/>
+        <lane id="E_Abay_BW_N1_3" index="3" speed="13.89" length="75.83" shape="-526.24,192.67 -513.43,193.58 -484.39,196.21 -464.27,197.90 -450.70,198.97"/>
+    </edge>
+    <edge id="E_Abay_Jab_B1" from="J_Abay_Baitursynov" to="J4" priority="-1" spreadType="center" shape="-364.38,219.61 -375.77,219.20 -382.43,218.15">
+        <lane id="E_Abay_Jab_B1_0" index="0" speed="13.89" length="18.14" shape="-364.50,222.81 -376.08,222.39 -382.93,221.31"/>
+        <lane id="E_Abay_Jab_B1_1" index="1" speed="13.89" length="18.14" shape="-364.38,219.61 -375.77,219.20 -382.43,218.15"/>
+        <lane id="E_Abay_Jab_B1_2" index="2" speed="13.89" length="18.14" shape="-364.26,216.41 -375.46,216.01 -381.93,214.99"/>
+    </edge>
+    <edge id="E_Abay_Jab_B1.20" from="J4" to="B1" priority="-1" spreadType="center" shape="-383.89,217.89 -394.07,216.23 -407.51,212.78 -426.57,210.83 -443.05,209.54 -465.93,207.32 -488.71,205.19 -511.01,203.38 -527.06,201.68">
+        <lane id="E_Abay_Jab_B1.20_0" index="0" allow="bus" speed="13.89" length="144.26" shape="-384.41,221.05 -394.73,219.37 -408.07,215.94 -426.86,214.02 -443.33,212.73 -466.23,210.51 -488.99,208.38 -511.31,206.57 -527.40,204.86"/>
+        <lane id="E_Abay_Jab_B1.20_1" index="1" speed="13.89" length="144.26" shape="-383.89,217.89 -394.07,216.23 -407.51,212.78 -426.57,210.83 -443.05,209.54 -465.93,207.32 -488.71,205.19 -511.01,203.38 -527.06,201.68"/>
+        <lane id="E_Abay_Jab_B1.20_2" index="2" speed="13.89" length="144.26" shape="-383.37,214.73 -393.41,213.09 -406.95,209.62 -426.28,207.64 -442.77,206.35 -465.63,204.13 -488.43,202.00 -510.71,200.19 -526.72,198.50"/>
+    </edge>
+    <edge id="E_Abay_Jab_N4" from="J_Abay_Baitursynov" to="N_Abay_4" priority="-1" spreadType="center" shape="-318.46,205.41 -297.08,206.90 -286.21,207.95">
+        <lane id="E_Abay_Jab_N4_0" index="0" speed="13.89" length="26.32" shape="-312.22,202.64 -296.81,203.71 -285.90,204.76"/>
+        <lane id="E_Abay_Jab_N4_1" index="1" speed="13.89" length="26.32" shape="-312.45,205.83 -297.08,206.90 -286.21,207.95"/>
+        <lane id="E_Abay_Jab_N4_2" index="2" speed="13.89" length="26.32" shape="-312.67,209.02 -297.35,210.09 -286.52,211.14"/>
+    </edge>
+    <edge id="E_Abay_Jam_N3" from="J_Abay_Masanchi" to="J5" priority="-1" spreadType="center" shape="-73.84,245.68 -84.43,245.27 -104.87,243.16">
+        <lane id="E_Abay_Jam_N3_0" index="0" speed="13.89" length="31.15" shape="-74.03,250.48 -84.77,250.06 -105.36,247.93"/>
+        <lane id="E_Abay_Jam_N3_1" index="1" speed="13.89" length="31.15" shape="-73.90,247.28 -84.54,246.87 -105.03,244.75"/>
+        <lane id="E_Abay_Jam_N3_2" index="2" speed="13.89" length="31.15" shape="-73.78,244.08 -84.32,243.67 -104.71,241.57"/>
+        <lane id="E_Abay_Jam_N3_3" index="3" speed="13.89" length="31.15" shape="-73.65,240.88 -84.09,240.48 -104.38,238.39"/>
+    </edge>
+    <edge id="E_Abay_Jam_N3.30" from="J5" to="N_Abay_3" priority="-1" spreadType="center" shape="-105.54,243.08 -121.55,241.52 -197.46,234.23 -233.89,230.88 -259.54,228.14 -268.49,227.35">
+        <lane id="E_Abay_Jam_N3.30_0" index="0" allow="bus" speed="13.89" length="172.33" shape="-106.01,247.86 -122.01,246.30 -197.91,239.01 -234.36,235.66 -260.01,232.92 -277.50,231.37"/>
+        <lane id="E_Abay_Jam_N3.30_1" index="1" speed="13.89" length="172.33" shape="-105.70,244.67 -121.70,243.11 -197.61,235.82 -234.05,232.47 -259.70,229.73 -277.22,228.19"/>
+        <lane id="E_Abay_Jam_N3.30_2" index="2" speed="13.89" length="172.33" shape="-105.38,241.49 -121.40,239.93 -197.31,232.64 -233.73,229.29 -259.38,226.55 -276.94,225.00"/>
+        <lane id="E_Abay_Jam_N3.30_3" index="3" speed="13.89" length="172.33" shape="-105.07,238.30 -121.09,236.74 -197.01,229.45 -233.42,226.10 -259.07,223.36 -276.66,221.81"/>
+    </edge>
+    <edge id="E_Abay_Jan_Jas" from="J_Abay_Masanchi" to="J44" priority="-1" spreadType="center" shape="-41.92,231.88 -9.70,234.10">
+        <lane id="E_Abay_Jan_Jas_0" index="0" speed="13.89" length="32.30" shape="-41.59,227.09 -9.37,229.31"/>
+        <lane id="E_Abay_Jan_Jas_1" index="1" speed="13.89" length="32.30" shape="-41.81,230.28 -9.59,232.50"/>
+        <lane id="E_Abay_Jan_Jas_2" index="2" speed="13.89" length="32.30" shape="-42.03,233.48 -9.81,235.70"/>
+        <lane id="E_Abay_Jan_Jas_3" index="3" speed="13.89" length="32.30" shape="-42.25,236.67 -10.03,238.89"/>
+    </edge>
+    <edge id="E_Abay_Jan_Jas.215" from="J1" to="J_Abay_Seifullin" priority="-1" spreadType="center" shape="172.55,252.38 195.98,254.23">
+        <lane id="E_Abay_Jan_Jas.215_0" index="0" speed="13.89" length="30.50" shape="171.10,247.45 201.43,249.85"/>
+        <lane id="E_Abay_Jan_Jas.215_1" index="1" speed="13.89" length="30.50" shape="170.85,250.64 201.23,253.04"/>
+        <lane id="E_Abay_Jan_Jas.215_2" index="2" speed="13.89" length="30.50" shape="170.59,253.83 201.02,256.23"/>
+        <lane id="E_Abay_Jan_Jas.215_3" index="3" speed="13.89" length="30.50" shape="170.34,257.02 200.82,259.43"/>
+    </edge>
+    <edge id="E_Abay_Jan_Jas.33" from="J44" to="J1" priority="-1" spreadType="center" shape="-6.74,234.56 73.13,242.54 149.56,249.55 168.30,251.86">
+        <lane id="E_Abay_Jan_Jas.33_0" index="0" allow="bus" speed="13.89" length="175.90" shape="-6.26,229.78 73.59,237.76 150.07,244.78 168.89,247.10"/>
+        <lane id="E_Abay_Jan_Jas.33_1" index="1" speed="13.89" length="175.90" shape="-6.58,232.97 73.28,240.95 149.73,247.96 168.50,250.27"/>
+        <lane id="E_Abay_Jan_Jas.33_2" index="2" speed="13.89" length="175.90" shape="-6.90,236.15 72.98,244.13 149.39,251.14 168.10,253.45"/>
+        <lane id="E_Abay_Jan_Jas.33_3" index="3" speed="13.89" length="175.90" shape="-7.22,239.34 72.67,247.32 149.05,254.32 167.71,256.62"/>
+    </edge>
+    <edge id="E_Abay_Jas_B5" from="J_Abay_Seifullin" to="J7" priority="-1" spreadType="center" shape="245.07,259.61 270.72,261.87">
+        <lane id="E_Abay_Jas_B5_0" index="0" speed="13.89" length="25.75" shape="245.49,254.83 271.14,257.09"/>
+        <lane id="E_Abay_Jas_B5_1" index="1" speed="13.89" length="25.75" shape="245.21,258.02 270.86,260.28"/>
+        <lane id="E_Abay_Jas_B5_2" index="2" speed="13.89" length="25.75" shape="244.93,261.20 270.58,263.46"/>
+        <lane id="E_Abay_Jas_B5_3" index="3" speed="13.89" length="25.75" shape="244.65,264.39 270.30,266.65"/>
+    </edge>
+    <edge id="E_Abay_Jas_B5.25" from="J7" to="B5" priority="-1" spreadType="center" shape="271.58,262.04 303.91,264.73 362.13,269.92 395.69,273.38 412.05,274.84">
+        <lane id="E_Abay_Jas_B5.25_0" index="0" allow="bus" speed="13.89" length="141.06" shape="271.98,257.26 304.32,259.95 362.59,265.14 396.15,268.60 412.48,270.06"/>
+        <lane id="E_Abay_Jas_B5.25_1" index="1" speed="13.89" length="141.06" shape="271.71,260.45 304.05,263.14 362.28,268.33 395.84,271.79 412.19,273.25"/>
+        <lane id="E_Abay_Jas_B5.25_2" index="2" speed="13.89" length="141.06" shape="271.45,263.63 303.77,266.32 361.98,271.51 395.54,274.97 411.91,276.43"/>
+        <lane id="E_Abay_Jas_B5.25_3" index="3" speed="13.89" length="141.06" shape="271.18,266.82 303.50,269.51 361.67,274.70 395.23,278.16 411.62,279.62"/>
+    </edge>
+    <edge id="E_Abay_Jas_Jam" from="J_Abay_Seifullin" to="J6" priority="-1" spreadType="center" shape="202.48,272.54 192.41,271.90 168.29,269.14">
+        <lane id="E_Abay_Jas_Jam_0" index="0" speed="13.89" length="31.88" shape="199.69,277.17 191.98,276.68 167.74,273.91"/>
+        <lane id="E_Abay_Jas_Jam_1" index="1" speed="13.89" length="31.88" shape="199.90,273.98 192.27,273.49 168.11,270.73"/>
+        <lane id="E_Abay_Jas_Jam_2" index="2" speed="13.89" length="31.88" shape="200.10,270.79 192.55,270.31 168.47,267.55"/>
+        <lane id="E_Abay_Jas_Jam_3" index="3" speed="13.89" length="31.88" shape="200.30,267.59 192.84,267.12 168.84,264.37"/>
+    </edge>
+    <edge id="E_Abay_Jas_Jam.214" from="J3" to="J_Abay_Masanchi" priority="-1" spreadType="center" shape="-10.70,252.03 -32.45,249.98">
+        <lane id="E_Abay_Jas_Jam.214_0" index="0" speed="13.89" length="34.99" shape="-8.71,257.04 -43.43,253.77"/>
+        <lane id="E_Abay_Jas_Jam.214_1" index="1" speed="13.89" length="34.99" shape="-8.41,253.85 -43.21,250.57"/>
+        <lane id="E_Abay_Jas_Jam.214_2" index="2" speed="13.89" length="34.99" shape="-8.11,250.67 -42.99,247.38"/>
+        <lane id="E_Abay_Jas_Jam.214_3" index="3" speed="13.89" length="34.99" shape="-7.81,247.48 -42.77,244.19"/>
+    </edge>
+    <edge id="E_Abay_Jas_Jam.34" from="J6" to="J3" priority="-1" spreadType="center" shape="167.40,269.04 87.06,261.22 -5.53,252.52">
+        <lane id="E_Abay_Jas_Jam.34_0" index="0" allow="bus" speed="13.89" length="173.72" shape="166.93,273.82 86.60,266.00 -5.98,257.30"/>
+        <lane id="E_Abay_Jas_Jam.34_1" index="1" speed="13.89" length="173.72" shape="167.24,270.63 86.91,262.81 -5.68,254.11"/>
+        <lane id="E_Abay_Jas_Jam.34_2" index="2" speed="13.89" length="173.72" shape="167.56,267.45 87.21,259.63 -5.38,250.93"/>
+        <lane id="E_Abay_Jas_Jam.34_3" index="3" speed="13.89" length="173.72" shape="167.87,264.26 87.52,256.44 -5.08,247.74"/>
+    </edge>
+    <edge id="E_Abay_N1_N2" from="N_Abay_1" to="N_Abay_2" priority="-1" spreadType="center" shape="-429.37,194.13 -417.91,194.68">
+        <lane id="E_Abay_N1_N2_0" index="0" speed="13.89" length="11.47" shape="-429.06,187.74 -417.60,188.29"/>
+        <lane id="E_Abay_N1_N2_1" index="1" speed="13.89" length="11.47" shape="-429.22,190.93 -417.76,191.48"/>
+        <lane id="E_Abay_N1_N2_2" index="2" speed="13.89" length="11.47" shape="-429.37,194.13 -417.91,194.68"/>
+        <lane id="E_Abay_N1_N2_3" index="3" speed="13.89" length="11.47" shape="-429.52,197.33 -418.06,197.88"/>
+        <lane id="E_Abay_N1_N2_4" index="4" speed="13.89" length="11.47" shape="-429.68,200.52 -418.22,201.07"/>
+    </edge>
+    <edge id="E_Abay_N2_Jab" from="N_Abay_2" to="J_Abay_Baitursynov" priority="-1" spreadType="center" shape="-384.61,199.68 -381.88,199.95 -365.49,200.82">
+        <lane id="E_Abay_N2_Jab_0" index="0" speed="13.89" length="20.94" shape="-383.82,191.72 -381.27,191.97 -363.42,192.92"/>
+        <lane id="E_Abay_N2_Jab_1" index="1" speed="13.89" length="20.94" shape="-384.14,194.90 -381.52,195.16 -363.53,196.12"/>
+        <lane id="E_Abay_N2_Jab_2" index="2" speed="13.89" length="20.94" shape="-384.45,198.09 -381.76,198.35 -363.65,199.32"/>
+        <lane id="E_Abay_N2_Jab_3" index="3" speed="13.89" length="20.94" shape="-384.77,201.27 -382.00,201.55 -363.76,202.51"/>
+        <lane id="E_Abay_N2_Jab_4" index="4" speed="13.89" length="20.94" shape="-385.08,204.46 -382.24,204.74 -363.88,205.71"/>
+        <lane id="E_Abay_N2_Jab_5" index="5" speed="13.89" length="20.94" shape="-385.40,207.64 -382.49,207.93 -363.99,208.91"/>
+    </edge>
+    <edge id="E_Abay_N3_Jab" from="N_Abay_3" to="J_Abay_Baitursynov" priority="-1" spreadType="center" shape="-293.44,222.89 -299.10,222.45 -314.88,221.63">
+        <lane id="E_Abay_N3_Jab_0" index="0" speed="13.89" length="20.15" shape="-293.94,229.27 -299.51,228.84 -314.00,228.08"/>
+        <lane id="E_Abay_N3_Jab_1" index="1" speed="13.89" length="20.15" shape="-293.69,226.08 -299.31,225.64 -313.78,224.89"/>
+        <lane id="E_Abay_N3_Jab_2" index="2" speed="13.89" length="20.15" shape="-293.44,222.89 -299.10,222.45 -313.55,221.70"/>
+        <lane id="E_Abay_N3_Jab_3" index="3" speed="13.89" length="20.15" shape="-293.19,219.70 -298.89,219.26 -313.33,218.51"/>
+        <lane id="E_Abay_N3_Jab_4" index="4" speed="13.89" length="20.15" shape="-292.94,216.51 -298.69,216.06 -313.11,215.31"/>
+    </edge>
+    <edge id="E_Abay_N4_Jam" from="N_Abay_4" to="J0" priority="-1" spreadType="center" shape="-269.71,210.18 -259.90,211.18 -209.46,216.03 -104.28,226.22">
+        <lane id="E_Abay_N4_Jam_0" index="0" allow="bus" speed="13.89" length="166.21" shape="-269.22,205.40 -259.43,206.40 -209.00,211.25 -103.82,221.44"/>
+        <lane id="E_Abay_N4_Jam_1" index="1" speed="13.89" length="166.21" shape="-269.55,208.59 -259.74,209.59 -209.31,214.44 -104.13,224.63"/>
+        <lane id="E_Abay_N4_Jam_2" index="2" speed="13.89" length="166.21" shape="-269.87,211.77 -260.06,212.77 -209.61,217.62 -104.43,227.81"/>
+        <lane id="E_Abay_N4_Jam_3" index="3" speed="13.89" length="166.21" shape="-270.20,214.96 -260.37,215.96 -209.92,220.81 -104.74,231.00"/>
+    </edge>
+    <edge id="E_Abay_N4_Jam.172" from="J0" to="J_Abay_Masanchi" priority="-1" spreadType="center" shape="-98.14,226.81 -94.08,227.10 -83.46,227.86">
+        <lane id="E_Abay_N4_Jam.172_0" index="0" speed="13.89" length="27.92" shape="-100.69,221.82 -93.74,222.31 -72.99,223.80"/>
+        <lane id="E_Abay_N4_Jam.172_1" index="1" speed="13.89" length="27.92" shape="-100.92,225.01 -93.97,225.50 -73.12,227.00"/>
+        <lane id="E_Abay_N4_Jam.172_2" index="2" speed="13.89" length="27.92" shape="-101.14,228.20 -94.19,228.70 -73.24,230.20"/>
+        <lane id="E_Abay_N4_Jam.172_3" index="3" speed="13.89" length="27.92" shape="-101.37,231.39 -94.42,231.89 -73.36,233.39"/>
+    </edge>
+    <edge id="E_Baitursynov_BN_Jab" from="B_Baitursynov_N" to="J_Abay_Baitursynov" priority="-1" spreadType="center" shape="-358.32,341.33 -349.40,247.50">
+        <lane id="E_Baitursynov_BN_Jab_0" index="0" speed="13.89" length="105.89" shape="-359.91,341.18 -349.89,235.76"/>
+        <lane id="E_Baitursynov_BN_Jab_1" index="1" speed="13.89" length="105.89" shape="-356.73,341.48 -346.71,236.06"/>
+    </edge>
+    <edge id="E_Baitursynov_BS_N9" from="B_Baitursynov_S" to="N_Baitursynov_9" priority="-1" spreadType="center" shape="-169.68,-433.46 -200.83,-400.01 -219.75,-379.37 -230.84,-367.33 -244.03,-352.32 -253.77,-336.60">
+        <lane id="E_Baitursynov_BS_N9_0" index="0" speed="13.89" length="116.23" shape="-169.68,-433.46 -200.83,-400.01 -219.75,-379.37 -230.84,-367.33 -244.03,-352.32 -247.28,-347.08"/>
+    </edge>
+    <edge id="E_Baitursynov_Jab_" from="J_Abay_Baitursynov" to="N_Baitursynov_1" priority="-1" spreadType="center" shape="-360.83,193.98 -351.76,188.90 -338.33,178.67 -331.20,166.75">
+        <lane id="E_Baitursynov_Jab__0" index="0" speed="13.89" length="32.18" shape="-355.43,190.96 -351.76,188.90 -338.33,178.67 -332.64,169.15"/>
+    </edge>
+    <edge id="E_Baitursynov_Jab_B2" from="J_Abay_Baitursynov" to="B2" priority="-1" spreadType="center" shape="-341.46,236.56 -347.20,297.24 -349.84,323.05 -352.32,350.65">
+        <lane id="E_Baitursynov_Jab_B2_0" index="0" speed="13.89" length="114.61" shape="-339.87,236.71 -345.61,297.40 -348.25,323.20 -350.73,350.79"/>
+        <lane id="E_Baitursynov_Jab_B2_1" index="1" speed="13.89" length="114.61" shape="-343.05,236.41 -348.79,297.08 -351.43,322.90 -353.91,350.51"/>
+    </edge>
+    <edge id="E_Baitursynov_Jab_N1" from="J_Abay_Baitursynov" to="N_Baitursynov_1" priority="-1" shape="-325.71,190.09 -324.68,175.44 -324.21,170.26">
+        <lane id="E_Baitursynov_Jab_N1_0" index="0" speed="13.89" length="19.45" shape="-330.50,189.75 -329.46,175.05 -329.04,170.32"/>
+        <lane id="E_Baitursynov_Jab_N1_1" index="1" speed="13.89" length="19.45" shape="-327.31,189.98 -326.27,175.31 -325.85,170.61"/>
+    </edge>
+    <edge id="E_Baitursynov_Jsb_N4" from="J_Satpayev_Baitursynov" to="N_Baitursynov_4" priority="-1" spreadType="center" shape="-280.17,-194.21 -285.54,-137.83 -290.95,-84.24 -294.03,-50.73 -298.58,-8.87 -301.64,14.46 -302.21,18.44">
+        <lane id="E_Baitursynov_Jsb_N4_0" index="0" speed="13.89" length="213.81" shape="-278.58,-194.06 -283.95,-137.67 -289.36,-84.09 -292.44,-50.57 -296.99,-8.68 -300.05,14.67 -300.63,18.67"/>
+        <lane id="E_Baitursynov_Jsb_N4_1" index="1" speed="13.89" length="213.81" shape="-281.76,-194.36 -287.13,-137.99 -292.54,-84.39 -295.62,-50.89 -300.17,-9.06 -303.23,14.25 -303.79,18.21"/>
+    </edge>
+    <edge id="E_Baitursynov_Jsb_N8" from="J_Satpayev_Baitursynov" to="N_Baitursynov_8" priority="-1" shape="-280.31,-235.86 -277.50,-262.18 -276.02,-279.47 -274.56,-290.09 -274.02,-294.44">
+        <lane id="E_Baitursynov_Jsb_N8_0" index="0" speed="13.89" length="59.01" shape="-288.26,-236.71 -285.46,-262.95 -283.97,-280.36 -282.49,-291.15 -281.96,-295.43"/>
+        <lane id="E_Baitursynov_Jsb_N8_1" index="1" speed="13.89" length="59.01" shape="-285.08,-236.37 -282.28,-262.64 -280.79,-280.00 -279.32,-290.73 -278.78,-295.03"/>
+        <lane id="E_Baitursynov_Jsb_N8_2" index="2" speed="13.89" length="59.01" shape="-281.90,-236.03 -279.09,-262.33 -277.61,-279.65 -276.15,-290.30 -275.61,-294.64"/>
+    </edge>
+    <edge id="E_Baitursynov_N10_B8" from="N_Baitursynov_10" to="B8" priority="-1" shape="-252.75,-349.05 -174.10,-434.47">
+        <lane id="E_Baitursynov_N10_B8_0" index="0" speed="13.89" length="116.11" shape="-253.93,-350.13 -175.28,-435.55"/>
+    </edge>
+    <edge id="E_Baitursynov_N1_N2" from="N_Baitursynov_1" to="N_Baitursynov_2" priority="-1" shape="-322.02,152.34 -320.69,137.81 -319.34,119.93">
+        <lane id="E_Baitursynov_N1_N2_0" index="0" speed="13.89" length="32.45" shape="-329.99,151.61 -328.66,137.14 -327.32,119.33"/>
+        <lane id="E_Baitursynov_N1_N2_1" index="1" speed="13.89" length="32.45" shape="-326.80,151.90 -325.47,137.41 -324.13,119.57"/>
+        <lane id="E_Baitursynov_N1_N2_2" index="2" speed="13.89" length="32.45" shape="-323.61,152.19 -322.28,137.68 -320.94,119.81"/>
+    </edge>
+    <edge id="E_Baitursynov_N2_N3" from="N_Baitursynov_2" to="N_Baitursynov_3" priority="-1" shape="-317.31,99.29 -310.13,30.83">
+        <lane id="E_Baitursynov_N2_N3_0" index="0" speed="13.89" length="68.84" shape="-322.08,98.79 -314.90,30.33"/>
+        <lane id="E_Baitursynov_N2_N3_1" index="1" speed="13.89" length="68.84" shape="-318.90,99.12 -311.72,30.66"/>
+    </edge>
+    <edge id="E_Baitursynov_N4_Jab" from="N_Baitursynov_4" to="J_Abay_Baitursynov" priority="-1" spreadType="center" shape="-304.31,35.75 -307.09,52.34 -308.83,76.52 -311.63,101.34 -313.52,125.07 -315.19,140.26 -317.22,161.23 -319.09,181.19">
+        <lane id="E_Baitursynov_N4_Jab_0" index="0" speed="13.89" length="155.59" shape="-301.15,36.28 -303.91,52.72 -305.64,76.81 -308.44,101.65 -310.33,125.37 -312.01,140.59 -314.03,161.53 -316.77,190.72"/>
+        <lane id="E_Baitursynov_N4_Jab_1" index="1" speed="13.89" length="155.59" shape="-304.31,35.75 -307.09,52.34 -308.83,76.52 -311.63,101.34 -313.52,125.07 -315.19,140.26 -317.22,161.23 -319.96,190.49"/>
+        <lane id="E_Baitursynov_N4_Jab_2" index="2" speed="13.89" length="155.59" shape="-307.47,35.22 -310.27,51.96 -312.02,76.23 -314.82,101.03 -316.71,124.77 -318.37,139.93 -320.41,160.93 -323.15,190.27"/>
+    </edge>
+    <edge id="E_Baitursynov_N5_Jsb" from="N_Baitursynov_5" to="J_Satpayev_Baitursynov" priority="-1" spreadType="center" shape="-268.26,-270.18 -269.77,-258.12 -270.64,-251.42 -271.48,-240.38">
+        <lane id="E_Baitursynov_N5_Jsb_0" index="0" speed="13.89" length="35.42" shape="-263.50,-269.58 -265.01,-257.52 -265.86,-250.93 -267.12,-234.45"/>
+        <lane id="E_Baitursynov_N5_Jsb_1" index="1" speed="13.89" length="35.42" shape="-266.67,-269.98 -268.18,-257.92 -269.05,-251.26 -270.30,-234.79"/>
+        <lane id="E_Baitursynov_N5_Jsb_2" index="2" speed="13.89" length="35.42" shape="-269.85,-270.38 -271.36,-258.32 -272.23,-251.58 -273.48,-235.13"/>
+        <lane id="E_Baitursynov_N5_Jsb_3" index="3" speed="13.89" length="35.42" shape="-273.02,-270.78 -274.53,-258.72 -275.42,-251.91 -276.67,-235.47"/>
+    </edge>
+    <edge id="E_Baitursynov_N6_N5" from="N_Baitursynov_6" to="N_Baitursynov_5" priority="-1" spreadType="center" shape="-264.35,-295.18 -265.65,-282.32">
+        <lane id="E_Baitursynov_N6_N5_0" index="0" speed="13.89" length="12.93" shape="-261.17,-294.86 -262.47,-282.00"/>
+        <lane id="E_Baitursynov_N6_N5_1" index="1" speed="13.89" length="12.93" shape="-264.35,-295.18 -265.65,-282.32"/>
+        <lane id="E_Baitursynov_N6_N5_2" index="2" speed="13.89" length="12.93" shape="-267.53,-295.50 -268.83,-282.64"/>
+    </edge>
+    <edge id="E_Baitursynov_N8_N10" from="N_Baitursynov_8" to="N_Baitursynov_10" priority="-1" shape="-270.41,-313.14 -266.38,-326.37 -262.23,-334.76">
+        <lane id="E_Baitursynov_N8_N10_0" index="0" speed="13.89" length="23.72" shape="-275.00,-314.54 -270.86,-328.15 -266.53,-336.89"/>
+        <lane id="E_Baitursynov_N8_N10_1" index="1" speed="13.89" length="23.72" shape="-271.94,-313.61 -267.87,-326.96 -263.66,-335.47"/>
+    </edge>
+    <edge id="E_Baitursynov_N9_N6" from="N_Baitursynov_9" to="N_Baitursynov_6" priority="-1" spreadType="center" shape="-253.77,-336.60 -261.61,-315.61 -262.86,-306.47">
+        <lane id="E_Baitursynov_N9_N6_0" index="0" speed="13.89" length="35.48" shape="-250.92,-339.65 -260.05,-315.22 -261.27,-306.25"/>
+        <lane id="E_Baitursynov_N9_N6_1" index="1" speed="13.89" length="35.48" shape="-253.92,-340.76 -263.17,-316.00 -264.45,-306.69"/>
+    </edge>
+    <edge id="E_Masanchi_BN_Jam" from="B_Masanchi_N" to="J_Abay_Masanchi" priority="-1" spreadType="center" shape="-70.25,344.30 -64.83,275.87">
+        <lane id="E_Masanchi_BN_Jam_0" index="0" speed="13.89" length="75.50" shape="-71.85,344.17 -65.88,268.92"/>
+        <lane id="E_Masanchi_BN_Jam_1" index="1" speed="13.89" length="75.50" shape="-68.65,344.43 -62.69,269.16"/>
+    </edge>
+    <edge id="E_Masanchi_Jam_B3" from="J_Abay_Masanchi" to="B3" priority="-1" spreadType="center" shape="-57.30,269.58 -64.13,357.93">
+        <lane id="E_Masanchi_Jam_B3_0" index="0" speed="13.89" length="88.61" shape="-55.70,269.70 -62.53,358.05"/>
+        <lane id="E_Masanchi_Jam_B3_1" index="1" speed="13.89" length="88.61" shape="-58.90,269.46 -65.73,357.81"/>
+    </edge>
+    <edge id="E_Masanchi_Jam_N1" from="J_Abay_Masanchi" to="N_Masanchi_1" priority="-1" shape="-64.61,218.56 -51.59,81.88">
+        <lane id="E_Masanchi_Jam_N1_0" index="0" speed="13.89" length="135.87" shape="-66.20,218.41 -53.32,83.16"/>
+    </edge>
+    <edge id="E_Masanchi_Jsm_N1" from="J_Satpayev_Masanchi" to="N_Masanchi_1" priority="-1" shape="-13.77,-180.19 -16.51,-150.87 -21.52,-109.69 -26.68,-68.49 -31.05,-22.45 -36.76,34.03 -41.35,84.20">
+        <lane id="E_Masanchi_Jsm_N1_0" index="0" speed="13.89" length="257.61" shape="-12.29,-178.80 -14.92,-150.70 -19.93,-109.49 -25.09,-68.31 -29.46,-22.29 -35.17,34.18 -39.12,77.39"/>
+    </edge>
+    <edge id="E_Masanchi_N1_Jam" from="N_Masanchi_1" to="J_Abay_Masanchi" priority="-1" shape="-41.35,84.20 -52.11,207.50">
+        <lane id="E_Masanchi_N1_Jam_0" index="0" speed="13.89" length="135.98" shape="-39.76,84.34 -51.58,219.80"/>
+    </edge>
+    <edge id="E_Masanchi_N1_Jsm" from="N_Masanchi_1" to="J_Satpayev_Masanchi" priority="-1" shape="-51.05,76.28 -35.05,-96.11 -27.99,-169.66">
+        <lane id="E_Masanchi_N1_Jsm_0" index="0" speed="13.89" length="257.59" shape="-52.64,76.13 -36.64,-96.26 -28.57,-180.33"/>
+    </edge>
+    <edge id="E_N3_Jsb" from="N_Baitursynov_3" to="J_Satpayev_Baitursynov" priority="-1" shape="-304.20,0.28 -303.10,-13.14 -301.65,-29.22 -297.97,-64.30 -294.40,-97.87 -290.19,-139.06 -285.10,-188.48">
+        <lane id="E_N3_Jsb_0" index="0" speed="13.89" length="195.96" shape="-312.17,-0.37 -311.07,-13.83 -309.61,-30.00 -305.93,-65.14 -302.36,-98.70 -298.15,-139.88 -292.43,-195.38"/>
+        <lane id="E_N3_Jsb_1" index="1" speed="13.89" length="195.96" shape="-308.98,-0.11 -307.88,-13.55 -306.43,-29.69 -302.74,-64.80 -299.17,-98.37 -294.96,-139.55 -289.25,-195.07"/>
+        <lane id="E_N3_Jsb_2" index="2" speed="13.89" length="195.96" shape="-305.79,0.15 -304.69,-13.28 -303.24,-29.38 -299.56,-64.47 -295.99,-98.04 -291.78,-139.22 -286.06,-194.77"/>
+    </edge>
+    <edge id="E_Satpayev_BE_Jss" from="B_Satpayev_E" to="J_Satpayev_Seifullin" priority="-1" spreadType="center" shape="467.22,-140.36 447.15,-141.90 416.46,-144.87 400.12,-146.38 358.43,-151.34 338.80,-153.07 302.99,-155.30">
+        <lane id="E_Satpayev_BE_Jss_0" index="0" speed="13.89" length="168.78" shape="466.98,-137.17 446.87,-138.71 416.16,-141.68 399.78,-143.20 358.10,-148.16 338.56,-149.88 299.12,-152.33"/>
+        <lane id="E_Satpayev_BE_Jss_1" index="1" speed="13.89" length="168.78" shape="467.22,-140.36 447.15,-141.90 416.46,-144.87 400.12,-146.38 358.43,-151.34 338.80,-153.07 299.16,-155.54"/>
+        <lane id="E_Satpayev_BE_Jss_2" index="2" speed="13.89" length="168.78" shape="467.46,-143.55 447.43,-145.09 416.76,-148.06 400.46,-149.56 358.76,-154.52 339.04,-156.26 299.20,-158.74"/>
+    </edge>
+    <edge id="E_Satpayev_BW_Jsb" from="B_Satpayev_W" to="J_Satpayev_Baitursynov" priority="-1" spreadType="center" shape="-458.23,-233.64 -423.45,-230.88 -369.46,-226.46 -315.78,-223.45">
+        <lane id="E_Satpayev_BW_Jsb_0" index="0" speed="13.89" length="152.32" shape="-458.10,-235.23 -423.32,-232.47 -369.35,-228.06 -306.17,-224.51"/>
+        <lane id="E_Satpayev_BW_Jsb_1" index="1" speed="13.89" length="152.32" shape="-458.36,-232.05 -423.58,-229.29 -369.57,-224.86 -306.42,-221.32"/>
+    </edge>
+    <edge id="E_Satpayev_Jsb_B9" from="J_Satpayev_Baitursynov" to="B9" priority="-1" spreadType="center" shape="-306.90,-215.23 -467.52,-227.88">
+        <lane id="E_Satpayev_Jsb_B9_0" index="0" speed="13.89" length="161.12" shape="-307.03,-213.63 -467.65,-226.28"/>
+        <lane id="E_Satpayev_Jsb_B9_1" index="1" speed="13.89" length="161.12" shape="-306.77,-216.83 -467.39,-229.48"/>
+    </edge>
+    <edge id="E_Satpayev_Jsb_N2" from="J_Satpayev_Baitursynov" to="N_Satpayev_2" priority="-1" spreadType="center" shape="-259.05,-216.65 -231.85,-214.32 -217.55,-212.51 -151.52,-209.09">
+        <lane id="E_Satpayev_Jsb_N2_0" index="0" speed="13.89" length="107.83" shape="-258.91,-218.24 -231.68,-215.91 -217.41,-214.10 -151.44,-210.69"/>
+        <lane id="E_Satpayev_Jsb_N2_1" index="1" speed="13.89" length="107.83" shape="-259.19,-215.06 -232.02,-212.73 -217.69,-210.92 -151.60,-207.49"/>
+    </edge>
+    <edge id="E_Satpayev_Jsm_N1" from="J_Satpayev_Masanchi" to="N_Satpayev_1" priority="-1" spreadType="center" shape="-48.14,-190.22 -76.66,-192.10 -104.56,-194.18 -130.43,-196.32 -151.69,-198.50">
+        <lane id="E_Satpayev_Jsm_N1_0" index="0" speed="13.89" length="103.89" shape="-48.25,-188.62 -76.77,-190.50 -104.69,-192.58 -130.58,-194.73 -151.85,-196.91"/>
+        <lane id="E_Satpayev_Jsm_N1_1" index="1" speed="13.89" length="103.89" shape="-48.03,-191.82 -76.55,-193.70 -104.43,-195.78 -130.28,-197.91 -151.53,-200.09"/>
+    </edge>
+    <edge id="E_Satpayev_Jsm_N4" from="J_Satpayev_Masanchi" to="N_Satpayev_4" priority="-1" spreadType="center" shape="-2.84,-196.00 27.73,-192.92 56.57,-191.07 71.04,-188.73">
+        <lane id="E_Satpayev_Jsm_N4_0" index="0" speed="13.89" length="74.28" shape="-2.68,-197.59 27.86,-194.51 56.75,-192.66 71.30,-190.31"/>
+        <lane id="E_Satpayev_Jsm_N4_1" index="1" speed="13.89" length="74.28" shape="-3.00,-194.41 27.60,-191.33 56.39,-189.48 70.78,-187.15"/>
+    </edge>
+    <edge id="E_Satpayev_JssN3" from="J_Satpayev_Seifullin" to="N_Satpayev_3" priority="-1" spreadType="center" shape="240.38,-160.00 216.91,-162.13 183.40,-165.66 176.46,-166.46 151.81,-170.96 117.75,-175.09 104.47,-176.42 52.92,-180.85 30.33,-182.96">
+        <lane id="E_Satpayev_JssN3_0" index="0" speed="13.89" length="211.39" shape="240.24,-158.41 216.75,-160.54 183.23,-164.07 176.22,-164.88 151.57,-169.38 117.57,-173.50 104.32,-174.83 52.78,-179.26 30.18,-181.37"/>
+        <lane id="E_Satpayev_JssN3_1" index="1" speed="13.89" length="211.39" shape="240.52,-161.59 217.07,-163.72 183.57,-167.25 176.70,-168.04 152.05,-172.54 117.93,-176.68 104.62,-178.01 53.06,-182.44 30.48,-184.55"/>
+    </edge>
+    <edge id="E_Satpayev_Jss_B6" from="J_Satpayev_Seifullin" to="B6" priority="-1" spreadType="center" shape="299.25,-162.77 334.46,-162.33 358.11,-160.30 399.92,-156.16 410.74,-154.83 440.74,-152.26 451.80,-150.74 469.07,-149.62">
+        <lane id="E_Satpayev_Jss_B6_0" index="0" speed="13.89" length="170.45" shape="299.27,-164.37 334.54,-163.93 358.26,-161.89 400.10,-157.75 410.91,-156.42 440.92,-153.85 451.96,-152.33 469.17,-151.22"/>
+        <lane id="E_Satpayev_Jss_B6_1" index="1" speed="13.89" length="170.45" shape="299.23,-161.17 334.38,-160.73 357.96,-158.71 399.74,-154.57 410.57,-153.24 440.56,-150.67 451.64,-149.15 468.97,-148.02"/>
+    </edge>
+    <edge id="E_Satpayev_N1_Jsb" from="N_Satpayev_1" to="J_Satpayev_Baitursynov" priority="-1" spreadType="center" shape="-173.34,-201.70 -187.71,-202.17 -204.23,-203.03 -219.73,-204.00 -228.63,-204.60 -243.65,-206.45 -251.20,-207.08">
+        <lane id="E_Satpayev_N1_Jsb_0" index="0" speed="13.89" length="86.72" shape="-173.44,-198.50 -187.85,-198.97 -204.41,-199.84 -219.94,-200.81 -228.93,-201.41 -243.98,-203.27 -260.08,-204.61"/>
+        <lane id="E_Satpayev_N1_Jsb_1" index="1" speed="13.89" length="86.72" shape="-173.34,-201.70 -187.71,-202.17 -204.23,-203.03 -219.73,-204.00 -228.63,-204.60 -243.65,-206.45 -259.81,-207.80"/>
+        <lane id="E_Satpayev_N1_Jsb_2" index="2" speed="13.89" length="86.72" shape="-173.24,-204.90 -187.57,-205.37 -204.05,-206.22 -219.52,-207.19 -228.33,-207.79 -243.32,-209.63 -259.54,-210.99"/>
+    </edge>
+    <edge id="E_Satpayev_N2_Jsm" from="N_Satpayev_2" to="J_Satpayev_Masanchi" priority="-1" spreadType="center" shape="-134.10,-205.75 -115.64,-204.17 -94.64,-202.36 -67.89,-199.87 -49.44,-198.89">
+        <lane id="E_Satpayev_N2_Jsm_0" index="0" speed="13.89" length="86.81" shape="-133.83,-208.94 -115.37,-207.36 -94.35,-205.55 -67.66,-203.06 -47.36,-201.98"/>
+        <lane id="E_Satpayev_N2_Jsm_1" index="1" speed="13.89" length="86.81" shape="-134.10,-205.75 -115.64,-204.17 -94.64,-202.36 -67.89,-199.87 -47.58,-198.79"/>
+        <lane id="E_Satpayev_N2_Jsm_2" index="2" speed="13.89" length="86.81" shape="-134.37,-202.56 -115.91,-200.98 -94.93,-199.17 -68.12,-196.68 -47.79,-195.60"/>
+    </edge>
+    <edge id="E_Satpayev_N3_Jsm" from="N_Satpayev_3" to="J_Satpayev_Masanchi" priority="-1" spreadType="center" shape="21.44,-184.81 14.20,-185.25 0.31,-186.50">
+        <lane id="E_Satpayev_N3_Jsm_0" index="0" speed="13.89" length="25.29" shape="21.25,-181.62 13.96,-182.06 -4.08,-183.68"/>
+        <lane id="E_Satpayev_N3_Jsm_1" index="1" speed="13.89" length="25.29" shape="21.44,-184.81 14.20,-185.25 -3.76,-186.87"/>
+        <lane id="E_Satpayev_N3_Jsm_2" index="2" speed="13.89" length="25.29" shape="21.63,-188.00 14.44,-188.44 -3.44,-190.05"/>
+    </edge>
+    <edge id="E_Satpayev_N4_Jss" from="N_Satpayev_4" to="J_Satpayev_Seifullin" priority="-1" spreadType="center" shape="79.55,-187.18 97.95,-185.82 131.49,-182.40 152.23,-179.94 177.18,-175.49 188.52,-174.16 218.58,-171.06 236.03,-169.59">
+        <lane id="E_Satpayev_N4_Jss_0" index="0" speed="13.89" length="162.74" shape="79.79,-190.37 98.23,-189.01 131.84,-185.58 152.70,-183.11 177.65,-178.66 188.87,-177.34 218.88,-174.25 241.50,-172.34"/>
+        <lane id="E_Satpayev_N4_Jss_1" index="1" speed="13.89" length="162.74" shape="79.55,-187.18 97.95,-185.82 131.49,-182.40 152.23,-179.94 177.18,-175.49 188.52,-174.16 218.58,-171.06 241.21,-169.15"/>
+        <lane id="E_Satpayev_N4_Jss_2" index="2" speed="13.89" length="162.74" shape="79.31,-183.99 97.67,-182.63 131.14,-179.22 151.76,-176.77 176.71,-172.32 188.17,-170.98 218.28,-167.87 240.92,-165.97"/>
+    </edge>
+    <edge id="E_Seifullin_BN_N1" from="B_Seifullin_N" to="N_Seifullin_1" priority="-1" spreadType="center" shape="202.29,430.09 202.83,405.23 202.88,385.58">
+        <lane id="E_Seifullin_BN_N1_0" index="0" speed="13.89" length="44.52" shape="200.69,430.06 201.23,405.21 201.28,385.58"/>
+        <lane id="E_Seifullin_BN_N1_1" index="1" speed="13.89" length="44.52" shape="203.89,430.12 204.43,405.25 204.48,385.58"/>
+    </edge>
+    <edge id="E_Seifullin_BS_Jss" from="B_Seifullin_S" to="J_Satpayev_Seifullin" priority="-1" spreadType="center" shape="359.89,-370.97 355.00,-350.46 347.70,-324.62 338.57,-295.45 329.64,-268.76 321.53,-249.49 298.20,-197.13">
+        <lane id="E_Seifullin_BS_Jss_0" index="0" speed="13.89" length="209.82" shape="366.12,-369.49 361.19,-348.85 353.83,-322.79 344.66,-293.48 335.63,-266.50 327.40,-246.95 294.15,-172.32"/>
+        <lane id="E_Seifullin_BS_Jss_1" index="1" speed="13.89" length="209.82" shape="363.00,-370.23 358.10,-349.65 350.77,-323.71 341.61,-294.46 332.64,-267.63 324.47,-248.22 291.10,-173.33"/>
+        <lane id="E_Seifullin_BS_Jss_2" index="2" speed="13.89" length="209.82" shape="359.89,-370.97 355.00,-350.46 347.70,-324.62 338.57,-295.45 329.64,-268.76 321.53,-249.49 288.05,-174.34"/>
+        <lane id="E_Seifullin_BS_Jss_3" index="3" speed="13.89" length="209.82" shape="356.78,-371.71 351.90,-351.27 344.63,-325.53 335.53,-296.44 326.64,-269.89 318.59,-250.76 284.99,-175.35"/>
+        <lane id="E_Seifullin_BS_Jss_4" index="4" speed="13.89" length="209.82" shape="353.66,-372.45 348.81,-352.07 341.57,-326.45 332.48,-297.42 323.65,-271.02 315.66,-252.03 281.94,-176.36"/>
+    </edge>
+    <edge id="E_Seifullin_Jas_B4" from="J_Abay_Seifullin" to="B4" priority="-1" spreadType="center" shape="218.05,292.01 216.80,316.60 215.25,335.87 213.18,366.01 212.02,381.48 211.56,397.55 210.79,430.07">
+        <lane id="E_Seifullin_Jas_B4_0" index="0" speed="13.89" length="138.28" shape="221.25,292.17 219.99,316.81 218.44,336.11 216.37,366.24 215.22,381.65 214.76,397.63 213.99,430.15"/>
+        <lane id="E_Seifullin_Jas_B4_1" index="1" speed="13.89" length="138.28" shape="218.05,292.01 216.80,316.60 215.25,335.87 213.18,366.01 212.02,381.48 211.56,397.55 210.79,430.07"/>
+        <lane id="E_Seifullin_Jas_B4_2" index="2" speed="13.89" length="138.28" shape="214.85,291.85 213.61,316.39 212.06,335.63 209.99,365.78 208.82,381.31 208.36,397.47 207.59,429.99"/>
+    </edge>
+    <edge id="E_Seifullin_Jas_N3" from="J_Abay_Seifullin" to="J43" priority="-1" spreadType="center" shape="211.08,241.47 213.92,192.39 216.90,155.17 218.68,134.31">
+        <lane id="E_Seifullin_Jas_N3_0" index="0" speed="13.89" length="107.44" shape="207.89,241.29 210.73,192.17 213.71,154.91 215.49,134.04"/>
+        <lane id="E_Seifullin_Jas_N3_1" index="1" speed="13.89" length="107.44" shape="211.08,241.47 213.92,192.39 216.90,155.17 218.68,134.31"/>
+        <lane id="E_Seifullin_Jas_N3_2" index="2" speed="13.89" length="107.44" shape="214.27,241.65 217.11,192.61 220.09,155.43 221.87,134.58"/>
+    </edge>
+    <edge id="E_Seifullin_Jas_N3.100" from="J43" to="N_Seifullin_3" priority="-1" spreadType="center" shape="219.13,125.35 223.41,76.50">
+        <lane id="E_Seifullin_Jas_N3.100_0" index="0" speed="13.89" length="49.04" shape="215.94,125.07 220.22,76.22"/>
+        <lane id="E_Seifullin_Jas_N3.100_1" index="1" speed="13.89" length="49.04" shape="219.13,125.35 223.41,76.50"/>
+        <lane id="E_Seifullin_Jas_N3.100_2" index="2" speed="13.89" length="49.04" shape="222.32,125.63 226.60,76.78"/>
+    </edge>
+    <edge id="E_Seifullin_Jss_N2" from="clusterJ13_J17" to="N_Seifullin_2" priority="-1" spreadType="center" shape="256.00,-88.68 254.02,-81.74 248.04,-58.58 250.71,-73.17 250.05,-64.95 245.75,-47.67 244.30,-36.43 241.43,-12.55 238.73,9.58 236.93,28.32 234.66,58.69 231.50,104.51 227.90,148.47">
+        <lane id="E_Seifullin_Jss_N2_0" index="0" speed="13.89" length="239.27" shape="259.08,-87.80 257.12,-80.93 253.16,-64.20 248.90,-47.08 247.48,-36.03 244.61,-12.17 241.91,9.93 240.12,28.59 237.85,58.92 234.69,104.75 231.09,148.73"/>
+        <lane id="E_Seifullin_Jss_N2_1" index="1" speed="13.89" length="239.27" shape="256.00,-88.68 254.02,-81.74 250.05,-64.95 245.75,-47.67 244.30,-36.43 241.43,-12.55 238.73,9.58 236.93,28.32 234.66,58.69 231.50,104.51 227.90,148.47"/>
+        <lane id="E_Seifullin_Jss_N2_2" index="2" speed="13.89" length="239.27" shape="252.92,-89.56 250.92,-82.55 246.94,-65.70 242.60,-48.26 241.12,-36.83 238.25,-12.93 235.55,9.23 233.74,28.05 231.47,58.46 228.31,104.27 224.71,148.21"/>
+    </edge>
+    <edge id="E_Seifullin_Jss_N5" from="J_Satpayev_Seifullin" to="N_Seifullin_5" priority="-1" spreadType="center" shape="274.35,-178.88 277.25,-187.63 284.12,-204.12 297.68,-234.68">
+        <lane id="E_Seifullin_Jss_N5_0" index="0" speed="13.89" length="60.52" shape="272.83,-179.38 275.75,-188.19 282.65,-204.75 296.22,-235.33"/>
+        <lane id="E_Seifullin_Jss_N5_1" index="1" speed="13.89" length="60.52" shape="275.87,-178.38 278.75,-187.07 285.59,-203.49 299.14,-234.03"/>
+    </edge>
+    <edge id="E_Seifullin_N1_Jas" from="N_Seifullin_1" to="J_Abay_Seifullin" priority="-1" spreadType="center" shape="205.02,343.02 205.28,334.99 206.30,320.14 206.65,313.27 207.32,300.08">
+        <lane id="E_Seifullin_N1_Jas_0" index="0" speed="13.89" length="51.61" shape="201.82,342.92 202.08,334.83 203.11,319.95 203.45,313.11 204.56,291.32"/>
+        <lane id="E_Seifullin_N1_Jas_1" index="1" speed="13.89" length="51.61" shape="205.02,343.02 205.28,334.99 206.30,320.14 206.65,313.27 207.76,291.49"/>
+        <lane id="E_Seifullin_N1_Jas_2" index="2" speed="13.89" length="51.61" shape="208.22,343.12 208.48,335.15 209.49,320.33 209.85,313.43 210.95,291.65"/>
+    </edge>
+    <edge id="E_Seifullin_N2_Jas" from="N_Seifullin_2" to="J_Abay_Seifullin" priority="-1" spreadType="center" shape="227.69,151.07 224.58,192.87 223.45,206.06 222.77,218.48 221.84,232.48">
+        <lane id="E_Seifullin_N2_Jas_0" index="0" speed="13.89" length="91.22" shape="230.88,151.31 227.77,193.13 226.64,206.28 225.96,218.67 224.40,242.24"/>
+        <lane id="E_Seifullin_N2_Jas_1" index="1" speed="13.89" length="91.22" shape="227.69,151.07 224.58,192.87 223.45,206.06 222.77,218.48 221.20,242.06"/>
+        <lane id="E_Seifullin_N2_Jas_2" index="2" speed="13.89" length="91.22" shape="224.50,150.83 221.39,192.61 220.26,205.84 219.58,218.29 218.01,241.87"/>
+    </edge>
+    <edge id="E_Seifullin_N3_N4" from="N_Seifullin_3" to="N_Seifullin_4" priority="-1" spreadType="center" shape="223.37,64.54 223.75,59.16 225.13,36.88 226.42,16.00 230.13,-10.88 231.81,-29.65 234.20,-46.88 236.86,-58.83 239.59,-71.78 241.97,-83.44 242.69,-86.30">
+        <lane id="E_Seifullin_N3_N4_0" index="0" speed="13.89" length="152.34" shape="220.18,64.31 220.56,58.95 221.94,36.68 223.23,15.68 226.95,-11.24 228.63,-30.01 231.05,-47.45 233.73,-59.51 236.46,-72.43 238.85,-84.15 239.59,-87.08"/>
+        <lane id="E_Seifullin_N3_N4_1" index="1" speed="13.89" length="152.34" shape="223.37,64.54 223.75,59.16 225.13,36.88 226.42,16.00 230.13,-10.88 231.81,-29.65 234.20,-46.88 236.86,-58.83 239.59,-71.78 241.97,-83.44 242.69,-86.30"/>
+        <lane id="E_Seifullin_N3_N4_2" index="2" speed="13.89" length="152.34" shape="226.56,64.77 226.94,59.37 228.32,37.08 229.61,16.32 233.31,-10.52 234.99,-29.29 237.35,-46.31 239.99,-58.15 242.72,-71.13 245.09,-82.73 245.79,-85.52"/>
+    </edge>
+    <edge id="E_Seifullin_N4_Jss" from="N_Seifullin_4" to="J_Satpayev_Seifullin" priority="-1" spreadType="center" shape="248.19,-100.06 252.05,-113.75 253.47,-117.40 255.86,-124.98 256.68,-127.91">
+        <lane id="E_Seifullin_N4_Jss_0" index="0" speed="13.89" length="54.41" shape="243.51,-95.27 249.01,-114.77 250.45,-118.46 252.80,-125.91 258.91,-147.76"/>
+        <lane id="E_Seifullin_N4_Jss_1" index="1" speed="13.89" length="54.41" shape="246.65,-94.61 252.05,-113.75 253.47,-117.40 255.86,-124.98 261.97,-146.80"/>
+        <lane id="E_Seifullin_N4_Jss_2" index="2" speed="13.89" length="54.41" shape="249.79,-93.95 255.09,-112.73 256.49,-116.34 258.92,-124.05 265.03,-145.84"/>
+    </edge>
+    <edge id="E_Seifullin_N4_Jss_" from="N_Seifullin_4" to="J_Satpayev_Seifullin" priority="-1" shape="242.05,-95.58 244.66,-107.94 247.43,-117.25 249.51,-125.35 252.23,-135.18 252.88,-140.92 250.81,-151.16">
+        <lane id="E_Seifullin_N4_Jss__0" index="0" speed="13.89" length="56.48" shape="240.48,-95.91 243.11,-108.33 245.89,-117.68 247.96,-125.76 250.65,-135.49 251.26,-140.85 249.24,-150.84"/>
+    </edge>
+    <edge id="E_Seifullin_N5_B7" from="N_Seifullin_5" to="B7" priority="-1" spreadType="center" shape="311.80,-270.99 316.20,-282.93 324.93,-306.77 332.67,-333.83 342.01,-367.98">
+        <lane id="E_Seifullin_N5_B7_0" index="0" speed="13.89" length="101.66" shape="308.80,-272.10 313.20,-284.03 321.89,-307.76 329.59,-334.69 338.92,-368.82"/>
+        <lane id="E_Seifullin_N5_B7_1" index="1" speed="13.89" length="101.66" shape="311.80,-270.99 316.20,-282.93 324.93,-306.77 332.67,-333.83 342.01,-367.98"/>
+        <lane id="E_Seifullin_N5_B7_2" index="2" speed="13.89" length="101.66" shape="314.80,-269.88 319.20,-281.83 327.97,-305.78 335.75,-332.97 345.10,-367.14"/>
+    </edge>
+
+    <tlLogic id="J_Abay_Baitursynov" type="static" programID="0" offset="0">
+        <phase duration="5"  state="rrrrrrgggggrrrrrggggg"/>
+        <phase duration="3"  state="rrrrrrggyygrrrrryyyyy"/>
+        <phase duration="22" state="ggggggggrrgrrrrrrrrrr"/>
+        <phase duration="3"  state="ggggyyyyrrgrrrrrrrrrr"/>
+        <phase duration="28" state="ggggrrrrrrggggrrrrrrr"/>
+        <phase duration="3"  state="yyyyrrrrrrggggrrrrrrr"/>
+        <phase duration="21" state="rrrrrrrrrrggggggrrrrr"/>
+        <phase duration="3"  state="rrrrrrrrrrgyyyyyrrrrr"/>
+        <phase duration="45" state="rrrrrrgggggrrrrrggggg"/>
+    </tlLogic>
+    <tlLogic id="J_Abay_Masanchi" type="static" programID="0" offset="0">
+        <phase duration="27" state="ggggggrrrrggggggrrrr"/>
+        <phase duration="3"  state="yyyyyyrrrryyyyyyrrrr"/>
+        <phase duration="10" state="rrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="54" state="rrrrrrggggrrrrrrgggg"/>
+        <phase duration="3"  state="rrrrrryyyyrrrrrryyyy"/>
+        <phase duration="42" state="ggggggrrrrggggggrrrr"/>
+    </tlLogic>
+    <tlLogic id="J_Abay_Seifullin" type="static" programID="0" offset="0">
+        <phase duration="22" state="rrrrrrrrrrrrggggggrrrrrr"/>
+        <phase duration="3"  state="rrrrrrrrrrrryyyyyyrrrrrr"/>
+        <phase duration="40" state="rrrrrrggggggrrrrrrgggggg"/>
+        <phase duration="3"  state="rrrrrrggggggrrrrrryyyyyy"/>
+        <phase duration="12" state="rrrrrrggggggrrrrrrrrrrrr"/>
+        <phase duration="3"  state="rrrrrryyyyyyrrrrrrrrrrrr"/>
+        <phase duration="18" state="ggggggrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="3"  state="gggggyrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="3"  state="gggggrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="22" state="gggggrrrrrrrgggggrrrrrrr"/>
+        <phase duration="3"  state="yyyyyrrrrrrrgggggrrrrrrr"/>
+    </tlLogic>
+    <tlLogic id="J_Satpayev_Baitursynov" type="static" programID="0" offset="0">
+        <phase duration="26" state="gggrrrrgggrrrrr"/>
+        <phase duration="3"  state="yyyrrrryyyrrrrr"/>
+        <phase duration="33" state="rrrggggrrrggggg"/>
+        <phase duration="3"  state="rrryyyyrrryyyyy"/>
+        <phase duration="14" state="gggrrrrgggrrrrr"/>
+    </tlLogic>
+    <tlLogic id="J_Satpayev_Masanchi" type="static" programID="0" offset="0">
+        <phase duration="55" state="GGGGGgrr"/>
+        <phase duration="3"  state="yyyyyyrr"/>
+        <phase duration="29" state="rrrrrrgg"/>
+        <phase duration="3"  state="rrrrrryy"/>
+    </tlLogic>
+    <tlLogic id="J_Satpayev_Seifullin" type="static" programID="0" offset="0">
+        <phase duration="10" state="rrrrrrrrrgggggrrrrr"/>
+        <phase duration="3"  state="rrrrrrrrrgggyyrrrrr"/>
+        <phase duration="7"  state="rrrrrrrrrgggrrrrrrr"/>
+        <phase duration="37" state="ggggrrrrrgggrrrrrrr"/>
+        <phase duration="3"  state="gyyyrrrrryyyrrrrrrr"/>
+        <phase duration="35" state="grrrrrrrrrrrrrggggg"/>
+        <phase duration="3"  state="yrrrrrrrrrrrrrggggg"/>
+        <phase duration="3"  state="rrrrrrrrrrrrrryyyyy"/>
+        <phase duration="41" state="rrrrggggggrrrrrrrrr"/>
+        <phase duration="3"  state="rrrryyyyygrrrrrrrrr"/>
+        <phase duration="6"  state="rrrrrrrrrgggggrrrrr"/>
+    </tlLogic>
+
+    <junction id="B1" type="dead_end" x="-527.06" y="201.68" incLanes="E_Abay_Jab_B1.20_0 E_Abay_Jab_B1.20_1 E_Abay_Jab_B1.20_2" intLanes="" shape="-527.57,206.45 -526.55,196.91"/>
+    <junction id="B2" type="dead_end" x="-352.32" y="350.65" incLanes="E_Baitursynov_Jab_B2_0 E_Baitursynov_Jab_B2_1" intLanes="" shape="-349.13,350.94 -355.51,350.36"/>
+    <junction id="B3" type="dead_end" x="-64.13" y="357.93" incLanes="E_Masanchi_Jam_B3_0 E_Masanchi_Jam_B3_1" intLanes="" shape="-60.94,358.18 -67.32,357.68"/>
+    <junction id="B4" type="dead_end" x="210.79" y="430.07" incLanes="E_Seifullin_Jas_B4_0 E_Seifullin_Jas_B4_1 E_Seifullin_Jas_B4_2" intLanes="" shape="215.59,430.18 205.99,429.96"/>
+    <junction id="B5" type="dead_end" x="412.05" y="274.84" incLanes="E_Abay_Jas_B5.25_0 E_Abay_Jas_B5.25_1 E_Abay_Jas_B5.25_2 E_Abay_Jas_B5.25_3" intLanes="" shape="412.62,268.47 411.48,281.21"/>
+    <junction id="B6" type="dead_end" x="469.07" y="-149.62" incLanes="E_Satpayev_Jss_B6_0 E_Satpayev_Jss_B6_1" intLanes="" shape="469.28,-152.81 468.86,-146.43"/>
+    <junction id="B7" type="dead_end" x="342.01" y="-367.98" incLanes="E_Seifullin_N5_B7_0 E_Seifullin_N5_B7_1 E_Seifullin_N5_B7_2" intLanes="" shape="337.38,-369.25 346.64,-366.71"/>
+    <junction id="B8" type="dead_end" x="-174.10" y="-434.47" incLanes="E_Baitursynov_N10_B8_0" intLanes="" shape="-176.45,-436.64 -174.10,-434.47"/>
+    <junction id="B9" type="dead_end" x="-467.52" y="-227.88" incLanes="E_Satpayev_Jsb_B9_0 E_Satpayev_Jsb_B9_1" intLanes="" shape="-467.77,-224.69 -467.27,-231.07"/>
+    <junction id="B_Abay_E" type="dead_end" x="414.02" y="292.38" incLanes="" intLanes="" shape="414.39,285.99 413.65,298.77"/>
+    <junction id="B_Abay_W" type="dead_end" x="-525.90" y="187.88" incLanes="" intLanes="" shape="-526.36,194.26 -525.44,181.50"/>
+    <junction id="B_Baitursynov_N" type="dead_end" x="-358.32" y="341.33" incLanes="" intLanes="" shape="-355.13,341.63 -361.51,341.03"/>
+    <junction id="B_Baitursynov_S" type="dead_end" x="-169.68" y="-433.46" incLanes="" intLanes="" shape="-170.85,-434.55 -168.51,-432.37"/>
+    <junction id="B_Masanchi_N" type="dead_end" x="-70.25" y="344.30" incLanes="" intLanes="" shape="-67.06,344.55 -73.44,344.05"/>
+    <junction id="B_Satpayev_E" type="dead_end" x="467.22" y="-140.36" incLanes="" intLanes="" shape="467.59,-145.15 466.85,-135.57"/>
+    <junction id="B_Satpayev_W" type="dead_end" x="-458.23" y="-233.64" incLanes="" intLanes="" shape="-458.48,-230.45 -457.98,-236.83"/>
+    <junction id="B_Seifullin_N" type="dead_end" x="202.29" y="430.09" incLanes="" intLanes="" shape="205.49,430.16 199.09,430.02"/>
+    <junction id="B_Seifullin_S" type="dead_end" x="359.89" y="-370.97" incLanes="" intLanes="" shape="352.11,-372.83 367.67,-369.11"/>
+    <junction id="J0" type="priority" x="-98.14" y="226.81" incLanes="E_Abay_N4_Jam_0 E_Abay_N4_Jam_1 E_Abay_N4_Jam_2 E_Abay_N4_Jam_3" intLanes=":J0_0_0 :J0_0_1 :J0_0_2 :J0_0_3" shape="-101.49,232.99 -100.57,220.22 -103.66,219.85 -104.90,232.59">
+        <request index="0" response="0000" foes="0000" cont="0"/>
+        <request index="1" response="0000" foes="0000" cont="0"/>
+        <request index="2" response="0000" foes="0000" cont="0"/>
+        <request index="3" response="0000" foes="0000" cont="0"/>
+    </junction>
+    <junction id="J1" type="priority" x="172.55" y="252.38" incLanes="E_Abay_Jan_Jas.33_0 E_Abay_Jan_Jas.33_1 E_Abay_Jan_Jas.33_2 E_Abay_Jan_Jas.33_3" intLanes=":J1_0_0 :J1_0_1 :J1_0_2 :J1_0_3" shape="170.22,258.62 171.22,245.86 169.08,245.51 167.52,258.21">
+        <request index="0" response="0000" foes="0000" cont="0"/>
+        <request index="1" response="0000" foes="0000" cont="0"/>
+        <request index="2" response="0000" foes="0000" cont="0"/>
+        <request index="3" response="0000" foes="0000" cont="0"/>
+    </junction>
+    <junction id="J2" type="priority" x="284.65" y="280.53" incLanes="E_Abay_BE_Jas_0 E_Abay_BE_Jas_1 E_Abay_BE_Jas_2 E_Abay_BE_Jas_3" intLanes=":J2_0_0 :J2_0_1 :J2_0_2 :J2_0_3" shape="281.71,286.70 282.81,273.95 280.42,273.73 279.32,286.49">
+        <request index="0" response="0000" foes="0000" cont="0"/>
+        <request index="1" response="0000" foes="0000" cont="0"/>
+        <request index="2" response="0000" foes="0000" cont="0"/>
+        <request index="3" response="0000" foes="0000" cont="0"/>
+    </junction>
+    <junction id="J3" type="priority" x="-10.70" y="252.03" incLanes="E_Abay_Jas_Jam.34_0 E_Abay_Jas_Jam.34_1 E_Abay_Jas_Jam.34_2 E_Abay_Jas_Jam.34_3" intLanes=":J3_0_0 :J3_0_1 :J3_0_2 :J3_0_3" shape="-6.13,258.89 -4.93,246.15 -7.66,245.89 -8.86,258.63">
+        <request index="0" response="0000" foes="0000" cont="0"/>
+        <request index="1" response="0000" foes="0000" cont="0"/>
+        <request index="2" response="0000" foes="0000" cont="0"/>
+        <request index="3" response="0000" foes="0000" cont="0"/>
+    </junction>
+    <junction id="J4" type="priority" x="-385.21" y="217.80" incLanes="E_Abay_Jab_B1_0 E_Abay_Jab_B1_1 E_Abay_Jab_B1_2" intLanes=":J4_0_0 :J4_0_1 :J4_0_2" shape="-383.18,222.89 -381.68,213.41 -383.12,213.15 -384.66,222.63">
+        <request index="0" response="000" foes="000" cont="0"/>
+        <request index="1" response="000" foes="000" cont="0"/>
+        <request index="2" response="000" foes="000" cont="0"/>
+    </junction>
+    <junction id="J43" type="priority" x="220.07" y="130.67" incLanes="E_Seifullin_Jas_N3_0 E_Seifullin_Jas_N3_1 E_Seifullin_Jas_N3_2" intLanes=":J43_0_0 :J43_0_1 :J43_0_2" shape="223.91,125.77 214.35,124.93 213.90,133.90 223.46,134.72">
+        <request index="0" response="000" foes="000" cont="0"/>
+        <request index="1" response="000" foes="000" cont="0"/>
+        <request index="2" response="000" foes="000" cont="0"/>
+    </junction>
+    <junction id="J44" type="priority" x="-8.22" y="234.82" incLanes="E_Abay_Jan_Jas_0 E_Abay_Jan_Jas_1 E_Abay_Jan_Jas_2 E_Abay_Jan_Jas_3" intLanes=":J44_0_0 :J44_0_1 :J44_0_2 :J44_0_3" shape="-7.38,240.93 -6.10,228.19 -9.26,227.72 -10.14,240.48 -9.11,240.61 -8.76,240.69 -8.40,240.77 -7.97,240.85">
+        <request index="0" response="0000" foes="0000" cont="0"/>
+        <request index="1" response="0000" foes="0000" cont="0"/>
+        <request index="2" response="0000" foes="0000" cont="0"/>
+        <request index="3" response="0000" foes="0000" cont="0"/>
+    </junction>
+    <junction id="J5" type="priority" x="-104.04" y="243.29" incLanes="E_Abay_Jam_N3_0 E_Abay_Jam_N3_1 E_Abay_Jam_N3_2 E_Abay_Jam_N3_3" intLanes=":J5_0_0 :J5_0_1 :J5_0_2 :J5_0_3" shape="-105.53,249.53 -104.21,236.79 -104.92,236.71 -106.16,249.45">
+        <request index="0" response="0000" foes="0000" cont="0"/>
+        <request index="1" response="0000" foes="0000" cont="0"/>
+        <request index="2" response="0000" foes="0000" cont="0"/>
+        <request index="3" response="0000" foes="0000" cont="0"/>
+    </junction>
+    <junction id="J6" type="priority" x="168.06" y="269.27" incLanes="E_Abay_Jas_Jam_0 E_Abay_Jas_Jam_1 E_Abay_Jas_Jam_2 E_Abay_Jas_Jam_3" intLanes=":J6_0_0 :J6_0_1 :J6_0_2 :J6_0_3" shape="167.56,275.50 169.02,262.78 168.02,262.67 166.78,275.41">
+        <request index="0" response="0000" foes="0000" cont="0"/>
+        <request index="1" response="0000" foes="0000" cont="0"/>
+        <request index="2" response="0000" foes="0000" cont="0"/>
+        <request index="3" response="0000" foes="0000" cont="0"/>
+    </junction>
+    <junction id="J7" type="priority" x="270.55" y="261.83" incLanes="E_Abay_Jas_B5_0 E_Abay_Jas_B5_1 E_Abay_Jas_B5_2 E_Abay_Jas_B5_3" intLanes=":J7_0_0 :J7_0_1 :J7_0_2 :J7_0_3" shape="271.05,268.42 272.11,255.66 271.80,255.61 271.59,255.55 271.46,255.52 271.28,255.49 270.16,268.25 270.49,268.30 270.72,268.37 270.86,268.39">
+        <request index="0" response="0000" foes="0000" cont="0"/>
+        <request index="1" response="0000" foes="0000" cont="0"/>
+        <request index="2" response="0000" foes="0000" cont="0"/>
+        <request index="3" response="0000" foes="0000" cont="0"/>
+    </junction>
+    <junction id="J_Abay_Baitursynov" type="traffic_light" x="-340.19" y="210.66" incLanes="E_Abay_N3_Jab_0 E_Abay_N3_Jab_1 E_Abay_N3_Jab_2 E_Abay_N3_Jab_3 E_Abay_N3_Jab_4 E_Baitursynov_N4_Jab_0 E_Baitursynov_N4_Jab_1 E_Baitursynov_N4_Jab_2 E_Abay_N2_Jab_0 E_Abay_N2_Jab_1 E_Abay_N2_Jab_2 E_Abay_N2_Jab_3 E_Abay_N2_Jab_4 E_Abay_N2_Jab_5 E_Baitursynov_BN_Jab_0 E_Baitursynov_BN_Jab_1" intLanes=":J_Abay_Baitursynov_0_0 :J_Abay_Baitursynov_1_0 :J_Abay_Baitursynov_1_1 :J_Abay_Baitursynov_1_2 :J_Abay_Baitursynov_4_0 :J_Abay_Baitursynov_4_1 :J_Abay_Baitursynov_6_0 :J_Abay_Baitursynov_7_0 :J_Abay_Baitursynov_7_1 :J_Abay_Baitursynov_9_0 :J_Abay_Baitursynov_10_0 :J_Abay_Baitursynov_10_1 :J_Abay_Baitursynov_10_2 :J_Abay_Baitursynov_13_0 :J_Abay_Baitursynov_13_1 :J_Abay_Baitursynov_15_0 :J_Abay_Baitursynov_15_1 :J_Abay_Baitursynov_17_0 :J_Abay_Baitursynov_17_1 :J_Abay_Baitursynov_17_2" shape="-314.11,229.68 -312.11,201.04 -314.23,199.78 -314.87,198.35 -315.25,196.38 -315.35,193.87 -315.17,190.83 -332.09,189.64 -354.65,192.35 -356.21,189.56 -358.68,190.86 -359.61,191.19 -360.59,191.35 -361.78,191.38 -363.36,191.32 -364.55,224.41 -360.28,224.86 -356.84,225.88 -354.24,227.46 -352.48,229.61 -351.56,232.33 -351.48,235.61 -338.27,236.86 -337.38,234.33 -335.24,232.33 -331.84,230.87 -327.18,229.94 -321.27,229.54">
+        <request index="0"  response="00000000000000000000" foes="00000110000110000000" cont="0"/>
+        <request index="1"  response="00000000000000000000" foes="11111110000110000000" cont="0"/>
+        <request index="2"  response="00000000000000000000" foes="11111110000110000000" cont="0"/>
+        <request index="3"  response="00000000000000000000" foes="11111110000110000000" cont="0"/>
+        <request index="4"  response="00000001110000000000" foes="11100001110110000000" cont="0"/>
+        <request index="5"  response="00000001110000000000" foes="11100001110110000000" cont="0"/>
+        <request index="6"  response="00000001110000000000" foes="00000001110000000000" cont="0"/>
+        <request index="7"  response="00000111110000111111" foes="00000111110000111111" cont="0"/>
+        <request index="8"  response="00000111110000111111" foes="00000111110000111111" cont="0"/>
+        <request index="9"  response="00000000000000000000" foes="00000000000000000000" cont="0"/>
+        <request index="10" response="00000000000000000000" foes="11100000000111110000" cont="0"/>
+        <request index="11" response="00000000000000000000" foes="11100000000111110000" cont="0"/>
+        <request index="12" response="00000000000000000000" foes="11100000000111110000" cont="0"/>
+        <request index="13" response="00000000000000001111" foes="11100000000110001111" cont="0"/>
+        <request index="14" response="00000000000000001111" foes="11100000000110001111" cont="0"/>
+        <request index="15" response="00000000000000001110" foes="00000000000000001110" cont="0"/>
+        <request index="16" response="00000000000000001110" foes="00000000000000001110" cont="0"/>
+        <request index="17" response="01000111110000111110" foes="01000111110000111110" cont="0"/>
+        <request index="18" response="00000111110000111110" foes="00100111110000111110" cont="0"/>
+        <request index="19" response="00000111110000111110" foes="00000111110000111110" cont="0"/>
+    </junction>
+    <junction id="J_Abay_Masanchi" type="traffic_light" x="-58.82" y="240.86" incLanes="E_Abay_Jas_Jam.214_0 E_Abay_Jas_Jam.214_1 E_Abay_Jas_Jam.214_2 E_Abay_Jas_Jam.214_3 E_Masanchi_N1_Jam_0 E_Abay_N4_Jam.172_0 E_Abay_N4_Jam.172_1 E_Abay_N4_Jam.172_2 E_Abay_N4_Jam.172_3 E_Masanchi_BN_Jam_0 E_Masanchi_BN_Jam_1" intLanes=":J_Abay_Masanchi_0_0 :J_Abay_Masanchi_1_0 :J_Abay_Masanchi_1_1 :J_Abay_Masanchi_1_2 :J_Abay_Masanchi_1_3 :J_Abay_Masanchi_20_0 :J_Abay_Masanchi_6_0 :J_Abay_Masanchi_7_0 :J_Abay_Masanchi_7_1 :J_Abay_Masanchi_21_0 :J_Abay_Masanchi_10_0 :J_Abay_Masanchi_11_0 :J_Abay_Masanchi_11_1 :J_Abay_Masanchi_11_2 :J_Abay_Masanchi_11_3 :J_Abay_Masanchi_22_0 :J_Abay_Masanchi_16_0 :J_Abay_Masanchi_17_0 :J_Abay_Masanchi_17_1 :J_Abay_Masanchi_23_0" shape="-43.54,255.36 -41.48,225.50 -44.20,225.17 -46.40,224.61 -48.07,223.80 -49.23,222.76 -49.87,221.48 -49.98,219.95 -67.80,218.26 -68.55,220.60 -69.28,221.38 -70.26,221.91 -71.47,222.18 -72.93,222.20 -74.09,252.08 -71.71,252.62 -69.84,254.07 -68.48,256.41 -67.64,259.64 -67.30,263.77 -67.48,268.79 -54.11,269.83 -53.49,265.16 -52.41,261.40 -50.87,258.54 -48.88,256.58 -46.44,255.52">
+        <request index="0"  response="00000000000000000000" foes="00000000000110000000" cont="0"/>
+        <request index="1"  response="10000000000000000000" foes="11111000001110000000" cont="0"/>
+        <request index="2"  response="10000000000000000000" foes="11111000001110000000" cont="0"/>
+        <request index="3"  response="10000000000000000000" foes="11111000001110000000" cont="0"/>
+        <request index="4"  response="10000000001000000000" foes="11111000001110000000" cont="0"/>
+        <request index="5"  response="10000111111000000000" foes="11100111111110000000" cont="1"/>
+        <request index="6"  response="00000111100000000000" foes="00000111100000000000" cont="0"/>
+        <request index="7"  response="00001111100000111111" foes="10001111100000111111" cont="0"/>
+        <request index="8"  response="00001111100000111111" foes="10001111100000111111" cont="0"/>
+        <request index="9"  response="01101111100000111110" foes="01101111100000111110" cont="1"/>
+        <request index="10" response="00000000000000000000" foes="01100000000000100000" cont="0"/>
+        <request index="11" response="00000000001000000000" foes="11100000001111100000" cont="0"/>
+        <request index="12" response="00000000001000000000" foes="11100000001111100000" cont="0"/>
+        <request index="13" response="00000000001000000000" foes="11100000001111100000" cont="0"/>
+        <request index="14" response="10000000001000000000" foes="11100000001111100000" cont="0"/>
+        <request index="15" response="10000000001000011110" foes="11100000001110011110" cont="1"/>
+        <request index="16" response="00000000000000011110" foes="00000000000000011110" cont="0"/>
+        <request index="17" response="01001111110000111110" foes="01001111111000111110" cont="0"/>
+        <request index="18" response="00001111110000111110" foes="00101111111000111110" cont="0"/>
+        <request index="19" response="00001111100110111110" foes="00001111100110111110" cont="1"/>
+    </junction>
+    <junction id="J_Abay_Seifullin" type="traffic_light" x="225.25" y="266.99" incLanes="E_Abay_BE_Jas.129_0 E_Abay_BE_Jas.129_1 E_Abay_BE_Jas.129_2 E_Abay_BE_Jas.129_3 E_Seifullin_N2_Jas_0 E_Seifullin_N2_Jas_1 E_Seifullin_N2_Jas_2 E_Abay_Jan_Jas.215_0 E_Abay_Jan_Jas.215_1 E_Abay_Jan_Jas.215_2 E_Abay_Jan_Jas.215_3 E_Seifullin_N1_Jas_0 E_Seifullin_N1_Jas_1 E_Seifullin_N1_Jas_2" intLanes=":J_Abay_Seifullin_0_0 :J_Abay_Seifullin_1_0 :J_Abay_Seifullin_1_1 :J_Abay_Seifullin_1_2 :J_Abay_Seifullin_1_3 :J_Abay_Seifullin_5_0 :J_Abay_Seifullin_6_0 :J_Abay_Seifullin_6_1 :J_Abay_Seifullin_8_0 :J_Abay_Seifullin_8_1 :J_Abay_Seifullin_8_2 :J_Abay_Seifullin_24_0 :J_Abay_Seifullin_12_0 :J_Abay_Seifullin_13_0 :J_Abay_Seifullin_13_1 :J_Abay_Seifullin_13_2 :J_Abay_Seifullin_13_3 :J_Abay_Seifullin_17_0 :J_Abay_Seifullin_18_0 :J_Abay_Seifullin_18_1 :J_Abay_Seifullin_20_0 :J_Abay_Seifullin_20_1 :J_Abay_Seifullin_20_2 :J_Abay_Seifullin_20_3" shape="242.98,283.31 245.63,253.23 239.46,252.44 234.45,251.23 230.60,249.62 227.91,247.60 226.37,245.17 226.00,242.33 206.29,241.19 206.04,243.44 205.57,245.26 204.88,246.66 203.98,247.62 202.87,248.15 201.53,248.25 199.59,278.77 201.74,280.27 202.43,282.01 202.86,284.43 203.04,287.50 202.96,291.24 222.84,292.25 223.55,289.04 225.32,286.52 228.15,284.69 232.03,283.54 236.98,283.08">
+        <request index="0"  response="000000000000000000000000" foes="000000000000011100000000" cont="0"/>
+        <request index="1"  response="000000000000000000000000" foes="111111100000111100000000" cont="0"/>
+        <request index="2"  response="000000000000000000000000" foes="111111100000111100000000" cont="0"/>
+        <request index="3"  response="000000000000000000000000" foes="111111100000111100000000" cont="0"/>
+        <request index="4"  response="000000000000100000000000" foes="111111100000111100000000" cont="0"/>
+        <request index="5"  response="000000011110100000000000" foes="111100011110111100000000" cont="0"/>
+        <request index="6"  response="000000011110000000000000" foes="000000011110000000000000" cont="0"/>
+        <request index="7"  response="000000011110000000000000" foes="000000011110000000000000" cont="0"/>
+        <request index="8"  response="000000111110000000111111" foes="000000111110000000111111" cont="0"/>
+        <request index="9"  response="000000111110000000111111" foes="000000111110000000111111" cont="0"/>
+        <request index="10" response="000000111110000000111111" foes="000000111110000000111111" cont="0"/>
+        <request index="11" response="111100111110000000111110" foes="111100111110000000111110" cont="1"/>
+        <request index="12" response="000000000000000000000000" foes="111100000000000000000000" cont="0"/>
+        <request index="13" response="000000000000100000000000" foes="111100000000111111100000" cont="0"/>
+        <request index="14" response="000000000000100000000000" foes="111100000000111111100000" cont="0"/>
+        <request index="15" response="000000000000100000000000" foes="111100000000111111100000" cont="0"/>
+        <request index="16" response="000000000000100000000000" foes="111100000000111111100000" cont="0"/>
+        <request index="17" response="000000000000100000011110" foes="111100000000111100011110" cont="0"/>
+        <request index="18" response="000000000000000000011110" foes="000000000000000000011110" cont="0"/>
+        <request index="19" response="000000000000000000011110" foes="000000000000000000011110" cont="0"/>
+        <request index="20" response="001000111111000000111110" foes="001000111111100000111110" cont="0"/>
+        <request index="21" response="000000111111000000111110" foes="000100111111100000111110" cont="0"/>
+        <request index="22" response="000000111111000000111110" foes="000000111111100000111110" cont="0"/>
+        <request index="23" response="000000111111000000111110" foes="000000111111100000111110" cont="0"/>
+    </junction>
+    <junction id="J_Satpayev_Baitursynov" type="traffic_light" x="-287.70" y="-216.66" incLanes="E_Satpayev_N1_Jsb_0 E_Satpayev_N1_Jsb_1 E_Satpayev_N1_Jsb_2 E_Baitursynov_N5_Jsb_0 E_Baitursynov_N5_Jsb_1 E_Baitursynov_N5_Jsb_2 E_Baitursynov_N5_Jsb_3 E_Satpayev_BW_Jsb_0 E_Satpayev_BW_Jsb_1 E_N3_Jsb_0 E_N3_Jsb_1 E_N3_Jsb_2" intLanes=":J_Satpayev_Baitursynov_0_0 :J_Satpayev_Baitursynov_1_0 :J_Satpayev_Baitursynov_1_1 :J_Satpayev_Baitursynov_3_0 :J_Satpayev_Baitursynov_4_0 :J_Satpayev_Baitursynov_4_1 :J_Satpayev_Baitursynov_15_0 :J_Satpayev_Baitursynov_7_0 :J_Satpayev_Baitursynov_8_0 :J_Satpayev_Baitursynov_8_1 :J_Satpayev_Baitursynov_10_0 :J_Satpayev_Baitursynov_11_0 :J_Satpayev_Baitursynov_11_1 :J_Satpayev_Baitursynov_11_2 :J_Satpayev_Baitursynov_16_0" shape="-260.22,-203.02 -258.78,-219.84 -261.13,-220.43 -262.99,-221.74 -264.36,-223.78 -265.24,-226.55 -265.63,-230.05 -265.53,-234.28 -289.86,-236.88 -290.65,-233.36 -292.21,-230.52 -294.52,-228.38 -297.60,-226.93 -301.44,-226.18 -306.04,-226.11 -307.15,-212.04 -302.70,-211.26 -299.16,-209.69 -296.52,-207.33 -294.78,-204.19 -293.95,-200.25 -294.02,-195.53 -276.98,-193.91 -276.24,-197.06 -274.68,-199.55 -272.30,-201.40 -269.09,-202.59 -265.07,-203.13">
+        <request index="0"  response="000000000110000" foes="000000000110000" cont="0"/>
+        <request index="1"  response="111110001110000" foes="111110001110000" cont="0"/>
+        <request index="2"  response="111110001110000" foes="111110001110000" cont="0"/>
+        <request index="3"  response="000000000000000" foes="000001100000000" cont="0"/>
+        <request index="4"  response="000000000000000" foes="100001100000111" cont="0"/>
+        <request index="5"  response="000000000000000" foes="100001100000111" cont="0"/>
+        <request index="6"  response="011100000000000" foes="011101100000110" cont="1"/>
+        <request index="7"  response="011100000000000" foes="011100000000000" cont="0"/>
+        <request index="8"  response="111100001111000" foes="111100001111000" cont="0"/>
+        <request index="9"  response="111100001111000" foes="111100001111000" cont="0"/>
+        <request index="10" response="000000000000000" foes="000000000000110" cont="0"/>
+        <request index="11" response="000000000000000" foes="000001111000110" cont="0"/>
+        <request index="12" response="000000000000000" foes="000001111000110" cont="0"/>
+        <request index="13" response="000000000000000" foes="000001111000110" cont="0"/>
+        <request index="14" response="000000000110000" foes="000001100110110" cont="1"/>
+    </junction>
+    <junction id="J_Satpayev_Masanchi" type="traffic_light" x="-23.50" y="-187.04" incLanes="E_Satpayev_N3_Jsm_0 E_Satpayev_N3_Jsm_1 E_Satpayev_N3_Jsm_2 E_Satpayev_N2_Jsm_0 E_Satpayev_N2_Jsm_1 E_Satpayev_N2_Jsm_2 E_Masanchi_N1_Jsm_0" intLanes=":J_Satpayev_Masanchi_0_0 :J_Satpayev_Masanchi_1_0 :J_Satpayev_Masanchi_1_1 :J_Satpayev_Masanchi_3_0 :J_Satpayev_Masanchi_3_1 :J_Satpayev_Masanchi_8_0 :J_Satpayev_Masanchi_6_0 :J_Satpayev_Masanchi_7_0" shape="-4.24,-182.09 -2.52,-199.18 -47.26,-203.58 -48.35,-187.03 -42.65,-186.50 -38.02,-185.75 -34.46,-184.77 -31.96,-183.57 -30.53,-182.13 -30.17,-180.47 -10.70,-178.66 -9.82,-180.81 -8.90,-181.51 -7.66,-181.95 -6.11,-182.15">
+        <request index="0" response="00000000" foes="00100000" cont="0"/>
+        <request index="1" response="00000000" foes="11100000" cont="0"/>
+        <request index="2" response="00000000" foes="11100000" cont="0"/>
+        <request index="3" response="00000000" foes="10000000" cont="0"/>
+        <request index="4" response="00000000" foes="10000000" cont="0"/>
+        <request index="5" response="00000111" foes="10000111" cont="1"/>
+        <request index="6" response="00000110" foes="00000110" cont="0"/>
+        <request index="7" response="00111110" foes="00111110" cont="0"/>
+    </junction>
+    <junction id="J_Satpayev_Seifullin" type="traffic_light" x="270.31" y="-160.63" incLanes="E_Seifullin_N4_Jss__0 E_Seifullin_N4_Jss_0 E_Seifullin_N4_Jss_1 E_Seifullin_N4_Jss_2 E_Satpayev_BE_Jss_0 E_Satpayev_BE_Jss_1 E_Satpayev_BE_Jss_2 E_Seifullin_BS_Jss_0 E_Seifullin_BS_Jss_1 E_Seifullin_BS_Jss_2 E_Seifullin_BS_Jss_3 E_Seifullin_BS_Jss_4 E_Satpayev_N4_Jss_0 E_Satpayev_N4_Jss_1 E_Satpayev_N4_Jss_2" intLanes=":J_Satpayev_Seifullin_0_0 :J_Satpayev_Seifullin_1_0 :J_Satpayev_Seifullin_1_1 :J_Satpayev_Seifullin_19_0 :J_Satpayev_Seifullin_4_0 :J_Satpayev_Seifullin_5_0 :J_Satpayev_Seifullin_5_1 :J_Satpayev_Seifullin_7_0 :J_Satpayev_Seifullin_7_1 :J_Satpayev_Seifullin_9_0 :J_Satpayev_Seifullin_10_0 :J_Satpayev_Seifullin_10_1 :J_Satpayev_Seifullin_12_0 :J_Satpayev_Seifullin_12_1 :J_Satpayev_Seifullin_14_0 :J_Satpayev_Seifullin_15_0 :J_Satpayev_Seifullin_15_1 :J_Satpayev_Seifullin_17_0 :J_Satpayev_Seifullin_17_1" shape="247.67,-150.53 250.81,-151.16 257.38,-148.24 277.18,-142.01 278.66,-145.00 281.00,-147.38 284.22,-149.14 288.31,-150.28 293.27,-150.82 299.10,-150.73 299.29,-165.97 296.14,-166.65 295.30,-167.47 294.94,-168.60 295.06,-170.05 295.68,-171.81 271.31,-179.89 269.73,-177.44 266.80,-175.57 262.53,-174.29 256.92,-173.59 249.95,-173.47 241.64,-173.93 240.09,-156.81 242.09,-156.48 243.79,-155.86 245.20,-154.95 246.32,-153.76 247.14,-152.28">
+        <request index="0"  response="0000011000001100000" foes="0000011000001100000" cont="0"/>
+        <request index="1"  response="0000000000000000000" foes="1111111000111100000" cont="0"/>
+        <request index="2"  response="0000000000000000000" foes="1111111000111100000" cont="0"/>
+        <request index="3"  response="0000000110000000000" foes="1111000110111100000" cont="1"/>
+        <request index="4"  response="0000000110000000000" foes="1100000110000000000" cont="0"/>
+        <request index="5"  response="0000011110000001110" foes="1100011110000001111" cont="0"/>
+        <request index="6"  response="0000011110000001110" foes="1100011110000001111" cont="0"/>
+        <request index="7"  response="0011111110000001110" foes="0011111110000001110" cont="0"/>
+        <request index="8"  response="0011111110000001110" foes="0011111110000001110" cont="0"/>
+        <request index="9"  response="0000000000000000000" foes="0011000000000000000" cont="0"/>
+        <request index="10" response="0000000000000000000" foes="1111000000111111000" cont="0"/>
+        <request index="11" response="0000000000000000000" foes="1111000000111111000" cont="0"/>
+        <request index="12" response="0000000000000000110" foes="1111000000111100111" cont="0"/>
+        <request index="13" response="0000000000000000110" foes="1111000000111100111" cont="0"/>
+        <request index="14" response="0000000000000000110" foes="0000000000110000110" cont="0"/>
+        <request index="15" response="0000011111000001110" foes="0000011111110001110" cont="0"/>
+        <request index="16" response="0000011111000001110" foes="0000011111110001110" cont="0"/>
+        <request index="17" response="0000011110001111110" foes="0000011110001111110" cont="0"/>
+        <request index="18" response="0000011110001111110" foes="0000011110001111110" cont="0"/>
+    </junction>
+    <junction id="N_Abay_1" type="priority" x="-447.81" y="194.38" incLanes="E_Abay_BW_N1_0 E_Abay_BW_N1_1 E_Abay_BW_N1_2 E_Abay_BW_N1_3" intLanes=":N_Abay_1_0_0 :N_Abay_1_0_1 :N_Abay_1_0_2 :N_Abay_1_0_3 :N_Abay_1_0_4" shape="-429.75,202.12 -428.99,186.14 -433.43,186.14 -436.72,186.53 -439.42,187.09 -442.11,187.62 -445.39,187.92 -449.83,187.80 -450.83,200.56">
+        <request index="0" response="00000" foes="00000" cont="0"/>
+        <request index="1" response="00000" foes="00000" cont="0"/>
+        <request index="2" response="00000" foes="00000" cont="0"/>
+        <request index="3" response="00000" foes="00000" cont="0"/>
+        <request index="4" response="00000" foes="00000" cont="0"/>
+    </junction>
+    <junction id="N_Abay_2" type="priority" x="-414.12" y="194.69" incLanes="E_Abay_N1_N2_0 E_Abay_N1_N2_1 E_Abay_N1_N2_2 E_Abay_N1_N2_3 E_Abay_N1_N2_4" intLanes=":N_Abay_2_0_0 :N_Abay_2_0_1 :N_Abay_2_0_2 :N_Abay_2_0_3 :N_Abay_2_0_4 :N_Abay_2_0_5" shape="-385.55,209.23 -383.67,190.13 -417.53,186.69 -418.29,202.67 -411.23,203.32 -406.09,204.36 -401.90,205.64 -397.72,206.98 -392.59,208.23">
+        <request index="0" response="000000" foes="000000" cont="0"/>
+        <request index="1" response="000000" foes="000000" cont="0"/>
+        <request index="2" response="000000" foes="000000" cont="0"/>
+        <request index="3" response="000000" foes="000000" cont="0"/>
+        <request index="4" response="000000" foes="000000" cont="0"/>
+        <request index="5" response="000000" foes="000000" cont="0"/>
+    </junction>
+    <junction id="N_Abay_3" type="priority" x="-268.49" y="227.35" incLanes="E_Abay_Jam_N3.30_0 E_Abay_Jam_N3.30_1 E_Abay_Jam_N3.30_2 E_Abay_Jam_N3.30_3" intLanes=":N_Abay_3_0_0 :N_Abay_3_0_1 :N_Abay_3_0_2 :N_Abay_3_0_3 :N_Abay_3_0_4" shape="-277.64,232.97 -276.52,220.22 -280.10,219.61 -282.64,218.65 -284.67,217.53 -286.69,216.42 -289.24,215.49 -292.82,214.91 -294.06,230.87">
+        <request index="0" response="00000" foes="00000" cont="0"/>
+        <request index="1" response="00000" foes="00000" cont="0"/>
+        <request index="2" response="00000" foes="00000" cont="0"/>
+        <request index="3" response="00000" foes="00000" cont="0"/>
+        <request index="4" response="00000" foes="00000" cont="0"/>
+    </junction>
+    <junction id="N_Abay_4" type="priority" x="-283.06" y="208.44" incLanes="E_Abay_Jab_N4_0 E_Abay_Jab_N4_1 E_Abay_Jab_N4_2" intLanes=":N_Abay_4_0_0 :N_Abay_4_0_1 :N_Abay_4_0_2 :N_Abay_4_0_3" shape="-270.36,216.55 -269.06,203.81 -285.75,203.17 -286.67,212.73 -283.15,213.23 -280.59,213.89 -278.51,214.62 -276.44,215.36 -273.88,216.03">
+        <request index="0" response="0000" foes="0000" cont="0"/>
+        <request index="1" response="0000" foes="0000" cont="0"/>
+        <request index="2" response="0000" foes="0000" cont="0"/>
+        <request index="3" response="0000" foes="0000" cont="0"/>
+    </junction>
+    <junction id="N_Baitursynov_1" type="priority" x="-325.51" y="165.36" incLanes="E_Baitursynov_Jab__0 E_Baitursynov_Jab_N1_0 E_Baitursynov_Jab_N1_1" intLanes=":N_Baitursynov_1_0_0 :N_Baitursynov_1_1_0 :N_Baitursynov_1_1_1" shape="-322.02,152.34 -331.58,151.46 -331.73,155.15 -331.58,157.98 -331.45,160.34 -331.61,162.59 -332.37,165.13 -334.01,168.33 -331.26,169.97 -330.63,170.18 -324.26,170.76">
+        <request index="0" response="000" foes="000" cont="0"/>
+        <request index="1" response="000" foes="000" cont="0"/>
+        <request index="2" response="000" foes="000" cont="0"/>
+    </junction>
+    <junction id="N_Baitursynov_10" type="priority" x="-258.72" y="-342.94" incLanes="E_Baitursynov_N8_N10_0 E_Baitursynov_N8_N10_1" intLanes=":N_Baitursynov_10_0_0 :N_Baitursynov_10_0_1" shape="-252.75,-349.05 -255.10,-351.22 -257.97,-348.40 -260.34,-346.49 -262.36,-344.97 -264.20,-343.33 -266.01,-341.04 -267.97,-337.60 -262.23,-334.76 -260.61,-338.05 -259.37,-340.48 -258.24,-342.42 -256.94,-344.25 -255.20,-346.34">
+        <request index="0" response="10" foes="10" cont="0"/>
+        <request index="1" response="00" foes="01" cont="0"/>
+    </junction>
+    <junction id="N_Baitursynov_2" type="priority" x="-325.14" y="113.70" incLanes="E_Baitursynov_N1_N2_0 E_Baitursynov_N1_N2_1 E_Baitursynov_N1_N2_2" intLanes=":N_Baitursynov_2_0_0 :N_Baitursynov_2_0_1 :N_Baitursynov_2_0_2" shape="-317.31,99.29 -323.68,98.62 -324.39,103.08 -325.35,106.30 -326.41,108.90 -327.45,111.51 -328.32,114.74 -328.91,119.21 -319.34,119.93">
+        <request index="0" response="010" foes="010" cont="0"/>
+        <request index="1" response="000" foes="001" cont="0"/>
+        <request index="2" response="000" foes="000" cont="0"/>
+    </junction>
+    <junction id="N_Baitursynov_3" type="priority" x="-311.91" y="19.91" incLanes="E_Baitursynov_N2_N3_0 E_Baitursynov_N2_N3_1" intLanes=":N_Baitursynov_3_0_0 :N_Baitursynov_3_0_1 :N_Baitursynov_3_0_2" shape="-304.20,0.28 -313.77,-0.50 -316.50,30.16 -310.13,30.83">
+        <request index="0" response="000" foes="000" cont="0"/>
+        <request index="1" response="000" foes="000" cont="0"/>
+        <request index="2" response="000" foes="000" cont="0"/>
+    </junction>
+    <junction id="N_Baitursynov_4" type="priority" x="-303.84" y="23.25" incLanes="E_Baitursynov_Jsb_N4_0 E_Baitursynov_Jsb_N4_1" intLanes=":N_Baitursynov_4_0_0 :N_Baitursynov_4_0_1 :N_Baitursynov_4_0_2" shape="-299.04,18.89 -305.38,17.99 -309.04,34.96 -299.58,36.54 -299.12,32.82 -299.07,30.04 -299.23,27.73 -299.41,25.42 -299.42,22.63">
+        <request index="0" response="000" foes="000" cont="0"/>
+        <request index="1" response="000" foes="000" cont="0"/>
+        <request index="2" response="000" foes="000" cont="0"/>
+    </junction>
+    <junction id="N_Baitursynov_5" type="priority" x="-265.34" y="-279.13" incLanes="E_Baitursynov_N6_N5_0 E_Baitursynov_N6_N5_1 E_Baitursynov_N6_N5_2" intLanes=":N_Baitursynov_5_0_0 :N_Baitursynov_5_0_1 :N_Baitursynov_5_0_2 :N_Baitursynov_5_0_3" shape="-260.87,-281.84 -270.43,-282.80 -270.90,-280.19 -271.62,-278.35 -272.46,-276.88 -273.32,-275.42 -274.07,-273.58 -274.61,-270.98 -261.91,-269.38">
+        <request index="0" response="0000" foes="0000" cont="0"/>
+        <request index="1" response="0000" foes="0000" cont="0"/>
+        <request index="2" response="0000" foes="0000" cont="0"/>
+        <request index="3" response="0000" foes="0000" cont="0"/>
+    </junction>
+    <junction id="N_Baitursynov_6" type="priority" x="-265.62" y="-299.88" incLanes="E_Baitursynov_N9_N6_0 E_Baitursynov_N9_N6_1" intLanes=":N_Baitursynov_6_0_0 :N_Baitursynov_6_0_1 :N_Baitursynov_6_0_2" shape="-259.69,-306.04 -266.03,-306.90 -266.49,-304.47 -267.05,-302.71 -267.65,-301.29 -268.24,-299.87 -268.75,-298.11 -269.13,-295.66 -259.57,-294.70 -259.44,-297.11 -259.52,-298.90 -259.71,-300.38 -259.87,-301.85 -259.91,-303.64">
+        <request index="0" response="000" foes="000" cont="0"/>
+        <request index="1" response="000" foes="000" cont="0"/>
+        <request index="2" response="000" foes="000" cont="0"/>
+    </junction>
+    <junction id="N_Baitursynov_8" type="priority" x="-276.74" y="-302.26" incLanes="E_Baitursynov_Jsb_N8_0 E_Baitursynov_Jsb_N8_1 E_Baitursynov_Jsb_N8_2" intLanes=":N_Baitursynov_8_0_0 :N_Baitursynov_8_0_1 :N_Baitursynov_8_0_2" shape="-270.41,-313.14 -276.53,-315.00 -278.01,-310.86 -279.40,-307.87 -280.69,-305.45 -281.83,-303.00 -282.80,-299.92 -283.55,-295.62 -274.02,-294.44 -273.18,-301.46 -272.82,-303.92 -272.32,-306.34 -271.56,-309.25">
+        <request index="0" response="010" foes="010" cont="0"/>
+        <request index="1" response="000" foes="001" cont="0"/>
+        <request index="2" response="000" foes="000" cont="0"/>
+    </junction>
+    <junction id="N_Baitursynov_9" type="priority" x="-253.77" y="-336.60" incLanes="E_Baitursynov_BS_N9_0" intLanes=":N_Baitursynov_9_0_0 :N_Baitursynov_9_0_1" shape="-245.92,-346.23 -248.64,-347.92 -249.89,-346.34 -251.14,-345.41 -252.34,-344.78 -253.48,-344.11 -254.52,-343.07 -255.42,-341.32 -249.43,-339.09 -248.36,-341.84 -247.94,-342.79 -247.45,-343.70 -246.81,-344.79">
+        <request index="0" response="00" foes="00" cont="0"/>
+        <request index="1" response="00" foes="00" cont="0"/>
+    </junction>
+    <junction id="N_Masanchi_1" type="priority" x="-48.00" y="80.79" incLanes="E_Masanchi_Jsm_N1_0 E_Masanchi_Jam_N1_0" intLanes=":N_Masanchi_1_0_0 :N_Masanchi_1_4_0 :N_Masanchi_1_2_0 :N_Masanchi_1_5_0" shape="-37.53,77.54 -54.24,75.98 -54.91,83.02 -38.16,84.48">
+        <request index="0" response="0000" foes="1000" cont="0"/>
+        <request index="1" response="0100" foes="0100" cont="1"/>
+        <request index="2" response="0000" foes="0010" cont="0"/>
+        <request index="3" response="0001" foes="0001" cont="1"/>
+    </junction>
+    <junction id="N_Satpayev_1" type="priority" x="-153.93" y="-197.59" incLanes="E_Satpayev_Jsm_N1_0 E_Satpayev_Jsm_N1_1" intLanes=":N_Satpayev_1_0_0 :N_Satpayev_1_0_1 :N_Satpayev_1_0_2" shape="-152.02,-195.32 -151.36,-201.68 -156.06,-202.41 -159.48,-203.36 -162.25,-204.38 -165.03,-205.34 -168.46,-206.09 -173.18,-206.50 -173.50,-196.90">
+        <request index="0" response="000" foes="000" cont="0"/>
+        <request index="1" response="000" foes="000" cont="0"/>
+        <request index="2" response="000" foes="000" cont="0"/>
+    </junction>
+    <junction id="N_Satpayev_2" type="priority" x="-148.86" y="-208.95" incLanes="E_Satpayev_Jsb_N2_0 E_Satpayev_Jsb_N2_1" intLanes=":N_Satpayev_2_0_0 :N_Satpayev_2_0_1 :N_Satpayev_2_0_2" shape="-134.51,-200.97 -133.69,-210.53 -151.35,-212.29 -151.69,-205.89 -147.93,-205.42 -145.25,-204.58 -143.09,-203.54 -140.94,-202.48 -138.25,-201.56">
+        <request index="0" response="000" foes="000" cont="0"/>
+        <request index="1" response="000" foes="000" cont="0"/>
+        <request index="2" response="000" foes="000" cont="0"/>
+    </junction>
+    <junction id="N_Satpayev_3" type="priority" x="30.44" y="-183.24" incLanes="E_Satpayev_JssN3_0 E_Satpayev_JssN3_1" intLanes=":N_Satpayev_3_0_0 :N_Satpayev_3_0_1 :N_Satpayev_3_0_2" shape="30.03,-179.77 30.63,-186.15 28.65,-186.54 27.27,-187.17 26.18,-187.93 25.10,-188.68 23.71,-189.28 21.73,-189.60 21.15,-180.02">
+        <request index="0" response="000" foes="000" cont="0"/>
+        <request index="1" response="000" foes="000" cont="0"/>
+        <request index="2" response="000" foes="000" cont="0"/>
+    </junction>
+    <junction id="N_Satpayev_4" type="priority" x="75.59" y="-187.96" incLanes="E_Satpayev_Jsm_N4_0 E_Satpayev_Jsm_N4_1" intLanes=":N_Satpayev_4_0_0 :N_Satpayev_4_0_1 :N_Satpayev_4_0_2" shape="79.20,-182.39 79.90,-191.97 71.55,-191.89 70.53,-185.57 73.78,-184.50 74.85,-183.83 75.92,-183.20 77.27,-182.70">
+        <request index="0" response="000" foes="000" cont="0"/>
+        <request index="1" response="000" foes="000" cont="0"/>
+        <request index="2" response="000" foes="000" cont="0"/>
+    </junction>
+    <junction id="N_Seifullin_1" type="priority" x="203.22" y="380.66" incLanes="E_Seifullin_BN_N1_0 E_Seifullin_BN_N1_1" intLanes=":N_Seifullin_1_0_0 :N_Seifullin_1_0_1 :N_Seifullin_1_0_2" shape="209.82,343.18 200.22,342.86 199.68,385.57 206.08,385.59">
+        <request index="0" response="000" foes="000" cont="0"/>
+        <request index="1" response="000" foes="000" cont="0"/>
+        <request index="2" response="000" foes="000" cont="0"/>
+    </junction>
+    <junction id="N_Seifullin_2" type="priority" x="227.35" y="151.17" incLanes="E_Seifullin_Jss_N2_0 E_Seifullin_Jss_N2_1 E_Seifullin_Jss_N2_2" intLanes=":N_Seifullin_2_0_0 :N_Seifullin_2_0_1 :N_Seifullin_2_0_2" shape="232.68,148.86 223.12,148.08 222.90,150.71 232.48,151.43">
+        <request index="0" response="000" foes="000" cont="0"/>
+        <request index="1" response="000" foes="000" cont="0"/>
+        <request index="2" response="000" foes="000" cont="0"/>
+    </junction>
+    <junction id="N_Seifullin_3" type="priority" x="223.70" y="71.87" incLanes="E_Seifullin_Jas_N3.100_0 E_Seifullin_Jas_N3.100_1 E_Seifullin_Jas_N3.100_2" intLanes=":N_Seifullin_3_0_0 :N_Seifullin_3_0_1 :N_Seifullin_3_0_2" shape="228.16,64.88 218.58,64.20 218.63,76.08 228.19,76.92 228.34,74.36 228.32,72.47 228.21,70.90 228.10,69.34 228.05,67.44">
+        <request index="0" response="000" foes="000" cont="0"/>
+        <request index="1" response="000" foes="000" cont="0"/>
+        <request index="2" response="000" foes="000" cont="0"/>
+    </junction>
+    <junction id="N_Seifullin_4" type="priority" x="244.61" y="-91.86" incLanes="E_Seifullin_N3_N4_0 E_Seifullin_N3_N4_1 E_Seifullin_N3_N4_2" intLanes=":N_Seifullin_4_0_0 :N_Seifullin_4_1_0 :N_Seifullin_4_1_1 :N_Seifullin_4_1_2" shape="251.36,-93.61 238.92,-96.24 238.52,-93.00 238.54,-91.84 238.54,-90.69 238.41,-89.31 238.04,-87.47 247.34,-85.13 248.61,-88.35 249.30,-89.38 250.01,-90.42 250.70,-91.73">
+        <request index="0" response="0000" foes="0000" cont="0"/>
+        <request index="1" response="0000" foes="0000" cont="0"/>
+        <request index="2" response="0000" foes="0000" cont="0"/>
+        <request index="3" response="0000" foes="0000" cont="0"/>
+    </junction>
+    <junction id="N_Seifullin_5" type="priority" x="308.49" y="-255.97" incLanes="E_Seifullin_Jss_N5_0 E_Seifullin_Jss_N5_1" intLanes=":N_Seifullin_5_0_0 :N_Seifullin_5_0_1 :N_Seifullin_5_0_2" shape="316.30,-269.33 307.30,-272.65 294.76,-235.98 300.60,-233.38">
+        <request index="0" response="000" foes="000" cont="0"/>
+        <request index="1" response="000" foes="000" cont="0"/>
+        <request index="2" response="000" foes="000" cont="0"/>
+    </junction>
+    <junction id="clusterJ13_J17" type="priority" x="258.90" y="-96.07" incLanes="E0_0 E0_1" intLanes=":clusterJ13_J17_0_0 :clusterJ13_J17_0_1 :clusterJ13_J17_0_2" shape="264.67,-102.26 258.57,-104.18 257.36,-101.03 256.13,-98.83 254.90,-97.11 253.69,-95.39 252.51,-93.18 251.38,-90.00 260.62,-87.36">
+        <request index="0" response="000" foes="000" cont="0"/>
+        <request index="1" response="000" foes="000" cont="0"/>
+        <request index="2" response="000" foes="000" cont="0"/>
+    </junction>
+
+    <junction id=":J_Abay_Masanchi_20_0" type="internal" x="-60.26" y="237.34" incLanes=":J_Abay_Masanchi_5_0 E_Abay_N4_Jam.172_0 E_Abay_N4_Jam.172_1 E_Abay_N4_Jam.172_2 E_Abay_N4_Jam.172_3" intLanes=":J_Abay_Masanchi_7_0 :J_Abay_Masanchi_7_1 :J_Abay_Masanchi_9_0 :J_Abay_Masanchi_10_0 :J_Abay_Masanchi_11_0 :J_Abay_Masanchi_11_1 :J_Abay_Masanchi_11_2 :J_Abay_Masanchi_11_3 :J_Abay_Masanchi_17_0 :J_Abay_Masanchi_17_1 :J_Abay_Masanchi_19_0"/>
+    <junction id=":J_Abay_Masanchi_21_0" type="internal" x="-62.00" y="238.29" incLanes=":J_Abay_Masanchi_9_0 E_Masanchi_BN_Jam_0 E_Masanchi_BN_Jam_1" intLanes=":J_Abay_Masanchi_1_0 :J_Abay_Masanchi_1_1 :J_Abay_Masanchi_1_2 :J_Abay_Masanchi_1_3 :J_Abay_Masanchi_5_0 :J_Abay_Masanchi_11_0 :J_Abay_Masanchi_11_1 :J_Abay_Masanchi_11_2 :J_Abay_Masanchi_11_3 :J_Abay_Masanchi_15_0 :J_Abay_Masanchi_16_0 :J_Abay_Masanchi_17_0 :J_Abay_Masanchi_17_1"/>
+    <junction id=":J_Abay_Masanchi_22_0" type="internal" x="-63.78" y="239.31" incLanes=":J_Abay_Masanchi_15_0 E_Abay_Jas_Jam.214_0 E_Abay_Jas_Jam.214_1 E_Abay_Jas_Jam.214_2 E_Abay_Jas_Jam.214_3" intLanes=":J_Abay_Masanchi_0_0 :J_Abay_Masanchi_1_0 :J_Abay_Masanchi_1_1 :J_Abay_Masanchi_1_2 :J_Abay_Masanchi_1_3 :J_Abay_Masanchi_7_0 :J_Abay_Masanchi_7_1 :J_Abay_Masanchi_9_0 :J_Abay_Masanchi_17_0 :J_Abay_Masanchi_17_1 :J_Abay_Masanchi_19_0"/>
+    <junction id=":J_Abay_Masanchi_23_0" type="internal" x="-58.57" y="249.92" incLanes=":J_Abay_Masanchi_19_0 E_Masanchi_N1_Jam_0" intLanes=":J_Abay_Masanchi_1_0 :J_Abay_Masanchi_1_1 :J_Abay_Masanchi_1_2 :J_Abay_Masanchi_1_3 :J_Abay_Masanchi_5_0 :J_Abay_Masanchi_6_0 :J_Abay_Masanchi_7_0 :J_Abay_Masanchi_7_1 :J_Abay_Masanchi_11_0 :J_Abay_Masanchi_11_1 :J_Abay_Masanchi_11_2 :J_Abay_Masanchi_11_3 :J_Abay_Masanchi_15_0"/>
+    <junction id=":J_Abay_Seifullin_24_0" type="internal" x="215.98" y="254.10" incLanes=":J_Abay_Seifullin_11_0 E_Seifullin_N1_Jas_0 E_Seifullin_N1_Jas_1 E_Seifullin_N1_Jas_2" intLanes=":J_Abay_Seifullin_1_0 :J_Abay_Seifullin_1_1 :J_Abay_Seifullin_1_2 :J_Abay_Seifullin_1_3 :J_Abay_Seifullin_5_0 :J_Abay_Seifullin_13_0 :J_Abay_Seifullin_13_1 :J_Abay_Seifullin_13_2 :J_Abay_Seifullin_13_3 :J_Abay_Seifullin_17_0 :J_Abay_Seifullin_18_0 :J_Abay_Seifullin_18_1 :J_Abay_Seifullin_20_0 :J_Abay_Seifullin_20_1 :J_Abay_Seifullin_20_2 :J_Abay_Seifullin_20_3"/>
+    <junction id=":J_Satpayev_Baitursynov_15_0" type="internal" x="-280.39" y="-225.17" incLanes=":J_Satpayev_Baitursynov_6_0 E_N3_Jsb_0 E_N3_Jsb_1 E_N3_Jsb_2" intLanes=":J_Satpayev_Baitursynov_1_0 :J_Satpayev_Baitursynov_1_1 :J_Satpayev_Baitursynov_8_0 :J_Satpayev_Baitursynov_8_1 :J_Satpayev_Baitursynov_10_0 :J_Satpayev_Baitursynov_11_0 :J_Satpayev_Baitursynov_11_1 :J_Satpayev_Baitursynov_11_2"/>
+    <junction id=":J_Satpayev_Baitursynov_16_0" type="internal" x="-281.70" y="-206.68" incLanes=":J_Satpayev_Baitursynov_14_0 E_Baitursynov_N5_Jsb_0 E_Baitursynov_N5_Jsb_1 E_Baitursynov_N5_Jsb_2" intLanes=":J_Satpayev_Baitursynov_1_0 :J_Satpayev_Baitursynov_1_1 :J_Satpayev_Baitursynov_3_0 :J_Satpayev_Baitursynov_4_0 :J_Satpayev_Baitursynov_4_1 :J_Satpayev_Baitursynov_8_0 :J_Satpayev_Baitursynov_8_1"/>
+    <junction id=":J_Satpayev_Masanchi_8_0" type="internal" x="-31.25" y="-193.67" incLanes=":J_Satpayev_Masanchi_5_0 E_Satpayev_N3_Jsm_0 E_Satpayev_N3_Jsm_1 E_Satpayev_N3_Jsm_2" intLanes=":J_Satpayev_Masanchi_0_0 :J_Satpayev_Masanchi_1_0 :J_Satpayev_Masanchi_1_1 :J_Satpayev_Masanchi_7_0"/>
+    <junction id=":J_Satpayev_Seifullin_19_0" type="internal" x="276.29" y="-157.67" incLanes=":J_Satpayev_Seifullin_3_0 E_Seifullin_BS_Jss_0 E_Seifullin_BS_Jss_1 E_Seifullin_BS_Jss_2" intLanes=":J_Satpayev_Seifullin_5_0 :J_Satpayev_Seifullin_5_1 :J_Satpayev_Seifullin_7_0 :J_Satpayev_Seifullin_7_1 :J_Satpayev_Seifullin_9_0 :J_Satpayev_Seifullin_10_0 :J_Satpayev_Seifullin_10_1 :J_Satpayev_Seifullin_15_0 :J_Satpayev_Seifullin_15_1 :J_Satpayev_Seifullin_17_0 :J_Satpayev_Seifullin_17_1"/>
+    <junction id=":N_Masanchi_1_4_0" type="internal" x="-51.03" y="79.11" incLanes=":N_Masanchi_1_1_0 E_Masanchi_Jam_N1_0" intLanes=":N_Masanchi_1_2_0"/>
+    <junction id=":N_Masanchi_1_5_0" type="internal" x="-41.38" y="81.37" incLanes=":N_Masanchi_1_3_0 E_Masanchi_Jsm_N1_0" intLanes=":N_Masanchi_1_0_0"/>
+
+    <connection from="E0" to="E_Seifullin_Jss_N2" fromLane="0" toLane="0" via=":clusterJ13_J17_0_0" dir="s" state="M"/>
+    <connection from="E0" to="E_Seifullin_Jss_N2" fromLane="1" toLane="1" via=":clusterJ13_J17_0_1" dir="s" state="M"/>
+    <connection from="E0" to="E_Seifullin_Jss_N2" fromLane="1" toLane="2" via=":clusterJ13_J17_0_2" dir="s" state="M"/>
+    <connection from="E_Abay_BE_Jas" to="E_Abay_BE_Jas.129" fromLane="0" toLane="0" via=":J2_0_0" dir="s" state="M"/>
+    <connection from="E_Abay_BE_Jas" to="E_Abay_BE_Jas.129" fromLane="1" toLane="1" via=":J2_0_1" dir="s" state="M"/>
+    <connection from="E_Abay_BE_Jas" to="E_Abay_BE_Jas.129" fromLane="2" toLane="2" via=":J2_0_2" dir="s" state="M"/>
+    <connection from="E_Abay_BE_Jas" to="E_Abay_BE_Jas.129" fromLane="3" toLane="3" via=":J2_0_3" dir="s" state="M"/>
+    <connection from="E_Abay_BE_Jas.129" to="E_Seifullin_Jas_B4" fromLane="0" toLane="0" via=":J_Abay_Seifullin_0_0" tl="J_Abay_Seifullin" linkIndex="0" dir="r" state="O"/>
+    <connection from="E_Abay_BE_Jas.129" to="E_Abay_Jas_Jam" fromLane="0" toLane="0" via=":J_Abay_Seifullin_1_0" tl="J_Abay_Seifullin" linkIndex="1" dir="s" state="O"/>
+    <connection from="E_Abay_BE_Jas.129" to="E_Abay_Jas_Jam" fromLane="0" toLane="1" via=":J_Abay_Seifullin_1_1" tl="J_Abay_Seifullin" linkIndex="2" dir="s" state="O"/>
+    <connection from="E_Abay_BE_Jas.129" to="E_Abay_Jas_Jam" fromLane="1" toLane="2" via=":J_Abay_Seifullin_1_2" tl="J_Abay_Seifullin" linkIndex="3" dir="s" state="O"/>
+    <connection from="E_Abay_BE_Jas.129" to="E_Abay_Jas_Jam" fromLane="2" toLane="3" via=":J_Abay_Seifullin_1_3" tl="J_Abay_Seifullin" linkIndex="4" dir="s" state="O"/>
+    <connection from="E_Abay_BE_Jas.129" to="E_Seifullin_Jas_N3" fromLane="3" toLane="2" via=":J_Abay_Seifullin_5_0" tl="J_Abay_Seifullin" linkIndex="5" dir="l" state="o"/>
+    <connection from="E_Abay_BW_N1" to="E_Abay_N1_N2" fromLane="0" toLane="0" via=":N_Abay_1_0_0" dir="s" state="M"/>
+    <connection from="E_Abay_BW_N1" to="E_Abay_N1_N2" fromLane="1" toLane="1" via=":N_Abay_1_0_1" dir="s" state="M"/>
+    <connection from="E_Abay_BW_N1" to="E_Abay_N1_N2" fromLane="2" toLane="2" via=":N_Abay_1_0_2" dir="s" state="M"/>
+    <connection from="E_Abay_BW_N1" to="E_Abay_N1_N2" fromLane="3" toLane="3" via=":N_Abay_1_0_3" dir="s" state="M"/>
+    <connection from="E_Abay_BW_N1" to="E_Abay_N1_N2" fromLane="3" toLane="4" via=":N_Abay_1_0_4" dir="s" state="M"/>
+    <connection from="E_Abay_Jab_B1" to="E_Abay_Jab_B1.20" fromLane="0" toLane="0" via=":J4_0_0" dir="s" state="M"/>
+    <connection from="E_Abay_Jab_B1" to="E_Abay_Jab_B1.20" fromLane="1" toLane="1" via=":J4_0_1" dir="s" state="M"/>
+    <connection from="E_Abay_Jab_B1" to="E_Abay_Jab_B1.20" fromLane="2" toLane="2" via=":J4_0_2" dir="s" state="M"/>
+    <connection from="E_Abay_Jab_N4" to="E_Abay_N4_Jam" fromLane="0" toLane="0" via=":N_Abay_4_0_0" dir="s" state="M"/>
+    <connection from="E_Abay_Jab_N4" to="E_Abay_N4_Jam" fromLane="1" toLane="1" via=":N_Abay_4_0_1" dir="s" state="M"/>
+    <connection from="E_Abay_Jab_N4" to="E_Abay_N4_Jam" fromLane="2" toLane="2" via=":N_Abay_4_0_2" dir="s" state="M"/>
+    <connection from="E_Abay_Jab_N4" to="E_Abay_N4_Jam" fromLane="2" toLane="3" via=":N_Abay_4_0_3" dir="s" state="M"/>
+    <connection from="E_Abay_Jam_N3" to="E_Abay_Jam_N3.30" fromLane="0" toLane="0" via=":J5_0_0" dir="s" state="M"/>
+    <connection from="E_Abay_Jam_N3" to="E_Abay_Jam_N3.30" fromLane="1" toLane="1" via=":J5_0_1" dir="s" state="M"/>
+    <connection from="E_Abay_Jam_N3" to="E_Abay_Jam_N3.30" fromLane="2" toLane="2" via=":J5_0_2" dir="s" state="M"/>
+    <connection from="E_Abay_Jam_N3" to="E_Abay_Jam_N3.30" fromLane="3" toLane="3" via=":J5_0_3" dir="s" state="M"/>
+    <connection from="E_Abay_Jam_N3.30" to="E_Abay_N3_Jab" fromLane="0" toLane="0" via=":N_Abay_3_0_0" dir="s" state="M"/>
+    <connection from="E_Abay_Jam_N3.30" to="E_Abay_N3_Jab" fromLane="1" toLane="1" via=":N_Abay_3_0_1" dir="s" state="M"/>
+    <connection from="E_Abay_Jam_N3.30" to="E_Abay_N3_Jab" fromLane="2" toLane="2" via=":N_Abay_3_0_2" dir="s" state="M"/>
+    <connection from="E_Abay_Jam_N3.30" to="E_Abay_N3_Jab" fromLane="3" toLane="3" via=":N_Abay_3_0_3" dir="s" state="M"/>
+    <connection from="E_Abay_Jam_N3.30" to="E_Abay_N3_Jab" fromLane="3" toLane="4" via=":N_Abay_3_0_4" dir="s" state="M"/>
+    <connection from="E_Abay_Jan_Jas" to="E_Abay_Jan_Jas.33" fromLane="0" toLane="0" via=":J44_0_0" dir="s" state="M"/>
+    <connection from="E_Abay_Jan_Jas" to="E_Abay_Jan_Jas.33" fromLane="1" toLane="1" via=":J44_0_1" dir="s" state="M"/>
+    <connection from="E_Abay_Jan_Jas" to="E_Abay_Jan_Jas.33" fromLane="2" toLane="2" via=":J44_0_2" dir="s" state="M"/>
+    <connection from="E_Abay_Jan_Jas" to="E_Abay_Jan_Jas.33" fromLane="3" toLane="3" via=":J44_0_3" dir="s" state="M"/>
+    <connection from="E_Abay_Jan_Jas.215" to="E_Seifullin_Jas_N3" fromLane="0" toLane="0" via=":J_Abay_Seifullin_12_0" tl="J_Abay_Seifullin" linkIndex="12" dir="r" state="O"/>
+    <connection from="E_Abay_Jan_Jas.215" to="E_Abay_Jas_B5" fromLane="0" toLane="0" via=":J_Abay_Seifullin_13_0" tl="J_Abay_Seifullin" linkIndex="13" dir="s" state="O"/>
+    <connection from="E_Abay_Jan_Jas.215" to="E_Abay_Jas_B5" fromLane="1" toLane="1" via=":J_Abay_Seifullin_13_1" tl="J_Abay_Seifullin" linkIndex="14" dir="s" state="O"/>
+    <connection from="E_Abay_Jan_Jas.215" to="E_Abay_Jas_B5" fromLane="1" toLane="2" via=":J_Abay_Seifullin_13_2" tl="J_Abay_Seifullin" linkIndex="15" dir="s" state="O"/>
+    <connection from="E_Abay_Jan_Jas.215" to="E_Abay_Jas_B5" fromLane="2" toLane="3" via=":J_Abay_Seifullin_13_3" tl="J_Abay_Seifullin" linkIndex="16" dir="s" state="O"/>
+    <connection from="E_Abay_Jan_Jas.215" to="E_Seifullin_Jas_B4" fromLane="3" toLane="2" via=":J_Abay_Seifullin_17_0" tl="J_Abay_Seifullin" linkIndex="17" dir="l" state="o"/>
+    <connection from="E_Abay_Jan_Jas.33" to="E_Abay_Jan_Jas.215" fromLane="0" toLane="0" via=":J1_0_0" dir="s" state="M"/>
+    <connection from="E_Abay_Jan_Jas.33" to="E_Abay_Jan_Jas.215" fromLane="1" toLane="1" via=":J1_0_1" dir="s" state="M"/>
+    <connection from="E_Abay_Jan_Jas.33" to="E_Abay_Jan_Jas.215" fromLane="2" toLane="2" via=":J1_0_2" dir="s" state="M"/>
+    <connection from="E_Abay_Jan_Jas.33" to="E_Abay_Jan_Jas.215" fromLane="3" toLane="3" via=":J1_0_3" dir="s" state="M"/>
+    <connection from="E_Abay_Jas_B5" to="E_Abay_Jas_B5.25" fromLane="0" toLane="0" via=":J7_0_0" dir="s" state="M"/>
+    <connection from="E_Abay_Jas_B5" to="E_Abay_Jas_B5.25" fromLane="1" toLane="1" via=":J7_0_1" dir="s" state="M"/>
+    <connection from="E_Abay_Jas_B5" to="E_Abay_Jas_B5.25" fromLane="2" toLane="2" via=":J7_0_2" dir="s" state="M"/>
+    <connection from="E_Abay_Jas_B5" to="E_Abay_Jas_B5.25" fromLane="3" toLane="3" via=":J7_0_3" dir="s" state="M"/>
+    <connection from="E_Abay_Jas_Jam" to="E_Abay_Jas_Jam.34" fromLane="0" toLane="0" via=":J6_0_0" dir="s" state="M"/>
+    <connection from="E_Abay_Jas_Jam" to="E_Abay_Jas_Jam.34" fromLane="1" toLane="1" via=":J6_0_1" dir="s" state="M"/>
+    <connection from="E_Abay_Jas_Jam" to="E_Abay_Jas_Jam.34" fromLane="2" toLane="2" via=":J6_0_2" dir="s" state="M"/>
+    <connection from="E_Abay_Jas_Jam" to="E_Abay_Jas_Jam.34" fromLane="3" toLane="3" via=":J6_0_3" dir="s" state="M"/>
+    <connection from="E_Abay_Jas_Jam.214" to="E_Masanchi_Jam_B3" fromLane="0" toLane="0" via=":J_Abay_Masanchi_0_0" tl="J_Abay_Masanchi" linkIndex="0" dir="r" state="O"/>
+    <connection from="E_Abay_Jas_Jam.214" to="E_Abay_Jam_N3" fromLane="0" toLane="0" via=":J_Abay_Masanchi_1_0" tl="J_Abay_Masanchi" linkIndex="1" dir="s" state="O"/>
+    <connection from="E_Abay_Jas_Jam.214" to="E_Abay_Jam_N3" fromLane="1" toLane="1" via=":J_Abay_Masanchi_1_1" tl="J_Abay_Masanchi" linkIndex="2" dir="s" state="O"/>
+    <connection from="E_Abay_Jas_Jam.214" to="E_Abay_Jam_N3" fromLane="2" toLane="2" via=":J_Abay_Masanchi_1_2" tl="J_Abay_Masanchi" linkIndex="3" dir="s" state="O"/>
+    <connection from="E_Abay_Jas_Jam.214" to="E_Abay_Jam_N3" fromLane="3" toLane="3" via=":J_Abay_Masanchi_1_3" tl="J_Abay_Masanchi" linkIndex="4" dir="s" state="O"/>
+    <connection from="E_Abay_Jas_Jam.214" to="E_Masanchi_Jam_N1" fromLane="3" toLane="0" via=":J_Abay_Masanchi_5_0" tl="J_Abay_Masanchi" linkIndex="5" dir="l" state="o"/>
+    <connection from="E_Abay_Jas_Jam.34" to="E_Abay_Jas_Jam.214" fromLane="0" toLane="0" via=":J3_0_0" dir="s" state="M"/>
+    <connection from="E_Abay_Jas_Jam.34" to="E_Abay_Jas_Jam.214" fromLane="1" toLane="1" via=":J3_0_1" dir="s" state="M"/>
+    <connection from="E_Abay_Jas_Jam.34" to="E_Abay_Jas_Jam.214" fromLane="2" toLane="2" via=":J3_0_2" dir="s" state="M"/>
+    <connection from="E_Abay_Jas_Jam.34" to="E_Abay_Jas_Jam.214" fromLane="3" toLane="3" via=":J3_0_3" dir="s" state="M"/>
+    <connection from="E_Abay_N1_N2" to="E_Abay_N2_Jab" fromLane="0" toLane="0" via=":N_Abay_2_0_0" dir="s" state="M"/>
+    <connection from="E_Abay_N1_N2" to="E_Abay_N2_Jab" fromLane="1" toLane="1" via=":N_Abay_2_0_1" dir="s" state="M"/>
+    <connection from="E_Abay_N1_N2" to="E_Abay_N2_Jab" fromLane="2" toLane="2" via=":N_Abay_2_0_2" dir="s" state="M"/>
+    <connection from="E_Abay_N1_N2" to="E_Abay_N2_Jab" fromLane="3" toLane="3" via=":N_Abay_2_0_3" dir="s" state="M"/>
+    <connection from="E_Abay_N1_N2" to="E_Abay_N2_Jab" fromLane="4" toLane="4" via=":N_Abay_2_0_4" dir="s" state="M"/>
+    <connection from="E_Abay_N1_N2" to="E_Abay_N2_Jab" fromLane="4" toLane="5" via=":N_Abay_2_0_5" dir="s" state="M"/>
+    <connection from="E_Abay_N2_Jab" to="E_Baitursynov_Jab_" fromLane="0" toLane="0" via=":J_Abay_Baitursynov_9_0" tl="J_Abay_Baitursynov" linkIndex="10" dir="s" state="O"/>
+    <connection from="E_Abay_N2_Jab" to="E_Abay_Jab_N4" fromLane="1" toLane="0" via=":J_Abay_Baitursynov_10_0" tl="J_Abay_Baitursynov" linkIndex="11" dir="s" state="O"/>
+    <connection from="E_Abay_N2_Jab" to="E_Abay_Jab_N4" fromLane="2" toLane="1" via=":J_Abay_Baitursynov_10_1" tl="J_Abay_Baitursynov" linkIndex="12" dir="s" state="O"/>
+    <connection from="E_Abay_N2_Jab" to="E_Abay_Jab_N4" fromLane="3" toLane="2" via=":J_Abay_Baitursynov_10_2" tl="J_Abay_Baitursynov" linkIndex="13" dir="s" state="O"/>
+    <connection from="E_Abay_N2_Jab" to="E_Baitursynov_Jab_B2" fromLane="4" toLane="0" via=":J_Abay_Baitursynov_13_0" tl="J_Abay_Baitursynov" linkIndex="14" dir="l" state="o"/>
+    <connection from="E_Abay_N2_Jab" to="E_Baitursynov_Jab_B2" fromLane="5" toLane="1" via=":J_Abay_Baitursynov_13_1" tl="J_Abay_Baitursynov" linkIndex="15" dir="l" state="o"/>
+    <connection from="E_Abay_N3_Jab" to="E_Baitursynov_Jab_B2" fromLane="0" toLane="0" via=":J_Abay_Baitursynov_0_0" tl="J_Abay_Baitursynov" linkIndex="0" dir="r" state="O"/>
+    <connection from="E_Abay_N3_Jab" to="E_Abay_Jab_B1" fromLane="0" toLane="0" via=":J_Abay_Baitursynov_1_0" tl="J_Abay_Baitursynov" linkIndex="1" dir="s" state="O"/>
+    <connection from="E_Abay_N3_Jab" to="E_Abay_Jab_B1" fromLane="1" toLane="1" via=":J_Abay_Baitursynov_1_1" tl="J_Abay_Baitursynov" linkIndex="2" dir="s" state="O"/>
+    <connection from="E_Abay_N3_Jab" to="E_Abay_Jab_B1" fromLane="2" toLane="2" via=":J_Abay_Baitursynov_1_2" tl="J_Abay_Baitursynov" linkIndex="3" dir="s" state="O"/>
+    <connection from="E_Abay_N3_Jab" to="E_Baitursynov_Jab_N1" fromLane="3" toLane="0" via=":J_Abay_Baitursynov_4_0" tl="J_Abay_Baitursynov" linkIndex="4" dir="l" state="o"/>
+    <connection from="E_Abay_N3_Jab" to="E_Baitursynov_Jab_N1" fromLane="4" toLane="1" via=":J_Abay_Baitursynov_4_1" tl="J_Abay_Baitursynov" linkIndex="5" dir="l" state="o"/>
+    <connection from="E_Abay_N4_Jam" to="E_Abay_N4_Jam.172" fromLane="0" toLane="0" via=":J0_0_0" dir="s" state="M"/>
+    <connection from="E_Abay_N4_Jam" to="E_Abay_N4_Jam.172" fromLane="1" toLane="1" via=":J0_0_1" dir="s" state="M"/>
+    <connection from="E_Abay_N4_Jam" to="E_Abay_N4_Jam.172" fromLane="2" toLane="2" via=":J0_0_2" dir="s" state="M"/>
+    <connection from="E_Abay_N4_Jam" to="E_Abay_N4_Jam.172" fromLane="3" toLane="3" via=":J0_0_3" dir="s" state="M"/>
+    <connection from="E_Abay_N4_Jam.172" to="E_Masanchi_Jam_N1" fromLane="0" toLane="0" via=":J_Abay_Masanchi_10_0" tl="J_Abay_Masanchi" linkIndex="10" dir="r" state="O"/>
+    <connection from="E_Abay_N4_Jam.172" to="E_Abay_Jan_Jas" fromLane="0" toLane="0" via=":J_Abay_Masanchi_11_0" tl="J_Abay_Masanchi" linkIndex="11" dir="s" state="O"/>
+    <connection from="E_Abay_N4_Jam.172" to="E_Abay_Jan_Jas" fromLane="1" toLane="1" via=":J_Abay_Masanchi_11_1" tl="J_Abay_Masanchi" linkIndex="12" dir="s" state="O"/>
+    <connection from="E_Abay_N4_Jam.172" to="E_Abay_Jan_Jas" fromLane="2" toLane="2" via=":J_Abay_Masanchi_11_2" tl="J_Abay_Masanchi" linkIndex="13" dir="s" state="O"/>
+    <connection from="E_Abay_N4_Jam.172" to="E_Abay_Jan_Jas" fromLane="3" toLane="3" via=":J_Abay_Masanchi_11_3" tl="J_Abay_Masanchi" linkIndex="14" dir="s" state="O"/>
+    <connection from="E_Abay_N4_Jam.172" to="E_Masanchi_Jam_B3" fromLane="3" toLane="1" via=":J_Abay_Masanchi_15_0" tl="J_Abay_Masanchi" linkIndex="15" dir="l" state="o"/>
+    <connection from="E_Baitursynov_BN_Jab" to="E_Abay_Jab_B1" fromLane="0" toLane="0" via=":J_Abay_Baitursynov_15_0" tl="J_Abay_Baitursynov" linkIndex="16" dir="r" state="o"/>
+    <connection from="E_Baitursynov_BN_Jab" to="E_Abay_Jab_B1" fromLane="0" toLane="1" via=":J_Abay_Baitursynov_15_1" tl="J_Abay_Baitursynov" linkIndex="17" dir="r" state="o"/>
+    <connection from="E_Baitursynov_BN_Jab" to="E_Baitursynov_Jab_N1" fromLane="0" toLane="0" via=":J_Abay_Baitursynov_17_0" tl="J_Abay_Baitursynov" linkIndex="18" dir="s" state="o"/>
+    <connection from="E_Baitursynov_BN_Jab" to="E_Baitursynov_Jab_N1" fromLane="1" toLane="0" via=":J_Abay_Baitursynov_17_1" tl="J_Abay_Baitursynov" linkIndex="19" dir="s" state="o"/>
+    <connection from="E_Baitursynov_BN_Jab" to="E_Baitursynov_Jab_N1" fromLane="1" toLane="1" via=":J_Abay_Baitursynov_17_2" tl="J_Abay_Baitursynov" linkIndex="20" dir="s" state="o"/>
+    <connection from="E_Baitursynov_BS_N9" to="E_Baitursynov_N9_N6" fromLane="0" toLane="0" via=":N_Baitursynov_9_0_0" dir="s" state="M"/>
+    <connection from="E_Baitursynov_BS_N9" to="E_Baitursynov_N9_N6" fromLane="0" toLane="1" via=":N_Baitursynov_9_0_1" dir="s" state="M"/>
+    <connection from="E_Baitursynov_Jab_" to="E_Baitursynov_N1_N2" fromLane="0" toLane="0" via=":N_Baitursynov_1_0_0" dir="s" state="M"/>
+    <connection from="E_Baitursynov_Jab_N1" to="E_Baitursynov_N1_N2" fromLane="0" toLane="1" via=":N_Baitursynov_1_1_0" dir="s" state="M"/>
+    <connection from="E_Baitursynov_Jab_N1" to="E_Baitursynov_N1_N2" fromLane="1" toLane="2" via=":N_Baitursynov_1_1_1" dir="s" state="M"/>
+    <connection from="E_Baitursynov_Jsb_N4" to="E_Baitursynov_N4_Jab" fromLane="0" toLane="0" via=":N_Baitursynov_4_0_0" dir="s" state="M"/>
+    <connection from="E_Baitursynov_Jsb_N4" to="E_Baitursynov_N4_Jab" fromLane="1" toLane="1" via=":N_Baitursynov_4_0_1" dir="s" state="M"/>
+    <connection from="E_Baitursynov_Jsb_N4" to="E_Baitursynov_N4_Jab" fromLane="1" toLane="2" via=":N_Baitursynov_4_0_2" dir="s" state="M"/>
+    <connection from="E_Baitursynov_Jsb_N8" to="E_Baitursynov_N8_N10" fromLane="0" toLane="0" via=":N_Baitursynov_8_0_0" dir="s" state="m"/>
+    <connection from="E_Baitursynov_Jsb_N8" to="E_Baitursynov_N8_N10" fromLane="1" toLane="0" via=":N_Baitursynov_8_0_1" dir="s" state="M"/>
+    <connection from="E_Baitursynov_Jsb_N8" to="E_Baitursynov_N8_N10" fromLane="2" toLane="1" via=":N_Baitursynov_8_0_2" dir="s" state="M"/>
+    <connection from="E_Baitursynov_N1_N2" to="E_Baitursynov_N2_N3" fromLane="0" toLane="0" via=":N_Baitursynov_2_0_0" dir="s" state="m"/>
+    <connection from="E_Baitursynov_N1_N2" to="E_Baitursynov_N2_N3" fromLane="1" toLane="0" keepClear="0" via=":N_Baitursynov_2_0_1" dir="s" state="M"/>
+    <connection from="E_Baitursynov_N1_N2" to="E_Baitursynov_N2_N3" fromLane="2" toLane="1" keepClear="0" via=":N_Baitursynov_2_0_2" dir="s" state="M"/>
+    <connection from="E_Baitursynov_N2_N3" to="E_N3_Jsb" fromLane="0" toLane="0" via=":N_Baitursynov_3_0_0" dir="s" state="M"/>
+    <connection from="E_Baitursynov_N2_N3" to="E_N3_Jsb" fromLane="1" toLane="1" via=":N_Baitursynov_3_0_1" dir="s" state="M"/>
+    <connection from="E_Baitursynov_N2_N3" to="E_N3_Jsb" fromLane="1" toLane="2" via=":N_Baitursynov_3_0_2" dir="s" state="M"/>
+    <connection from="E_Baitursynov_N4_Jab" to="E_Abay_Jab_N4" fromLane="0" toLane="0" via=":J_Abay_Baitursynov_6_0" tl="J_Abay_Baitursynov" linkIndex="6" dir="r" state="o"/>
+    <connection from="E_Baitursynov_N4_Jab" to="E_Baitursynov_Jab_B2" fromLane="1" toLane="0" via=":J_Abay_Baitursynov_7_0" tl="J_Abay_Baitursynov" linkIndex="8" dir="s" state="o"/>
+    <connection from="E_Baitursynov_N4_Jab" to="E_Baitursynov_Jab_B2" fromLane="2" toLane="1" via=":J_Abay_Baitursynov_7_1" tl="J_Abay_Baitursynov" linkIndex="9" dir="s" state="o"/>
+    <connection from="E_Baitursynov_N5_Jsb" to="E_Satpayev_Jsb_N2" fromLane="0" toLane="0" via=":J_Satpayev_Baitursynov_3_0" tl="J_Satpayev_Baitursynov" linkIndex="3" dir="r" state="O"/>
+    <connection from="E_Baitursynov_N5_Jsb" to="E_Baitursynov_Jsb_N4" fromLane="1" toLane="0" via=":J_Satpayev_Baitursynov_4_0" tl="J_Satpayev_Baitursynov" linkIndex="4" dir="s" state="O"/>
+    <connection from="E_Baitursynov_N5_Jsb" to="E_Baitursynov_Jsb_N4" fromLane="2" toLane="1" via=":J_Satpayev_Baitursynov_4_1" tl="J_Satpayev_Baitursynov" linkIndex="5" dir="s" state="O"/>
+    <connection from="E_Baitursynov_N5_Jsb" to="E_Satpayev_Jsb_B9" fromLane="3" toLane="1" via=":J_Satpayev_Baitursynov_6_0" tl="J_Satpayev_Baitursynov" linkIndex="6" dir="l" state="o"/>
+    <connection from="E_Baitursynov_N6_N5" to="E_Baitursynov_N5_Jsb" fromLane="0" toLane="0" via=":N_Baitursynov_5_0_0" dir="s" state="M"/>
+    <connection from="E_Baitursynov_N6_N5" to="E_Baitursynov_N5_Jsb" fromLane="1" toLane="1" via=":N_Baitursynov_5_0_1" dir="s" state="M"/>
+    <connection from="E_Baitursynov_N6_N5" to="E_Baitursynov_N5_Jsb" fromLane="2" toLane="2" via=":N_Baitursynov_5_0_2" dir="s" state="M"/>
+    <connection from="E_Baitursynov_N6_N5" to="E_Baitursynov_N5_Jsb" fromLane="2" toLane="3" via=":N_Baitursynov_5_0_3" dir="s" state="M"/>
+    <connection from="E_Baitursynov_N8_N10" to="E_Baitursynov_N10_B8" fromLane="0" toLane="0" via=":N_Baitursynov_10_0_0" dir="s" state="m"/>
+    <connection from="E_Baitursynov_N8_N10" to="E_Baitursynov_N10_B8" fromLane="1" toLane="0" via=":N_Baitursynov_10_0_1" dir="s" state="M"/>
+    <connection from="E_Baitursynov_N9_N6" to="E_Baitursynov_N6_N5" fromLane="0" toLane="0" via=":N_Baitursynov_6_0_0" dir="s" state="M"/>
+    <connection from="E_Baitursynov_N9_N6" to="E_Baitursynov_N6_N5" fromLane="1" toLane="1" via=":N_Baitursynov_6_0_1" dir="s" state="M"/>
+    <connection from="E_Baitursynov_N9_N6" to="E_Baitursynov_N6_N5" fromLane="1" toLane="2" via=":N_Baitursynov_6_0_2" dir="s" state="M"/>
+    <connection from="E_Masanchi_BN_Jam" to="E_Abay_Jam_N3" fromLane="0" toLane="0" via=":J_Abay_Masanchi_16_0" tl="J_Abay_Masanchi" linkIndex="16" dir="r" state="o"/>
+    <connection from="E_Masanchi_BN_Jam" to="E_Masanchi_Jam_N1" fromLane="0" toLane="0" via=":J_Abay_Masanchi_17_0" tl="J_Abay_Masanchi" linkIndex="17" dir="s" state="o"/>
+    <connection from="E_Masanchi_BN_Jam" to="E_Masanchi_Jam_N1" fromLane="1" toLane="0" via=":J_Abay_Masanchi_17_1" tl="J_Abay_Masanchi" linkIndex="18" dir="s" state="o"/>
+    <connection from="E_Masanchi_BN_Jam" to="E_Abay_Jan_Jas" fromLane="1" toLane="3" via=":J_Abay_Masanchi_19_0" tl="J_Abay_Masanchi" linkIndex="19" dir="l" state="o"/>
+    <connection from="E_Masanchi_Jam_N1" to="E_Masanchi_N1_Jsm" fromLane="0" toLane="0" keepClear="0" via=":N_Masanchi_1_2_0" dir="s" state="M"/>
+    <connection from="E_Masanchi_Jam_N1" to="E_Masanchi_N1_Jam" fromLane="0" toLane="0" via=":N_Masanchi_1_3_0" dir="t" state="m"/>
+    <connection from="E_Masanchi_Jsm_N1" to="E_Masanchi_N1_Jam" fromLane="0" toLane="0" keepClear="0" via=":N_Masanchi_1_0_0" dir="s" state="M"/>
+    <connection from="E_Masanchi_Jsm_N1" to="E_Masanchi_N1_Jsm" fromLane="0" toLane="0" via=":N_Masanchi_1_1_0" dir="t" state="m"/>
+    <connection from="E_Masanchi_N1_Jam" to="E_Abay_Jan_Jas" fromLane="0" toLane="0" via=":J_Abay_Masanchi_6_0" tl="J_Abay_Masanchi" linkIndex="6" dir="r" state="o"/>
+    <connection from="E_Masanchi_N1_Jam" to="E_Masanchi_Jam_B3" fromLane="0" toLane="0" via=":J_Abay_Masanchi_7_0" tl="J_Abay_Masanchi" linkIndex="7" dir="s" state="o"/>
+    <connection from="E_Masanchi_N1_Jam" to="E_Masanchi_Jam_B3" fromLane="0" toLane="1" via=":J_Abay_Masanchi_7_1" tl="J_Abay_Masanchi" linkIndex="8" dir="s" state="o"/>
+    <connection from="E_Masanchi_N1_Jam" to="E_Abay_Jam_N3" fromLane="0" toLane="3" via=":J_Abay_Masanchi_9_0" tl="J_Abay_Masanchi" linkIndex="9" dir="l" state="o"/>
+    <connection from="E_Masanchi_N1_Jsm" to="E_Satpayev_Jsm_N1" fromLane="0" toLane="0" via=":J_Satpayev_Masanchi_6_0" tl="J_Satpayev_Masanchi" linkIndex="6" dir="r" state="o"/>
+    <connection from="E_Masanchi_N1_Jsm" to="E_Satpayev_Jsm_N4" fromLane="0" toLane="1" via=":J_Satpayev_Masanchi_7_0" tl="J_Satpayev_Masanchi" linkIndex="7" dir="l" state="o"/>
+    <connection from="E_N3_Jsb" to="E_Satpayev_Jsb_B9" fromLane="0" toLane="0" via=":J_Satpayev_Baitursynov_10_0" tl="J_Satpayev_Baitursynov" linkIndex="10" dir="r" state="O"/>
+    <connection from="E_N3_Jsb" to="E_Baitursynov_Jsb_N8" fromLane="0" toLane="0" via=":J_Satpayev_Baitursynov_11_0" tl="J_Satpayev_Baitursynov" linkIndex="11" dir="s" state="O"/>
+    <connection from="E_N3_Jsb" to="E_Baitursynov_Jsb_N8" fromLane="1" toLane="1" via=":J_Satpayev_Baitursynov_11_1" tl="J_Satpayev_Baitursynov" linkIndex="12" dir="s" state="O"/>
+    <connection from="E_N3_Jsb" to="E_Baitursynov_Jsb_N8" fromLane="2" toLane="2" via=":J_Satpayev_Baitursynov_11_2" tl="J_Satpayev_Baitursynov" linkIndex="13" dir="s" state="O"/>
+    <connection from="E_N3_Jsb" to="E_Satpayev_Jsb_N2" fromLane="2" toLane="1" via=":J_Satpayev_Baitursynov_14_0" tl="J_Satpayev_Baitursynov" linkIndex="14" dir="l" state="o"/>
+    <connection from="E_Satpayev_BE_Jss" to="E0" fromLane="0" toLane="0" via=":J_Satpayev_Seifullin_4_0" tl="J_Satpayev_Seifullin" linkIndex="4" dir="r" state="o"/>
+    <connection from="E_Satpayev_BE_Jss" to="E_Satpayev_JssN3" fromLane="0" toLane="0" via=":J_Satpayev_Seifullin_5_0" tl="J_Satpayev_Seifullin" linkIndex="5" dir="s" state="o"/>
+    <connection from="E_Satpayev_BE_Jss" to="E_Satpayev_JssN3" fromLane="1" toLane="1" via=":J_Satpayev_Seifullin_5_1" tl="J_Satpayev_Seifullin" linkIndex="6" dir="s" state="o"/>
+    <connection from="E_Satpayev_BE_Jss" to="E_Seifullin_Jss_N5" fromLane="1" toLane="0" via=":J_Satpayev_Seifullin_7_0" tl="J_Satpayev_Seifullin" linkIndex="7" dir="l" state="o"/>
+    <connection from="E_Satpayev_BE_Jss" to="E_Seifullin_Jss_N5" fromLane="2" toLane="1" via=":J_Satpayev_Seifullin_7_1" tl="J_Satpayev_Seifullin" linkIndex="8" dir="l" state="o"/>
+    <connection from="E_Satpayev_BW_Jsb" to="E_Baitursynov_Jsb_N8" fromLane="0" toLane="0" via=":J_Satpayev_Baitursynov_7_0" tl="J_Satpayev_Baitursynov" linkIndex="7" dir="r" state="o"/>
+    <connection from="E_Satpayev_BW_Jsb" to="E_Satpayev_Jsb_N2" fromLane="0" toLane="0" via=":J_Satpayev_Baitursynov_8_0" tl="J_Satpayev_Baitursynov" linkIndex="8" dir="s" state="o"/>
+    <connection from="E_Satpayev_BW_Jsb" to="E_Satpayev_Jsb_N2" fromLane="1" toLane="1" via=":J_Satpayev_Baitursynov_8_1" tl="J_Satpayev_Baitursynov" linkIndex="9" dir="s" state="o"/>
+    <connection from="E_Satpayev_Jsb_N2" to="E_Satpayev_N2_Jsm" fromLane="0" toLane="0" via=":N_Satpayev_2_0_0" dir="s" state="M"/>
+    <connection from="E_Satpayev_Jsb_N2" to="E_Satpayev_N2_Jsm" fromLane="1" toLane="1" via=":N_Satpayev_2_0_1" dir="s" state="M"/>
+    <connection from="E_Satpayev_Jsb_N2" to="E_Satpayev_N2_Jsm" fromLane="1" toLane="2" via=":N_Satpayev_2_0_2" dir="s" state="M"/>
+    <connection from="E_Satpayev_Jsm_N1" to="E_Satpayev_N1_Jsb" fromLane="0" toLane="0" via=":N_Satpayev_1_0_0" dir="s" state="M"/>
+    <connection from="E_Satpayev_Jsm_N1" to="E_Satpayev_N1_Jsb" fromLane="1" toLane="1" via=":N_Satpayev_1_0_1" dir="s" state="M"/>
+    <connection from="E_Satpayev_Jsm_N1" to="E_Satpayev_N1_Jsb" fromLane="1" toLane="2" via=":N_Satpayev_1_0_2" dir="s" state="M"/>
+    <connection from="E_Satpayev_Jsm_N4" to="E_Satpayev_N4_Jss" fromLane="0" toLane="0" via=":N_Satpayev_4_0_0" dir="s" state="M"/>
+    <connection from="E_Satpayev_Jsm_N4" to="E_Satpayev_N4_Jss" fromLane="1" toLane="1" via=":N_Satpayev_4_0_1" dir="s" state="M"/>
+    <connection from="E_Satpayev_Jsm_N4" to="E_Satpayev_N4_Jss" fromLane="1" toLane="2" via=":N_Satpayev_4_0_2" dir="s" state="M"/>
+    <connection from="E_Satpayev_JssN3" to="E_Satpayev_N3_Jsm" fromLane="0" toLane="0" via=":N_Satpayev_3_0_0" dir="s" state="M"/>
+    <connection from="E_Satpayev_JssN3" to="E_Satpayev_N3_Jsm" fromLane="1" toLane="1" via=":N_Satpayev_3_0_1" dir="s" state="M"/>
+    <connection from="E_Satpayev_JssN3" to="E_Satpayev_N3_Jsm" fromLane="1" toLane="2" via=":N_Satpayev_3_0_2" dir="s" state="M"/>
+    <connection from="E_Satpayev_N1_Jsb" to="E_Baitursynov_Jsb_N4" fromLane="0" toLane="0" via=":J_Satpayev_Baitursynov_0_0" tl="J_Satpayev_Baitursynov" linkIndex="0" dir="r" state="o"/>
+    <connection from="E_Satpayev_N1_Jsb" to="E_Satpayev_Jsb_B9" fromLane="1" toLane="0" via=":J_Satpayev_Baitursynov_1_0" tl="J_Satpayev_Baitursynov" linkIndex="1" dir="s" state="o"/>
+    <connection from="E_Satpayev_N1_Jsb" to="E_Satpayev_Jsb_B9" fromLane="2" toLane="1" via=":J_Satpayev_Baitursynov_1_1" tl="J_Satpayev_Baitursynov" linkIndex="2" dir="s" state="o"/>
+    <connection from="E_Satpayev_N2_Jsm" to="E_Satpayev_Jsm_N4" fromLane="0" toLane="0" via=":J_Satpayev_Masanchi_3_0" tl="J_Satpayev_Masanchi" linkIndex="3" dir="s" state="O"/>
+    <connection from="E_Satpayev_N2_Jsm" to="E_Satpayev_Jsm_N4" fromLane="1" toLane="1" via=":J_Satpayev_Masanchi_3_1" tl="J_Satpayev_Masanchi" linkIndex="4" dir="s" state="O"/>
+    <connection from="E_Satpayev_N2_Jsm" to="E_Masanchi_Jsm_N1" fromLane="2" toLane="0" via=":J_Satpayev_Masanchi_5_0" tl="J_Satpayev_Masanchi" linkIndex="5" dir="l" state="o"/>
+    <connection from="E_Satpayev_N3_Jsm" to="E_Masanchi_Jsm_N1" fromLane="0" toLane="0" via=":J_Satpayev_Masanchi_0_0" tl="J_Satpayev_Masanchi" linkIndex="0" dir="r" state="O"/>
+    <connection from="E_Satpayev_N3_Jsm" to="E_Satpayev_Jsm_N1" fromLane="1" toLane="0" via=":J_Satpayev_Masanchi_1_0" tl="J_Satpayev_Masanchi" linkIndex="1" dir="s" state="O"/>
+    <connection from="E_Satpayev_N3_Jsm" to="E_Satpayev_Jsm_N1" fromLane="2" toLane="1" via=":J_Satpayev_Masanchi_1_1" tl="J_Satpayev_Masanchi" linkIndex="2" dir="s" state="O"/>
+    <connection from="E_Satpayev_N4_Jss" to="E_Seifullin_Jss_N5" fromLane="0" toLane="0" via=":J_Satpayev_Seifullin_14_0" tl="J_Satpayev_Seifullin" linkIndex="14" dir="r" state="o"/>
+    <connection from="E_Satpayev_N4_Jss" to="E_Satpayev_Jss_B6" fromLane="0" toLane="0" via=":J_Satpayev_Seifullin_15_0" tl="J_Satpayev_Seifullin" linkIndex="15" dir="s" state="o"/>
+    <connection from="E_Satpayev_N4_Jss" to="E_Satpayev_Jss_B6" fromLane="1" toLane="1" via=":J_Satpayev_Seifullin_15_1" tl="J_Satpayev_Seifullin" linkIndex="16" dir="s" state="o"/>
+    <connection from="E_Satpayev_N4_Jss" to="E0" fromLane="1" toLane="0" via=":J_Satpayev_Seifullin_17_0" tl="J_Satpayev_Seifullin" linkIndex="17" dir="l" state="o"/>
+    <connection from="E_Satpayev_N4_Jss" to="E0" fromLane="2" toLane="1" via=":J_Satpayev_Seifullin_17_1" tl="J_Satpayev_Seifullin" linkIndex="18" dir="l" state="o"/>
+    <connection from="E_Seifullin_BN_N1" to="E_Seifullin_N1_Jas" fromLane="0" toLane="0" via=":N_Seifullin_1_0_0" dir="s" state="M"/>
+    <connection from="E_Seifullin_BN_N1" to="E_Seifullin_N1_Jas" fromLane="1" toLane="1" via=":N_Seifullin_1_0_1" dir="s" state="M"/>
+    <connection from="E_Seifullin_BN_N1" to="E_Seifullin_N1_Jas" fromLane="1" toLane="2" via=":N_Seifullin_1_0_2" dir="s" state="M"/>
+    <connection from="E_Seifullin_BS_Jss" to="E_Satpayev_Jss_B6" fromLane="0" toLane="0" via=":J_Satpayev_Seifullin_9_0" tl="J_Satpayev_Seifullin" linkIndex="9" dir="r" state="O"/>
+    <connection from="E_Seifullin_BS_Jss" to="E0" fromLane="1" toLane="0" via=":J_Satpayev_Seifullin_10_0" tl="J_Satpayev_Seifullin" linkIndex="10" dir="s" state="O"/>
+    <connection from="E_Seifullin_BS_Jss" to="E0" fromLane="2" toLane="1" via=":J_Satpayev_Seifullin_10_1" tl="J_Satpayev_Seifullin" linkIndex="11" dir="s" state="O"/>
+    <connection from="E_Seifullin_BS_Jss" to="E_Satpayev_JssN3" fromLane="3" toLane="0" via=":J_Satpayev_Seifullin_12_0" tl="J_Satpayev_Seifullin" linkIndex="12" dir="l" state="o"/>
+    <connection from="E_Seifullin_BS_Jss" to="E_Satpayev_JssN3" fromLane="4" toLane="1" via=":J_Satpayev_Seifullin_12_1" tl="J_Satpayev_Seifullin" linkIndex="13" dir="l" state="o"/>
+    <connection from="E_Seifullin_Jas_N3" to="E_Seifullin_Jas_N3.100" fromLane="0" toLane="0" via=":J43_0_0" dir="s" state="M"/>
+    <connection from="E_Seifullin_Jas_N3" to="E_Seifullin_Jas_N3.100" fromLane="1" toLane="1" via=":J43_0_1" dir="s" state="M"/>
+    <connection from="E_Seifullin_Jas_N3" to="E_Seifullin_Jas_N3.100" fromLane="2" toLane="2" via=":J43_0_2" dir="s" state="M"/>
+    <connection from="E_Seifullin_Jas_N3.100" to="E_Seifullin_N3_N4" fromLane="0" toLane="0" via=":N_Seifullin_3_0_0" dir="s" state="M"/>
+    <connection from="E_Seifullin_Jas_N3.100" to="E_Seifullin_N3_N4" fromLane="1" toLane="1" via=":N_Seifullin_3_0_1" dir="s" state="M"/>
+    <connection from="E_Seifullin_Jas_N3.100" to="E_Seifullin_N3_N4" fromLane="2" toLane="2" via=":N_Seifullin_3_0_2" dir="s" state="M"/>
+    <connection from="E_Seifullin_Jss_N2" to="E_Seifullin_N2_Jas" fromLane="0" toLane="0" via=":N_Seifullin_2_0_0" dir="s" state="M"/>
+    <connection from="E_Seifullin_Jss_N2" to="E_Seifullin_N2_Jas" fromLane="1" toLane="1" via=":N_Seifullin_2_0_1" dir="s" state="M"/>
+    <connection from="E_Seifullin_Jss_N2" to="E_Seifullin_N2_Jas" fromLane="2" toLane="2" via=":N_Seifullin_2_0_2" dir="s" state="M"/>
+    <connection from="E_Seifullin_Jss_N5" to="E_Seifullin_N5_B7" fromLane="0" toLane="0" via=":N_Seifullin_5_0_0" dir="s" state="M"/>
+    <connection from="E_Seifullin_Jss_N5" to="E_Seifullin_N5_B7" fromLane="1" toLane="1" via=":N_Seifullin_5_0_1" dir="s" state="M"/>
+    <connection from="E_Seifullin_Jss_N5" to="E_Seifullin_N5_B7" fromLane="1" toLane="2" via=":N_Seifullin_5_0_2" dir="s" state="M"/>
+    <connection from="E_Seifullin_N1_Jas" to="E_Abay_Jas_Jam" fromLane="0" toLane="0" via=":J_Abay_Seifullin_18_0" tl="J_Abay_Seifullin" linkIndex="18" dir="r" state="o"/>
+    <connection from="E_Seifullin_N1_Jas" to="E_Abay_Jas_Jam" fromLane="0" toLane="1" via=":J_Abay_Seifullin_18_1" tl="J_Abay_Seifullin" linkIndex="19" dir="r" state="o"/>
+    <connection from="E_Seifullin_N1_Jas" to="E_Seifullin_Jas_N3" fromLane="0" toLane="0" via=":J_Abay_Seifullin_20_0" tl="J_Abay_Seifullin" linkIndex="20" dir="s" state="o"/>
+    <connection from="E_Seifullin_N1_Jas" to="E_Seifullin_Jas_N3" fromLane="1" toLane="0" via=":J_Abay_Seifullin_20_1" tl="J_Abay_Seifullin" linkIndex="21" dir="s" state="o"/>
+    <connection from="E_Seifullin_N1_Jas" to="E_Seifullin_Jas_N3" fromLane="1" toLane="1" via=":J_Abay_Seifullin_20_2" tl="J_Abay_Seifullin" linkIndex="22" dir="s" state="o"/>
+    <connection from="E_Seifullin_N1_Jas" to="E_Seifullin_Jas_N3" fromLane="2" toLane="2" via=":J_Abay_Seifullin_20_3" tl="J_Abay_Seifullin" linkIndex="23" dir="s" state="o"/>
+    <connection from="E_Seifullin_N2_Jas" to="E_Abay_Jas_B5" fromLane="0" toLane="0" via=":J_Abay_Seifullin_6_0" tl="J_Abay_Seifullin" linkIndex="6" dir="r" state="o"/>
+    <connection from="E_Seifullin_N2_Jas" to="E_Abay_Jas_B5" fromLane="0" toLane="1" via=":J_Abay_Seifullin_6_1" tl="J_Abay_Seifullin" linkIndex="7" dir="r" state="o"/>
+    <connection from="E_Seifullin_N2_Jas" to="E_Seifullin_Jas_B4" fromLane="0" toLane="0" via=":J_Abay_Seifullin_8_0" tl="J_Abay_Seifullin" linkIndex="8" dir="s" state="o"/>
+    <connection from="E_Seifullin_N2_Jas" to="E_Seifullin_Jas_B4" fromLane="1" toLane="1" via=":J_Abay_Seifullin_8_1" tl="J_Abay_Seifullin" linkIndex="9" dir="s" state="o"/>
+    <connection from="E_Seifullin_N2_Jas" to="E_Seifullin_Jas_B4" fromLane="2" toLane="2" via=":J_Abay_Seifullin_8_2" tl="J_Abay_Seifullin" linkIndex="10" dir="s" state="o"/>
+    <connection from="E_Seifullin_N2_Jas" to="E_Abay_Jas_Jam" fromLane="2" toLane="3" via=":J_Abay_Seifullin_11_0" tl="J_Abay_Seifullin" linkIndex="11" dir="l" state="o"/>
+    <connection from="E_Seifullin_N3_N4" to="E_Seifullin_N4_Jss_" fromLane="0" toLane="0" via=":N_Seifullin_4_0_0" dir="s" state="M"/>
+    <connection from="E_Seifullin_N3_N4" to="E_Seifullin_N4_Jss" fromLane="0" toLane="0" via=":N_Seifullin_4_1_0" dir="s" state="M"/>
+    <connection from="E_Seifullin_N3_N4" to="E_Seifullin_N4_Jss" fromLane="1" toLane="1" via=":N_Seifullin_4_1_1" dir="s" state="M"/>
+    <connection from="E_Seifullin_N3_N4" to="E_Seifullin_N4_Jss" fromLane="2" toLane="2" via=":N_Seifullin_4_1_2" dir="s" state="M"/>
+    <connection from="E_Seifullin_N4_Jss" to="E_Seifullin_Jss_N5" fromLane="0" toLane="0" via=":J_Satpayev_Seifullin_1_0" tl="J_Satpayev_Seifullin" linkIndex="1" dir="s" state="O"/>
+    <connection from="E_Seifullin_N4_Jss" to="E_Seifullin_Jss_N5" fromLane="1" toLane="1" via=":J_Satpayev_Seifullin_1_1" tl="J_Satpayev_Seifullin" linkIndex="2" dir="s" state="O"/>
+    <connection from="E_Seifullin_N4_Jss" to="E_Satpayev_Jss_B6" fromLane="2" toLane="1" via=":J_Satpayev_Seifullin_3_0" tl="J_Satpayev_Seifullin" linkIndex="3" dir="l" state="o"/>
+    <connection from="E_Seifullin_N4_Jss_" to="E_Satpayev_JssN3" fromLane="0" toLane="0" via=":J_Satpayev_Seifullin_0_0" tl="J_Satpayev_Seifullin" linkIndex="0" dir="r" state="o"/>
+
+    <connection from=":J0_0" to="E_Abay_N4_Jam.172" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J0_0" to="E_Abay_N4_Jam.172" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J0_0" to="E_Abay_N4_Jam.172" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":J0_0" to="E_Abay_N4_Jam.172" fromLane="3" toLane="3" dir="s" state="M"/>
+    <connection from=":J1_0" to="E_Abay_Jan_Jas.215" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J1_0" to="E_Abay_Jan_Jas.215" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J1_0" to="E_Abay_Jan_Jas.215" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":J1_0" to="E_Abay_Jan_Jas.215" fromLane="3" toLane="3" dir="s" state="M"/>
+    <connection from=":J2_0" to="E_Abay_BE_Jas.129" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J2_0" to="E_Abay_BE_Jas.129" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J2_0" to="E_Abay_BE_Jas.129" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":J2_0" to="E_Abay_BE_Jas.129" fromLane="3" toLane="3" dir="s" state="M"/>
+    <connection from=":J3_0" to="E_Abay_Jas_Jam.214" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J3_0" to="E_Abay_Jas_Jam.214" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J3_0" to="E_Abay_Jas_Jam.214" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":J3_0" to="E_Abay_Jas_Jam.214" fromLane="3" toLane="3" dir="s" state="M"/>
+    <connection from=":J4_0" to="E_Abay_Jab_B1.20" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J4_0" to="E_Abay_Jab_B1.20" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J4_0" to="E_Abay_Jab_B1.20" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":J43_0" to="E_Seifullin_Jas_N3.100" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J43_0" to="E_Seifullin_Jas_N3.100" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J43_0" to="E_Seifullin_Jas_N3.100" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":J44_0" to="E_Abay_Jan_Jas.33" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J44_0" to="E_Abay_Jan_Jas.33" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J44_0" to="E_Abay_Jan_Jas.33" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":J44_0" to="E_Abay_Jan_Jas.33" fromLane="3" toLane="3" dir="s" state="M"/>
+    <connection from=":J5_0" to="E_Abay_Jam_N3.30" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J5_0" to="E_Abay_Jam_N3.30" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J5_0" to="E_Abay_Jam_N3.30" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":J5_0" to="E_Abay_Jam_N3.30" fromLane="3" toLane="3" dir="s" state="M"/>
+    <connection from=":J6_0" to="E_Abay_Jas_Jam.34" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J6_0" to="E_Abay_Jas_Jam.34" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J6_0" to="E_Abay_Jas_Jam.34" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":J6_0" to="E_Abay_Jas_Jam.34" fromLane="3" toLane="3" dir="s" state="M"/>
+    <connection from=":J7_0" to="E_Abay_Jas_B5.25" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J7_0" to="E_Abay_Jas_B5.25" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J7_0" to="E_Abay_Jas_B5.25" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":J7_0" to="E_Abay_Jas_B5.25" fromLane="3" toLane="3" dir="s" state="M"/>
+    <connection from=":J_Abay_Baitursynov_0" to="E_Baitursynov_Jab_B2" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Abay_Baitursynov_1" to="E_Abay_Jab_B1" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Abay_Baitursynov_1" to="E_Abay_Jab_B1" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Abay_Baitursynov_1" to="E_Abay_Jab_B1" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":J_Abay_Baitursynov_4" to="E_Baitursynov_Jab_N1" fromLane="0" toLane="0" dir="l" state="M"/>
+    <connection from=":J_Abay_Baitursynov_4" to="E_Baitursynov_Jab_N1" fromLane="1" toLane="1" dir="l" state="M"/>
+    <connection from=":J_Abay_Baitursynov_6" to="E_Abay_Jab_N4" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Abay_Baitursynov_7" to="E_Baitursynov_Jab_B2" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Abay_Baitursynov_7" to="E_Baitursynov_Jab_B2" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Abay_Baitursynov_9" to="E_Baitursynov_Jab_" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Abay_Baitursynov_10" to="E_Abay_Jab_N4" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Abay_Baitursynov_10" to="E_Abay_Jab_N4" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Abay_Baitursynov_10" to="E_Abay_Jab_N4" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":J_Abay_Baitursynov_13" to="E_Baitursynov_Jab_B2" fromLane="0" toLane="0" dir="l" state="M"/>
+    <connection from=":J_Abay_Baitursynov_13" to="E_Baitursynov_Jab_B2" fromLane="1" toLane="1" dir="l" state="M"/>
+    <connection from=":J_Abay_Baitursynov_15" to="E_Abay_Jab_B1" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Abay_Baitursynov_15" to="E_Abay_Jab_B1" fromLane="1" toLane="1" dir="r" state="M"/>
+    <connection from=":J_Abay_Baitursynov_17" to="E_Baitursynov_Jab_N1" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Abay_Baitursynov_17" to="E_Baitursynov_Jab_N1" fromLane="1" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Abay_Baitursynov_17" to="E_Baitursynov_Jab_N1" fromLane="2" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Abay_Masanchi_0" to="E_Masanchi_Jam_B3" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Abay_Masanchi_1" to="E_Abay_Jam_N3" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Abay_Masanchi_1" to="E_Abay_Jam_N3" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Abay_Masanchi_1" to="E_Abay_Jam_N3" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":J_Abay_Masanchi_1" to="E_Abay_Jam_N3" fromLane="3" toLane="3" dir="s" state="M"/>
+    <connection from=":J_Abay_Masanchi_5" to="E_Masanchi_Jam_N1" fromLane="0" toLane="0" via=":J_Abay_Masanchi_20_0" dir="l" state="m"/>
+    <connection from=":J_Abay_Masanchi_20" to="E_Masanchi_Jam_N1" fromLane="0" toLane="0" dir="l" state="M"/>
+    <connection from=":J_Abay_Masanchi_6" to="E_Abay_Jan_Jas" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Abay_Masanchi_7" to="E_Masanchi_Jam_B3" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Abay_Masanchi_7" to="E_Masanchi_Jam_B3" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Abay_Masanchi_9" to="E_Abay_Jam_N3" fromLane="0" toLane="3" via=":J_Abay_Masanchi_21_0" dir="l" state="m"/>
+    <connection from=":J_Abay_Masanchi_21" to="E_Abay_Jam_N3" fromLane="0" toLane="3" dir="l" state="M"/>
+    <connection from=":J_Abay_Masanchi_10" to="E_Masanchi_Jam_N1" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Abay_Masanchi_11" to="E_Abay_Jan_Jas" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Abay_Masanchi_11" to="E_Abay_Jan_Jas" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Abay_Masanchi_11" to="E_Abay_Jan_Jas" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":J_Abay_Masanchi_11" to="E_Abay_Jan_Jas" fromLane="3" toLane="3" dir="s" state="M"/>
+    <connection from=":J_Abay_Masanchi_15" to="E_Masanchi_Jam_B3" fromLane="0" toLane="1" via=":J_Abay_Masanchi_22_0" dir="l" state="m"/>
+    <connection from=":J_Abay_Masanchi_22" to="E_Masanchi_Jam_B3" fromLane="0" toLane="1" dir="l" state="M"/>
+    <connection from=":J_Abay_Masanchi_16" to="E_Abay_Jam_N3" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Abay_Masanchi_17" to="E_Masanchi_Jam_N1" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Abay_Masanchi_17" to="E_Masanchi_Jam_N1" fromLane="1" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Abay_Masanchi_19" to="E_Abay_Jan_Jas" fromLane="0" toLane="3" via=":J_Abay_Masanchi_23_0" dir="l" state="m"/>
+    <connection from=":J_Abay_Masanchi_23" to="E_Abay_Jan_Jas" fromLane="0" toLane="3" dir="l" state="M"/>
+    <connection from=":J_Abay_Seifullin_0" to="E_Seifullin_Jas_B4" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Abay_Seifullin_1" to="E_Abay_Jas_Jam" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Abay_Seifullin_1" to="E_Abay_Jas_Jam" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Abay_Seifullin_1" to="E_Abay_Jas_Jam" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":J_Abay_Seifullin_1" to="E_Abay_Jas_Jam" fromLane="3" toLane="3" dir="s" state="M"/>
+    <connection from=":J_Abay_Seifullin_5" to="E_Seifullin_Jas_N3" fromLane="0" toLane="2" dir="l" state="M"/>
+    <connection from=":J_Abay_Seifullin_6" to="E_Abay_Jas_B5" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Abay_Seifullin_6" to="E_Abay_Jas_B5" fromLane="1" toLane="1" dir="r" state="M"/>
+    <connection from=":J_Abay_Seifullin_8" to="E_Seifullin_Jas_B4" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Abay_Seifullin_8" to="E_Seifullin_Jas_B4" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Abay_Seifullin_8" to="E_Seifullin_Jas_B4" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":J_Abay_Seifullin_11" to="E_Abay_Jas_Jam" fromLane="0" toLane="3" via=":J_Abay_Seifullin_24_0" dir="l" state="m"/>
+    <connection from=":J_Abay_Seifullin_24" to="E_Abay_Jas_Jam" fromLane="0" toLane="3" dir="l" state="M"/>
+    <connection from=":J_Abay_Seifullin_12" to="E_Seifullin_Jas_N3" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Abay_Seifullin_13" to="E_Abay_Jas_B5" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Abay_Seifullin_13" to="E_Abay_Jas_B5" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Abay_Seifullin_13" to="E_Abay_Jas_B5" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":J_Abay_Seifullin_13" to="E_Abay_Jas_B5" fromLane="3" toLane="3" dir="s" state="M"/>
+    <connection from=":J_Abay_Seifullin_17" to="E_Seifullin_Jas_B4" fromLane="0" toLane="2" dir="l" state="M"/>
+    <connection from=":J_Abay_Seifullin_18" to="E_Abay_Jas_Jam" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Abay_Seifullin_18" to="E_Abay_Jas_Jam" fromLane="1" toLane="1" dir="r" state="M"/>
+    <connection from=":J_Abay_Seifullin_20" to="E_Seifullin_Jas_N3" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Abay_Seifullin_20" to="E_Seifullin_Jas_N3" fromLane="1" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Abay_Seifullin_20" to="E_Seifullin_Jas_N3" fromLane="2" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Abay_Seifullin_20" to="E_Seifullin_Jas_N3" fromLane="3" toLane="2" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Baitursynov_0" to="E_Baitursynov_Jsb_N4" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Satpayev_Baitursynov_1" to="E_Satpayev_Jsb_B9" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Baitursynov_1" to="E_Satpayev_Jsb_B9" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Baitursynov_3" to="E_Satpayev_Jsb_N2" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Satpayev_Baitursynov_4" to="E_Baitursynov_Jsb_N4" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Baitursynov_4" to="E_Baitursynov_Jsb_N4" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Baitursynov_6" to="E_Satpayev_Jsb_B9" fromLane="0" toLane="1" via=":J_Satpayev_Baitursynov_15_0" dir="l" state="m"/>
+    <connection from=":J_Satpayev_Baitursynov_15" to="E_Satpayev_Jsb_B9" fromLane="0" toLane="1" dir="l" state="M"/>
+    <connection from=":J_Satpayev_Baitursynov_7" to="E_Baitursynov_Jsb_N8" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Satpayev_Baitursynov_8" to="E_Satpayev_Jsb_N2" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Baitursynov_8" to="E_Satpayev_Jsb_N2" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Baitursynov_10" to="E_Satpayev_Jsb_B9" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Satpayev_Baitursynov_11" to="E_Baitursynov_Jsb_N8" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Baitursynov_11" to="E_Baitursynov_Jsb_N8" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Baitursynov_11" to="E_Baitursynov_Jsb_N8" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Baitursynov_14" to="E_Satpayev_Jsb_N2" fromLane="0" toLane="1" via=":J_Satpayev_Baitursynov_16_0" dir="l" state="m"/>
+    <connection from=":J_Satpayev_Baitursynov_16" to="E_Satpayev_Jsb_N2" fromLane="0" toLane="1" dir="l" state="M"/>
+    <connection from=":J_Satpayev_Masanchi_0" to="E_Masanchi_Jsm_N1" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Satpayev_Masanchi_1" to="E_Satpayev_Jsm_N1" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Masanchi_1" to="E_Satpayev_Jsm_N1" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Masanchi_3" to="E_Satpayev_Jsm_N4" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Masanchi_3" to="E_Satpayev_Jsm_N4" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Masanchi_5" to="E_Masanchi_Jsm_N1" fromLane="0" toLane="0" via=":J_Satpayev_Masanchi_8_0" dir="l" state="m"/>
+    <connection from=":J_Satpayev_Masanchi_8" to="E_Masanchi_Jsm_N1" fromLane="0" toLane="0" dir="l" state="M"/>
+    <connection from=":J_Satpayev_Masanchi_6" to="E_Satpayev_Jsm_N1" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Satpayev_Masanchi_7" to="E_Satpayev_Jsm_N4" fromLane="0" toLane="1" dir="l" state="M"/>
+    <connection from=":J_Satpayev_Seifullin_0" to="E_Satpayev_JssN3" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Satpayev_Seifullin_1" to="E_Seifullin_Jss_N5" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Seifullin_1" to="E_Seifullin_Jss_N5" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Seifullin_3" to="E_Satpayev_Jss_B6" fromLane="0" toLane="1" via=":J_Satpayev_Seifullin_19_0" dir="l" state="m"/>
+    <connection from=":J_Satpayev_Seifullin_19" to="E_Satpayev_Jss_B6" fromLane="0" toLane="1" dir="l" state="M"/>
+    <connection from=":J_Satpayev_Seifullin_4" to="E0" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Satpayev_Seifullin_5" to="E_Satpayev_JssN3" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Seifullin_5" to="E_Satpayev_JssN3" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Seifullin_7" to="E_Seifullin_Jss_N5" fromLane="0" toLane="0" dir="l" state="M"/>
+    <connection from=":J_Satpayev_Seifullin_7" to="E_Seifullin_Jss_N5" fromLane="1" toLane="1" dir="l" state="M"/>
+    <connection from=":J_Satpayev_Seifullin_9" to="E_Satpayev_Jss_B6" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Satpayev_Seifullin_10" to="E0" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Seifullin_10" to="E0" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Seifullin_12" to="E_Satpayev_JssN3" fromLane="0" toLane="0" dir="l" state="M"/>
+    <connection from=":J_Satpayev_Seifullin_12" to="E_Satpayev_JssN3" fromLane="1" toLane="1" dir="l" state="M"/>
+    <connection from=":J_Satpayev_Seifullin_14" to="E_Seifullin_Jss_N5" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":J_Satpayev_Seifullin_15" to="E_Satpayev_Jss_B6" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Seifullin_15" to="E_Satpayev_Jss_B6" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":J_Satpayev_Seifullin_17" to="E0" fromLane="0" toLane="0" dir="l" state="M"/>
+    <connection from=":J_Satpayev_Seifullin_17" to="E0" fromLane="1" toLane="1" dir="l" state="M"/>
+    <connection from=":N_Abay_1_0" to="E_Abay_N1_N2" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Abay_1_0" to="E_Abay_N1_N2" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Abay_1_0" to="E_Abay_N1_N2" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":N_Abay_1_0" to="E_Abay_N1_N2" fromLane="3" toLane="3" dir="s" state="M"/>
+    <connection from=":N_Abay_1_0" to="E_Abay_N1_N2" fromLane="4" toLane="4" dir="s" state="M"/>
+    <connection from=":N_Abay_2_0" to="E_Abay_N2_Jab" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Abay_2_0" to="E_Abay_N2_Jab" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Abay_2_0" to="E_Abay_N2_Jab" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":N_Abay_2_0" to="E_Abay_N2_Jab" fromLane="3" toLane="3" dir="s" state="M"/>
+    <connection from=":N_Abay_2_0" to="E_Abay_N2_Jab" fromLane="4" toLane="4" dir="s" state="M"/>
+    <connection from=":N_Abay_2_0" to="E_Abay_N2_Jab" fromLane="5" toLane="5" dir="s" state="M"/>
+    <connection from=":N_Abay_3_0" to="E_Abay_N3_Jab" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Abay_3_0" to="E_Abay_N3_Jab" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Abay_3_0" to="E_Abay_N3_Jab" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":N_Abay_3_0" to="E_Abay_N3_Jab" fromLane="3" toLane="3" dir="s" state="M"/>
+    <connection from=":N_Abay_3_0" to="E_Abay_N3_Jab" fromLane="4" toLane="4" dir="s" state="M"/>
+    <connection from=":N_Abay_4_0" to="E_Abay_N4_Jam" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Abay_4_0" to="E_Abay_N4_Jam" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Abay_4_0" to="E_Abay_N4_Jam" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":N_Abay_4_0" to="E_Abay_N4_Jam" fromLane="3" toLane="3" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_1_0" to="E_Baitursynov_N1_N2" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_1_1" to="E_Baitursynov_N1_N2" fromLane="0" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_1_1" to="E_Baitursynov_N1_N2" fromLane="1" toLane="2" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_10_0" to="E_Baitursynov_N10_B8" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_10_0" to="E_Baitursynov_N10_B8" fromLane="1" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_2_0" to="E_Baitursynov_N2_N3" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_2_0" to="E_Baitursynov_N2_N3" fromLane="1" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_2_0" to="E_Baitursynov_N2_N3" fromLane="2" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_3_0" to="E_N3_Jsb" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_3_0" to="E_N3_Jsb" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_3_0" to="E_N3_Jsb" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_4_0" to="E_Baitursynov_N4_Jab" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_4_0" to="E_Baitursynov_N4_Jab" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_4_0" to="E_Baitursynov_N4_Jab" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_5_0" to="E_Baitursynov_N5_Jsb" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_5_0" to="E_Baitursynov_N5_Jsb" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_5_0" to="E_Baitursynov_N5_Jsb" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_5_0" to="E_Baitursynov_N5_Jsb" fromLane="3" toLane="3" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_6_0" to="E_Baitursynov_N6_N5" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_6_0" to="E_Baitursynov_N6_N5" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_6_0" to="E_Baitursynov_N6_N5" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_8_0" to="E_Baitursynov_N8_N10" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_8_0" to="E_Baitursynov_N8_N10" fromLane="1" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_8_0" to="E_Baitursynov_N8_N10" fromLane="2" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_9_0" to="E_Baitursynov_N9_N6" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Baitursynov_9_0" to="E_Baitursynov_N9_N6" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Masanchi_1_0" to="E_Masanchi_N1_Jam" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Masanchi_1_1" to="E_Masanchi_N1_Jsm" fromLane="0" toLane="0" via=":N_Masanchi_1_4_0" dir="t" state="m"/>
+    <connection from=":N_Masanchi_1_4" to="E_Masanchi_N1_Jsm" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":N_Masanchi_1_2" to="E_Masanchi_N1_Jsm" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Masanchi_1_3" to="E_Masanchi_N1_Jam" fromLane="0" toLane="0" via=":N_Masanchi_1_5_0" dir="t" state="m"/>
+    <connection from=":N_Masanchi_1_5" to="E_Masanchi_N1_Jam" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":N_Satpayev_1_0" to="E_Satpayev_N1_Jsb" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Satpayev_1_0" to="E_Satpayev_N1_Jsb" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Satpayev_1_0" to="E_Satpayev_N1_Jsb" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":N_Satpayev_2_0" to="E_Satpayev_N2_Jsm" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Satpayev_2_0" to="E_Satpayev_N2_Jsm" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Satpayev_2_0" to="E_Satpayev_N2_Jsm" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":N_Satpayev_3_0" to="E_Satpayev_N3_Jsm" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Satpayev_3_0" to="E_Satpayev_N3_Jsm" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Satpayev_3_0" to="E_Satpayev_N3_Jsm" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":N_Satpayev_4_0" to="E_Satpayev_N4_Jss" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Satpayev_4_0" to="E_Satpayev_N4_Jss" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Satpayev_4_0" to="E_Satpayev_N4_Jss" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":N_Seifullin_1_0" to="E_Seifullin_N1_Jas" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Seifullin_1_0" to="E_Seifullin_N1_Jas" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Seifullin_1_0" to="E_Seifullin_N1_Jas" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":N_Seifullin_2_0" to="E_Seifullin_N2_Jas" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Seifullin_2_0" to="E_Seifullin_N2_Jas" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Seifullin_2_0" to="E_Seifullin_N2_Jas" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":N_Seifullin_3_0" to="E_Seifullin_N3_N4" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Seifullin_3_0" to="E_Seifullin_N3_N4" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Seifullin_3_0" to="E_Seifullin_N3_N4" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":N_Seifullin_4_0" to="E_Seifullin_N4_Jss_" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Seifullin_4_1" to="E_Seifullin_N4_Jss" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Seifullin_4_1" to="E_Seifullin_N4_Jss" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Seifullin_4_1" to="E_Seifullin_N4_Jss" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":N_Seifullin_5_0" to="E_Seifullin_N5_B7" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":N_Seifullin_5_0" to="E_Seifullin_N5_B7" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":N_Seifullin_5_0" to="E_Seifullin_N5_B7" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":clusterJ13_J17_0" to="E_Seifullin_Jss_N2" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":clusterJ13_J17_0" to="E_Seifullin_Jss_N2" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":clusterJ13_J17_0" to="E_Seifullin_Jss_N2" fromLane="2" toLane="2" dir="s" state="M"/>
+
+</net>

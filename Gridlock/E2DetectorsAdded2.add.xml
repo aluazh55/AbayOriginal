@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-05-23T11:34:15.742196+05:00 by Eclipse SUMO netedit 1.26.0
+-->
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <!-- Detectors -->
+    <inductionLoop id="E1_JAB_EW_0" lane="E_Abay_Jam_N3.30_0" pos="4.42" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAB_EW_1" lane="E_Abay_Jam_N3.30_1" pos="4.74" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAB_EW_2" lane="E_Abay_Jam_N3.30_2" pos="5.39" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAB_EW_3" lane="E_Abay_Jam_N3.30_3" pos="5.33" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAB_WE_0" lane="E_Abay_BW_N1_0" pos="64.86" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAB_WE_1" lane="E_Abay_BW_N1_1" pos="64.54" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAB_WE_2" lane="E_Abay_BW_N1_2" pos="64.65" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAB_WE_3" lane="E_Abay_BW_N1_3" pos="64.78" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAM_EW_0" lane="E_Abay_Jas_Jam.34_0" pos="12.19" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAM_EW_1" lane="E_Abay_Jas_Jam.34_1" pos="12.19" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAM_EW_2" lane="E_Abay_Jas_Jam.34_2" pos="12.40" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAM_EW_3" lane="E_Abay_Jas_Jam.34_3" pos="12.81" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAM_WE_0" lane="E_Abay_N4_Jam_0" pos="3.97" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAM_WE_1" lane="E_Abay_N4_Jam_1" pos="3.92" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAM_WE_2" lane="E_Abay_N4_Jam_2" pos="4.27" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAM_WE_3" lane="E_Abay_N4_Jam_3" pos="4.70" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAS_EW_0" lane="E_Abay_BE_Jas_0" pos="116.19" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAS_EW_1" lane="E_Abay_BE_Jas_1" pos="116.49" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAS_EW_2" lane="E_Abay_BE_Jas_2" pos="116.98" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAS_EW_3" lane="E_Abay_BE_Jas_3" pos="117.19" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAS_NS_0" lane="E_Seifullin_BN_N1_0" pos="25.99" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAS_NS_1" lane="E_Seifullin_BN_N1_1" pos="25.02" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAS_SN_0" lane="E_Seifullin_Jss_N2_0" pos="203.92" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAS_SN_1" lane="E_Seifullin_Jss_N2_1" pos="203.59" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAS_SN_2" lane="E_Seifullin_Jss_N2_2" pos="203.21" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAS_WE_0" lane="E_Abay_Jan_Jas.33_0" pos="2.32" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAS_WE_1" lane="E_Abay_Jan_Jas.33_1" pos="2.38" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAS_WE_2" lane="E_Abay_Jan_Jas.33_2" pos="2.60" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JAS_WE_3" lane="E_Abay_Jan_Jas.33_3" pos="2.76" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JSS_EW_0" lane="E_Satpayev_BE_Jss_0" pos="10.50" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JSS_EW_1" lane="E_Satpayev_BE_Jss_1" pos="10.48" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JSS_EW_2" lane="E_Satpayev_BE_Jss_2" pos="10.43" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JSS_NS_0" lane="E_Seifullin_Jas_N3.100_0" pos="44.54" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JSS_NS_1" lane="E_Seifullin_Jas_N3.100_1" pos="44.78" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JSS_NS_2" lane="E_Seifullin_Jas_N3.100_2" pos="44.44" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JSS_SN_0" lane="E_Seifullin_BS_Jss_0" pos="42.85" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JSS_SN_1" lane="E_Seifullin_BS_Jss_1" pos="43.75" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JSS_SN_2" lane="E_Seifullin_BS_Jss_2" pos="44.26" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JSS_SN_3" lane="E_Seifullin_BS_Jss_3" pos="44.22" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JSS_SN_4" lane="E_Seifullin_BS_Jss_4" pos="44.90" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JSS_WE_0" lane="E_Satpayev_N4_Jss_0" pos="3.19" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JSS_WE_1" lane="E_Satpayev_N4_Jss_1" pos="3.18" period="300.00" file="NUL"/>
+    <inductionLoop id="E1_JSS_WE_2" lane="E_Satpayev_N4_Jss_2" pos="4.04" period="300.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAB_ES_3" lane="E_Abay_N3_Jab_3" pos="-20.00" length="19.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAB_ES_4" lane="E_Abay_N3_Jab_4" pos="-20.00" length="19.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAB_ES_4-3_3" lane="E_Abay_Jam_N3.30_3" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAB_EW_1" lane="E_Abay_N3_Jab_1" pos="-20.00" length="19.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAB_EW_1-0_1" lane="E_Abay_Jam_N3.30_1" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAB_EW_2" lane="E_Abay_N3_Jab_2" pos="-20.00" length="19.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAB_EW_2_2" lane="E_Abay_Jam_N3.30_2" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAB_EW_EN_0" lane="E_Abay_N3_Jab_0" pos="-20.00" length="19.68" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAB_EW_EN_0_0" lane="E_Abay_Jam_N3.30_0" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAB_NS_1" lane="E_Baitursynov_BN_Jab_1" pos="-90.00" length="89.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAB_NS_NW_0" lane="E_Baitursynov_BN_Jab_0" pos="-90.00" length="89.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAB_SE_0" lane="E_Baitursynov_N4_Jab_0" pos="-150.00" length="149.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAB_SN_1" lane="E_Baitursynov_N4_Jab_1" pos="-150.00" length="149.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAB_SN_2" lane="E_Baitursynov_N4_Jab_2" pos="-150.00" length="149.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAB_WE_1" lanes="E_Abay_N1_N2_1 E_Abay_N2_Jab_1" pos="1.14" endPos="18.65" period="300.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAB_WE_2" lanes="E_Abay_N1_N2_2 E_Abay_N2_Jab_2" pos="0.75" endPos="18.89" period="300.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAB_WE_3" lanes="E_Abay_N1_N2_3 E_Abay_N2_Jab_3" pos="0.64" endPos="19.06" period="300.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAB_WN_4" lanes="E_Abay_N1_N2_4 E_Abay_N2_Jab_4" pos="1.51" endPos="16.98" period="300.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAB_WN_5" lanes="E_Abay_BW_N1_3 E_Abay_N1_N2_4 E_Abay_N2_Jab_5" pos="70.00" endPos="-1.00" period="300.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAM_EW_0" lane="E_Abay_Jas_Jam.214_0" pos="-30.00" length="29.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAM_EW_0_0" lane="E_Abay_Jas_Jam.34_0" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAM_EW_1" lane="E_Abay_Jas_Jam.214_1" pos="-30.00" length="29.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAM_EW_1_1" lane="E_Abay_Jas_Jam.34_1" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAM_EW_2" lane="E_Abay_Jas_Jam.214_2" pos="-30.00" length="29.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAM_EW_2_2" lane="E_Abay_Jas_Jam.34_2" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAM_EW_3" lane="E_Abay_Jas_Jam.214_3" pos="-30.00" length="29.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAM_EW_3_3" lane="E_Abay_Jas_Jam.34_3" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAM_NS_NE_1" lane="E_Masanchi_BN_Jam_1" pos="-50.00" length="49.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAM_NS_NW_0" lane="E_Masanchi_BN_Jam_0" pos="-50.00" length="49.91" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAM_SW_SE_SN_0" lane="E_Masanchi_N1_Jam_0" pos="-100.00" length="99.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAM_WE_0" lane="E_Abay_N4_Jam.172_0" pos="-23.00" length="22.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAM_WE_0_0" lane="E_Abay_N4_Jam_0" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAM_WE_1" lane="E_Abay_N4_Jam.172_1" pos="-23.00" length="22.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAM_WE_1_1" lane="E_Abay_N4_Jam_1" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAM_WE_2" lane="E_Abay_N4_Jam.172_2" pos="-23.00" length="22.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAM_WE_2_2" lane="E_Abay_N4_Jam_2" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAM_WE_3" lane="E_Abay_N4_Jam.172_3" pos="-23.00" length="22.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAM_WE_3_3" lane="E_Abay_N4_Jam_3" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_ES_3" lane="E_Abay_BE_Jas.129_3" pos="-32.00" length="31.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_ES_3_3" lane="E_Abay_BE_Jas_3" pos="-120.00" length="119.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_EW_1" lane="E_Abay_BE_Jas.129_1" pos="-32.00" length="31.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_EW_2" lane="E_Abay_BE_Jas.129_2" pos="-32.00" length="31.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_EW_2_2" lane="E_Abay_BE_Jas_2" pos="-130.00" length="129.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_EW_EN_0" lane="E_Abay_BE_Jas.129_0" pos="-32.00" length="31.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_EW_EN_0-1_1" lane="E_Abay_BE_Jas_1" pos="-130.00" length="129.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_EW_EN_0_0" lane="E_Abay_BE_Jas_0" pos="-130.00" length="129.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_NS_0" lane="E_Seifullin_N1_Jas_0" pos="-50.00" length="49.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_NS_1" lane="E_Seifullin_N1_Jas_1" pos="-50.00" length="49.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_NS_2" lane="E_Seifullin_N1_Jas_2" pos="-50.00" length="49.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_SN_0" lane="E_Seifullin_N2_Jas_0" pos="-90.00" length="89.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_SN_1" lane="E_Seifullin_N2_Jas_1" pos="-90.00" length="89.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_SN_2" lane="E_Seifullin_N2_Jas_2" pos="-90.00" length="89.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_WE_1" lane="E_Abay_Jan_Jas.215_1" pos="-29.00" length="28.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_WE_2" lane="E_Abay_Jan_Jas.215_2" pos="-29.00" length="28.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_WE_2_2" lane="E_Abay_Jan_Jas.33_2" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_WE_WN_0" lane="E_Abay_Jan_Jas.215_0" pos="-29.00" length="28.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_WE_WN_0-1_1" lane="E_Abay_Jan_Jas.33_1" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_WE_WN_0_0" lane="E_Abay_Jan_Jas.33_0" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_WN_3" lane="E_Abay_Jan_Jas.215_3" pos="-29.00" length="28.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JAS_WN_3_3" lane="E_Abay_Jan_Jas.33_3" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JSS_EW_0" lane="E_Satpayev_BE_Jss_0" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JSS_EW_1" lane="E_Satpayev_BE_Jss_1" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JSS_EW_2" lane="E_Satpayev_BE_Jss_2" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JSS_NE_2" lane="E_Seifullin_N4_Jss_2" pos="-50.00" length="49.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JSS_NS_0" lane="E_Seifullin_N4_Jss_0" pos="-50.00" length="49.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JSS_NS_1" lane="E_Seifullin_N4_Jss_1" pos="-50.00" length="49.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JSS_NS_1_1" lane="E_Seifullin_N3_N4_1" pos="-130.00" length="129.00" file="NUL"/>
+    <laneAreaDetector id="E2_JSS_NS_2_2" lane="E_Seifullin_N3_N4_2" pos="-130.00" length="129.00" file="NUL"/>
+    <laneAreaDetector id="E2_JSS_NS_NW_00_0" lane="E_Seifullin_N3_N4_0" pos="-130.00" length="129.00" file="NUL"/>
+    <laneAreaDetector id="E2_JSS_NW_0" lane="E_Seifullin_N4_Jss__0" pos="-55.00" length="54.00" friendlyPos="1" file="NUL"/>
+    <laneAreaDetector id="E2_JSS_SN_1" lane="E_Seifullin_BS_Jss_1" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JSS_SN_2" lane="E_Seifullin_BS_Jss_2" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JSS_SW_0" lane="E_Seifullin_BS_Jss_0" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JSS_SW_3" lane="E_Seifullin_BS_Jss_3" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JSS_SW_4" lane="E_Seifullin_BS_Jss_4" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JSS_WE_0" lane="E_Satpayev_N4_Jss_0" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JSS_WE_1" lane="E_Satpayev_N4_Jss_1" pos="-150.00" length="149.00" file="NUL"/>
+    <laneAreaDetector id="E2_JSS_WE_2" lane="E_Satpayev_N4_Jss_2" pos="-150.00" length="149.00" file="NUL"/>
+</additional>
