@@ -209,7 +209,7 @@ def save_phase_log(phase_log: Dict[str, List], output_dir: str = "."):
     """Сохраняет лог переключений фаз. Вызывается только в MPC-сценариях."""
     os.makedirs(output_dir, exist_ok=True)
     for tl_id, entries in phase_log.items():
-        path = os.path.join(output_dir, f"phase_log_{tl_id}.csv")
+        path = os.path.join(output_dir, f"phaseOffsetOnly_log_{tl_id}.csv")
         with open(path, "w", newline="", encoding="utf-8") as f:
             writer = csv.DictWriter(
                 f, fieldnames=["t_start", "duration", "offset", "t_local", "state"]
