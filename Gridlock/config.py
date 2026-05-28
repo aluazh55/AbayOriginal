@@ -156,27 +156,28 @@ class ScenarioConfig:
 
 SCENARIO_NO_ALGO = ScenarioConfig(
     name="NoAlgo",
-    base_split={"Jab": 55, "Jam": 95, "Jas": 22},
+    base_split={"Jab": 28, "Jam": 69, "Jas": 22},
     init_offsets={"Jab": 0.0, "Jam": 0.0, "Jas": 0.0},
     verbose_report=False,
 )
 
 SCENARIO_OFFSET_ONLY = ScenarioConfig(
     name="OffsetOnly",
-    base_split={"Jab": 55, "Jam": 95, "Jas": 22},
+    base_split={"Jab": 28, "Jam": 69, "Jas": 22},
+    # Changed something
     init_offsets={"Jab": 0.0, "Jam": 23.0, "Jas": 47.0},
     ema_alpha=0.25,
     ema_speed_a=0.20,
     upper_interval=600.0,
-    offset_max_d=2.0,
+    offset_max_d=5.0,
     upper_deltas=range(-10, 12, 2),
     enable_upper_mpc=True,
 )
 
 SCENARIO_OFFSET_SPLIT = ScenarioConfig(
     name="OffsetSplit",
-    base_split={"Jab": 55, "Jam": 95, "Jas": 22},
-    max_split={"Jab": 62, "Jam": 102, "Jas": 38},
+    base_split={"Jab": 28, "Jam": 69, "Jas": 22},
+    max_split={"Jab": 40, "Jam": 83, "Jas": 38},
     init_offsets={"Jab": 0.0, "Jam": 23.0, "Jas": 47.0},
     lost_time={"Jab": 3, "Jam": 2, "Jas": 4},
     min_green=10,
@@ -186,7 +187,7 @@ SCENARIO_OFFSET_SPLIT = ScenarioConfig(
     upper_interval=600.0,
     lower_interval=60.0,
     mpc_horizon=4,
-    offset_max_d=2.0,
+    offset_max_d=5.0,
     upper_deltas=range(-10, 12, 2),
     lower_deltas=range(-10, 12, 5),
     enable_upper_mpc=True,
@@ -203,8 +204,8 @@ SCENARIO_OFFSET_SPLIT = ScenarioConfig(
 
 SCENARIO_GRIDLOCK = ScenarioConfig(
     name="mpc_Gridlock",
-    base_split={"Jab": 55, "Jam": 95, "Jas": 45},
-    max_split={"Jab": 62, "Jam": 102, "Jas": 50},
+    base_split={"Jab": 28, "Jam": 69, "Jas": 22},
+    max_split={"Jab": 40, "Jam": 83, "Jas": 38},
     init_offsets={"Jab": 0.0, "Jam": 23.0, "Jas": 47.0},
     lost_time={"Jab": 3, "Jam": 2, "Jas": 4},
     min_green=25,
@@ -213,7 +214,7 @@ SCENARIO_GRIDLOCK = ScenarioConfig(
     ema_flow_a=0.30,
     upper_interval=300.0,
     lower_interval=30.0,
-    mpc_horizon=6,
+    mpc_horizon=4,
     offset_max_d=6.0,
     upper_deltas=range(-24, 26, 8),
     lower_deltas=range(-12, 14, 6),

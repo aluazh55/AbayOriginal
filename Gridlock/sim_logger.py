@@ -203,10 +203,8 @@ class CorridorMetrics:
         print("=" * 55)
         self.save_timeseries_csv(scenario_name=scenario_name, output_dir=output_dir)
 
-
 # ─── ЛОГИРОВАНИЕ ФАЗ (только для сценариев с управлением светофорами) ───────────
 def save_phase_log(phase_log: Dict[str, List], output_dir: str = "."):
-    """Сохраняет лог переключений фаз. Вызывается только в MPC-сценариях."""
     os.makedirs(output_dir, exist_ok=True)
     for tl_id, entries in phase_log.items():
         path = os.path.join(output_dir, f"phaseGridlock_log_{tl_id}.csv")
